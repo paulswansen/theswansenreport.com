@@ -72,5 +72,9 @@ const path = Astro.url.pathname;
       weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/Chicago',
     });
   </script>
+
+  <!-- Cloudflare Web Analytics (cookie-free visitor counts) -->
+  <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e36205bad8a84282b97b777283ac0fe0"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
