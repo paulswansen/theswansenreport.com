@@ -7,6 +7,8 @@ export async function GET(context) {
     title: SITE.title,
     description: SITE.description,
     site: context.site,
+    // Lets browsers show a readable page instead of raw XML; feed readers ignore it.
+    stylesheet: '/rss/styles.xsl',
     items: posts.slice(0, 50).map((post) => ({
       title: post.data.title,
       description: post.data.description,
