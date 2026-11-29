@@ -10,6 +10,7 @@ export const SITE = {
     facebook: 'https://facebook.com/paulswansen',
     x: 'https://x.com/paulswansen',
     youtube: 'https://youtube.com/@PaulSwansen',
+    fightback: 'https://www.fightbackmedia.com',
   },
 };
 
