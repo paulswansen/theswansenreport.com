@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPosts } from '../lib/site';
+import { getTopics, topicUrl } from '../lib/topics';
+
+const topics = getTopics(await getPosts());
+---
+<Base title="Topics" description="Every topic The Swansen Report has covered, from data centers to the Legislature.">
+  <div class="beat-head">
+    <div class="kicker">Index</div>
+    <h1>Topics</h1>
+    <p>Every running story and subject we've covered. Looking for something specific? <a href="/search/">Search the archive</a>.</p>
+  </div>
+  <div class="beat-list">
+    {topics.length ? (
+      <ul class="topic-index">
+        {topics.map((t) => (
+          <li><a href={topicUrl(t.name)}>{t.name}</a> <span>{t.posts.length}</span></li>
+        ))}
+      </ul>
+    ) : (
+      <p class="empty">No topics yet.</p>
+    )}
+  </div>
+</Base>
