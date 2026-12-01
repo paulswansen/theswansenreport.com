@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { getPosts, beatName, formatDate } from '../../lib/site';
+import { topicUrl } from '../../lib/topics';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -13,13 +14,13 @@ const { title, description, date, updated, beat, author, dateline, tags, draft }
 const { Content } = await render(post);
 ---
 <Base title={title} description={description} type="article" published={date}>
-  <article class="article">
+  <article class="article" data-pagefind-body>
     <header>
-      <a class="kicker" href={`/beat/${beat}/`}>{beatName(beat)}</a>
-      <h1>{draft && '[DRAFT] '}{title}</h1>
+      <a class="kicker" href={`/beat/${beat}/`} data-pagefind-filter="Section">{beatName(beat)}</a>
+      <h1 data-pagefind-meta="title">{draft && '[DRAFT] '}{title}</h1>
       <p class="dek">{description}</p>
       <div class="byline">
-        By <strong>{author}</strong> · <time datetime={date.toISOString()}>{formatDate(date)}</time>
+        By <strong>{author}</strong> · <time datetime={date.toISOString()} data-pagefind-meta="date">{formatDate(date)}</time>
         {updated && <span class="updated"> · Updated {formatDate(updated)}</span>}
       </div>
     </header>
@@ -28,6 +29,12 @@ const { Content } = await render(post);
       <Content />
     </div>
 
-    {tags.length > 0 && <p class="tags">Filed under: {tags.join(' · ')}</p>}
+    {tags.length > 0 && (
+      <p class="tags">Filed under:{' '}
+        {tags.map((tag, i) => (
+          <>{i > 0 && ' · '}<a href={topicUrl(tag)} data-pagefind-filter="Topic">{tag}</a></>
+        ))}
+      </p>
+    )}
   </article>
 </Base>

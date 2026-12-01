@@ -33,11 +33,13 @@ Notes:
 - A `## Sources` heading at the end is styled as the sources block automatically.
 - The newest story becomes the front-page lead.
 - Images: put them in `public/images/` and use `![Caption](/images/file.jpg)`.
+- Tags become topic pages automatically (`/topic/data-centers/`, all listed at `/topics/`) and search filters. Reuse the exact wording of existing tags so stories land on the same page.
+- Search (`/search/`) is built by `npm run build`; it won't appear in `npm run dev`. Use `npm run build && npm run preview` to try it locally.
 
 ## Three ways to post
 
 1. **GitHub website.** Open the repo → `src/content/posts` → *Add file* → *Create new file*, paste the story, *Commit changes*.
-2. **Claude Code.** Ask Claude to write the finished story to `src/content/posts/` and push it.
+2. **Claude Code.** Ask Claude to write the finished story to `src/content/posts/` and push it, or run `/publish`. Claude follows the house rules in `CLAUDE.md`.
 3. **On your Mac.** `npm run new -- "Headline"` creates a draft file with today's date. Edit it, set `draft: false`, then commit and push. `npm run dev` previews the site at http://localhost:4321 (drafts included).
 
 ## Changing a story

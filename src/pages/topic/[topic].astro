@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import StoryItem from '../../components/StoryItem.astro';
+import { getPosts } from '../../lib/site';
+import { getTopics, type Topic } from '../../lib/topics';
+
+export async function getStaticPaths() {
+  const topics = getTopics(await getPosts());
+  return topics.map((topic) => ({ params: { topic: topic.slug }, props: { topic } }));
+}
+
+const { topic } = Astro.props as { topic: Topic };
+const count = topic.posts.length;
+const blurb = `${count} ${count === 1 ? 'story' : 'stories'} from The Swansen Report on ${topic.name.toLowerCase()}.`;
+---
+<Base title={topic.name} description={blurb}>
+  <div class="beat-head">
+    <div class="kicker"><a href="/topics/">Topic</a></div>
+    <h1>{topic.name}</h1>
+    <p>{blurb}</p>
+  </div>
+  <div class="beat-list">
+    <ul class="story-list">{topic.posts.map((post) => <StoryItem post={post} />)}</ul>
+  </div>
+</Base>

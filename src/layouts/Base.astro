@@ -47,7 +47,9 @@ const path = Astro.url.pathname;
       {BEATS.map((b) => (
         <li><a href={`/beat/${b.slug}/`} aria-current={path.startsWith(`/beat/${b.slug}`) ? 'page' : undefined}>{b.name}</a></li>
       ))}
+      <li><a href="/topics/" aria-current={path.startsWith('/topic') ? 'page' : undefined}>Topics</a></li>
       <li><a href="/about/" aria-current={path.startsWith('/about') ? 'page' : undefined}>About</a></li>
+      <li><a href="/search/" aria-current={path.startsWith('/search') ? 'page' : undefined}>Search</a></li>
     </ul>
   </nav>
 

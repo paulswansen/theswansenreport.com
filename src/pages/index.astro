@@ -3,11 +3,13 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import StoryItem from '../components/StoryItem.astro';
 import { BEATS, getPosts, beatName, formatDate, postUrl } from '../lib/site';
+import { getTopics, topicUrl } from '../lib/topics';
 import editorPhoto from '../assets/paul-swansen.jpg';
 
 const posts = await getPosts();
 const [lead, ...rest] = posts;
 const latest = rest.slice(0, 15);
+const topics = getTopics(posts).slice(0, 10);
 ---
 <Base>
   <div class="front">
@@ -40,6 +42,21 @@ const latest = rest.slice(0, 15);
           <li><a href={`/beat/${b.slug}/`}>{b.name}</a><span>{b.blurb}</span></li>
         ))}
       </ul>
+
+      <form class="side-search" action="/search/" method="get" role="search">
+        <label for="side-q">Search the archive</label>
+        <div><input id="side-q" name="q" type="search" placeholder="Data centers, WEC, Brightspeed…" /><button type="submit">Search</button></div>
+      </form>
+
+      {topics.length > 0 && (
+        <>
+          <h3>Topics</h3>
+          <ul class="topic-cloud">
+            {topics.map((t) => <li><a href={topicUrl(t.name)}>{t.name}</a></li>)}
+            <li><a href="/topics/">All topics →</a></li>
+          </ul>
+        </>
+      )}
 
       <div class="editor">
         <h3>From the editor</h3>

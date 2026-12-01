@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Search" description="Search every story published by The Swansen Report.">
+  <div class="beat-head" data-pagefind-ignore="all">
+    <div class="kicker">Archive</div>
+    <h1>Search</h1>
+    <p>Search every story we've published. You can also browse by <a href="/topics/">topic</a>.</p>
+  </div>
+  <div class="beat-list search-page">
+    <div id="search"></div>
+    <noscript><p class="empty">Search needs JavaScript. Browse by <a href="/topics/">topic</a> instead.</p></noscript>
+  </div>
+
+  <!-- Pagefind builds its index into /pagefind/ after `astro build` (see package.json). -->
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    (function () {
+      var el = document.getElementById('search');
+      if (typeof PagefindUI === 'undefined') {
+        el.innerHTML = '<p class="empty">Search is available on the live site (it is built with <code>npm run build</code>, not <code>npm run dev</code>).</p>';
+        return;
+      }
+      var ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false });
+      var q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+    })();
+  </script>
+</Base>
