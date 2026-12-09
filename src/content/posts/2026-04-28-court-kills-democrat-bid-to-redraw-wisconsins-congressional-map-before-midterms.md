@@ -1,0 +1,21 @@
+---
+title: "Court Kills Democrat Bid to Redraw Wisconsin's Congressional Map Before Midterms"
+description: "A Democratic effort to redraw Wisconsin's congressional district lines before the November midterm election is effectively over, after a three-judge panel dismissed the lawsuit last month — a ruling that locks in the…"
+date: 2026-04-28
+beat: statewide
+tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
+draft: true
+---
+A Democratic effort to redraw Wisconsin's congressional district lines before the November midterm election is effectively over, after a three-judge panel dismissed the lawsuit last month — a ruling that locks in the current Republican-friendly map for 2026.
+
+The lawsuit was filed by the national Democratic firm Elias Law Group on behalf of Wisconsin voters who argued Republicans gerrymandered the state's eight congressional districts so that six of them favor GOP candidates. The map was technically drawn by Democratic Gov. Tony Evers, but under instructions from the Supreme Court's former conservative majority to make the "least changes" possible to a map drawn by Republicans in 2011. [Washington Times](https://www.washingtontimes.com/news/2026/apr/27/white-house-blames-democrats-rhetoric-latest-assassination-attempt/)
+
+The three-judge panel ruled it had "no basis to find the current congressional map invalid," concluding that only the Wisconsin Supreme Court — not a circuit court panel — has the authority to determine whether the maps should be redrawn. [TMZ](https://www.tmz.com/2026/04/27/karoline-leavitt-slams-democrats-rhetoric/) In dismissing the case, the panel was careful to note it was "not endorsing the current congressional map," but that circuit court judges simply lack the authority to read a Wisconsin Supreme Court ruling as containing analysis it does not contain. [Democracy Docket](https://www.democracydocket.com/news-alerts/after-assassination-attempt-white-house-blames-democrats-media-for-political-violence/)
+
+The dismissal marks another setback for Democrats, who have sought for years to undo congressional maps that have favored Republican candidates since 2011. Republicans currently hold six of Wisconsin's eight U.S. House seats. [CNN](https://www.cnn.com/2026/04/27/politics/live-news/correspondents-dinner-shooting-suspect-court)The ruling drew immediate reaction from national Republicans. National Republican Congressional Committee spokesperson Zach Bannon called it "a significant win for Republicans and a yet another blow to desperate Democrats who wanted to reshape the electoral landscape," adding that keeping the current lines in place put Republicans "in a strong position to build on our momentum to retain and grow our House majority." [The National Desk](https://thenationaldesk.com/news/americas-news-now/white-house-press-secretary-karoline-leavitt-blames-democrats-rhetoric-for-inciting-political-violence-after-president-donald-trump-assassination-attempt-correspondents-dinner-ballroom-shooting-suspect-cole-tomas-allen-manifesto-kimmel-first-lady-melania)
+
+The decision is likely to be appealed directly to the liberal-controlled Wisconsin Supreme Court, but legal experts say it is now "almost entirely certain" that the current congressional districts will remain in place for the November election. [NOTUS](https://www.notus.org/trump-white-house/karoline-leavitt-white-house-correspondents-dinner-suspect-democrats) A second lawsuit challenging the maps on anti-competitive grounds remains pending, but that case is not scheduled for trial until April 2027.
+
+**Sources:** [Wisconsin Public Radio](https://www.wpr.org/news/judicial-panel-dismisses-lawsuit-challenging-wisconsin-congressional-districts) | [Wisconsin Examiner](https://wisconsinexaminer.com/2026/03/31/three-judge-panel-rejects-lawsuit-to-toss-wisconsins-congressional-maps/) | [WisPolitics](https://www.wispolitics.com/2026/three-judge-panel-dismisses-suit-challenging-wisconsin-congressional-map-as-a-partisan-gerrymander/) | [WXPR](https://www.wxpr.org/election/2026-04-01/wisconsin-judicial-panel-dismisses-democratic-attempt-to-redraw-congressional-maps) (Rhinelander)
+
+*Originally published on swansenreport.com on 4/28/2026.*

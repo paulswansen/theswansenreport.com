@@ -1,0 +1,95 @@
+---
+title: "Mike Benz reminds MAGA who the REAL enemy is. And it’s our fault…"
+description: "Mike Benz reminds MAGA who the REAL enemy is. And it’s our fault… The Undemocratic National Endowment for Democracy Needs Oversight and Reform H.R.7006 - Financial Services and General Government and National Security…"
+date: 2026-01-19
+beat: statewide
+tags: []
+draft: true
+---
+```
+Mike Benz reminds MAGA who the REAL enemy is. And it’s our fault…
+```
+
+[The Undemocratic National Endowment for Democracy Needs Oversight and Reform](https://www.heritage.org/global-politics/report/the-undemocratic-national-endowment-democracy-needs-oversight-and-reform)
+
+[H.R.7006 - Financial Services and General Government and National Security, Department of State, and Related Programs Appropriations Act, 2026](https://www.congress.gov/bill/119th-congress/house-bill/7006/text)
+
+Here is the list of Republicans who voted for the bill -
+
+• Aderholt (AL)
+• Alford (MO)
+• Bacon (NE)
+• Baird (IN)
+• Baumgartner (WA)
+• Bilirakis (FL)
+• Buchanan (FL)
+• Calvert (CA)
+• Carey (OH)
+• Carter (TX)
+• Ciscomani (AZ)
+• Cole (OK)
+• Crawford (AR)
+• Diaz-Balart (FL)
+• Edwards (NC)
+• Ellzey (TX)
+• Estes (KS)
+• Evans (CO)
+• Feenstra (IA)
+• Fitzpatrick (PA)
+• Flood (NE)
+• Franklin, Scott (FL)
+• Garbarino (NY)
+• Gimenez (FL)
+• Goldman (TX)
+• Guthrie (KY)
+• Haridopolos (FL)
+• Hill (AR)
+• Hinson (IA)
+• Huizenga (MI)
+• Hurd (CO)
+• Issa (CA)
+• Joyce (OH)
+• Kean (NJ)
+• Kelly (PA)
+• Kim (CA)
+• King-Hinds (MP)
+• Kiley (CA)
+• Kustoff (TN)
+• LaHood (IL)
+• LaLota (NY)
+• Lawler (NY)
+• Lucas (OK)
+• Mackenzie (PA)
+• Maloy (UT)
+• Mast (FL)
+• McCaul (TX)
+• Meuser (PA)
+• Moolenaar (MI)
+• Moore (UT)
+• Moran (TX)
+• Newhouse (WA)
+• Nunn (IA)
+• Obernolte (CA)
+• Pfluger (TX)
+• Rogers (AL)
+• Rogers (KY)
+• Rutherford (FL)
+• Salazar (FL)
+• Simpson (ID)
+• Smith (NE)
+• Smucker (PA)
+• Stefanik (NY)
+• Strong (AL)
+• Taylor (OH)
+• Tenney (NY)
+• Turner (OH)
+• Valadao (CA)
+• Wagner (MO)
+• Walberg (MI)
+• Webster (FL)
+• Westerman (AR)
+• Wilson (SC)
+• Wittman (VA)
+• Womack (AR)
+
+*Originally published on swansenreport.com on 1/19/2026.*
