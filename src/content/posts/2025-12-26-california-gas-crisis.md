@@ -4,7 +4,6 @@ description: "The San Pablo Bay Pipeline (SPB Pipeline), operated by Crimson Mid
 date: 2025-12-26
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The San Pablo Bay Pipeline (SPB Pipeline), operated by Crimson Midstream LLC (a subsidiary of CorEnergy Infrastructure Trust), is California's largest inland crude oil pipeline. It transports heavy crude oil from oil fields in the Bakersfield area of Kern County (in the San Joaquin Valley) northward approximately 300 miles to refineries in the San Francisco Bay Area, primarily the PBF Martinez refinery and previously the Valero Benicia refinery (which closed in April 2025).Reasons for the ShutdownThe pipeline faced severe financial distress due to declining throughput volumes. Crimson reported losses of around $2 million per month as early as September 2025, with utilization dropping to about 17% of capacity. Key factors included:
 

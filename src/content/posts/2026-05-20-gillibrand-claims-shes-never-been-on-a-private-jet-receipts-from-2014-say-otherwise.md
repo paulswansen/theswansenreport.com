@@ -4,7 +4,6 @@ description: "Gillibrand Claims She's \"Never Been on a Private Jet\" — Receip
 date: 2026-05-20
 beat: statewide
 tags: []
-draft: true
 ---
 **Gillibrand Claims She's "Never Been on a Private Jet" — Receipts From 2014 Say Otherwise**
 

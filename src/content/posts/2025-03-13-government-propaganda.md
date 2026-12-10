@@ -4,7 +4,6 @@ description: "Let’s dive into the Smith-Mundt Act of 1948, formally known as t
 date: 2025-03-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Let’s dive into the Smith-Mundt Act of 1948, formally known as the United States Information and Educational Exchange Act. This piece of legislation is a fascinating artifact of post-World War II American policy, reflecting both the optimism of cultural exchange and the paranoia of the emerging Cold War. It’s not just a dry legal document—it’s a window into how the U.S. government sought to shape its image abroad while wrestling with the limits of propaganda at home. I’ll break it down, explain its origins, key provisions, evolution, and why it still sparks debate today.
 

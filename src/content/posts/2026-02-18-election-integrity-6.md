@@ -4,7 +4,6 @@ description: "https://rumble.com/embed/v73pkce/?pub=4"
 date: 2026-02-18
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 https://rumble.com/embed/v73pkce/?pub=4
 

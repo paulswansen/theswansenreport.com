@@ -4,7 +4,6 @@ description: "Wisconsin's Public Service Commission voted unanimously last Frida
 date: 2026-05-01
 beat: statewide
 tags: ["Data centers"]
-draft: true
 ---
 Wisconsin's Public Service Commission voted unanimously last Friday to require large data centers served by We Energies to cover 100 percent of the cost of new power plants and fuel needed to power their massive facilities — a ruling hailed as a win for ratepayers. But Wisconsin families shouldn't celebrate too quickly: We Energies has already filed for a new residential rate hike, and the data center boom is fundamentally reshaping the state's energy future.
 

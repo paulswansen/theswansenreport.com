@@ -4,7 +4,6 @@ description: "Sen. Ron Wyden (D-OR) gets slam dunked in this exchange. https://y
 date: 2025-01-16
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Sen. Ron Wyden (D-OR) gets slam dunked in this exchange.
 

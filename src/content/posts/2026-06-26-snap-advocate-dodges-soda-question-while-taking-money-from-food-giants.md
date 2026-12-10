@@ -4,7 +4,6 @@ description: "A nutrition policy advocate who testified before Congress this wee
 date: 2026-06-26
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 A nutrition policy advocate who testified before Congress this week declined to say whether sugary sodas are a good use of taxpayer dollars — and couldn't confirm whether her organization is funded by companies that profit from food stamps.
 

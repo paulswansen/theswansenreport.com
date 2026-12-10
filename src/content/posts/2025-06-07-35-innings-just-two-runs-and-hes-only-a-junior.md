@@ -4,7 +4,6 @@ description: "Clearly Minnesota residents with high school age children are perf
 date: 2025-06-07
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 Clearly Minnesota residents with high school age children are perfectly fine with this type of activity in Minneosta schools.
 

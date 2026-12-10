@@ -4,7 +4,6 @@ description: "Bluetooth Interesting that AirPods Max don’t automatically switc
 date: 2025-10-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Bluetooth**
 

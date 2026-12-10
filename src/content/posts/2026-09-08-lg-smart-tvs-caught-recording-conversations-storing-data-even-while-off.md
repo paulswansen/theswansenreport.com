@@ -4,7 +4,6 @@ description: "If you own an LG television, unplug it from the internet. That's n
 date: 2026-09-08
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 If you own an LG television, unplug it from the internet. That's not hyperbole — it's the conclusion of a September investigation from *Gamers Nexus*, working alongside security researchers and *Level1Techs*, who put LG's OLED sets under a microscope using packet-capture tools like Wireshark. What they found goes well beyond the usual smart-TV grumbling about targeted ads.
 

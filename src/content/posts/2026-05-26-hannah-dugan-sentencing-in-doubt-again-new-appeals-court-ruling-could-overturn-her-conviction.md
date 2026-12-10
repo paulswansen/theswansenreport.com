@@ -4,7 +4,6 @@ description: "Hannah Dugan Sentencing In Doubt Again — New Appeals Court Rulin
 date: 2026-05-26
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 **Hannah Dugan Sentencing In Doubt Again — New Appeals Court Ruling Could Overturn Her Conviction**
 

@@ -4,7 +4,6 @@ description: "Who's Really Behind the 'No Data Centers' Movement? Follow the Mon
 date: 2026-05-29
 beat: statewide
 tags: ["Data centers", "Artificial intelligence"]
-draft: true
 ---
 **Who's Really Behind the 'No Data Centers' Movement? Follow the Money to Shanghai.**
 

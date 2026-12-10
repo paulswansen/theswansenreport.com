@@ -4,7 +4,6 @@ description: "https://youtu.be/GAzvgoOZeD8"
 date: 2025-04-11
 beat: statewide
 tags: []
-draft: true
 ---
 https://youtu.be/GAzvgoOZeD8
 

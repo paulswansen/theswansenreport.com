@@ -4,7 +4,6 @@ description: "New Emails Reveal Biden White House Was Talking to DOJ About Mar-a
 date: 2026-06-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **New Emails Reveal Biden White House Was Talking to DOJ About Mar-a-Lago Three Months Before the Raid**
 

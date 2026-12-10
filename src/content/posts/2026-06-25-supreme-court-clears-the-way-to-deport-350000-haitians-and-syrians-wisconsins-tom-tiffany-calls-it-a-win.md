@@ -4,7 +4,6 @@ description: "The Supreme Court ruled 6-3 Thursday that the federal government c
 date: 2026-06-25
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 The Supreme Court ruled 6-3 Thursday that the federal government can end Temporary Protected Status for hundreds of thousands of Haitian and Syrian immigrants. The decision landed today — the same day it was handed down.
 

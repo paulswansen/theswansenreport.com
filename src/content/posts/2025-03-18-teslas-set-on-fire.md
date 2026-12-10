@@ -4,7 +4,6 @@ description: "Such peaceful demonstrations by folks who are concerned about the 
 date: 2025-03-18
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Such peaceful demonstrations by folks who are concerned about the environment.
 

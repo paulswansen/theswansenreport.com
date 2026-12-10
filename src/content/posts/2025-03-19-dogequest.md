@@ -4,7 +4,6 @@ description: "Out of a personal interest I went and found the Texal doxing site.
 date: 2025-03-19
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Out of a personal interest I went and found the Texal doxing site.  I’ve got family members and friends who are Tesla owners and was curious as to whether or not they were listed on the site.
 

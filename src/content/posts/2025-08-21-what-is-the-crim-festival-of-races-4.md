@@ -4,7 +4,6 @@ description: "What Is the Crim Festival of Races? The Crim Festival of Races is 
 date: 2025-08-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 What Is the Crim Festival of Races?
 

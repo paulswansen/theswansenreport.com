@@ -4,7 +4,6 @@ description: "I ended my Instant Ink subscription and now having to deal with au
 date: 2026-02-03
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 I ended my Instant Ink subscription and now having to deal with authorized HP ink cartridges.
 

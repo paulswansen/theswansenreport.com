@@ -4,7 +4,6 @@ description: "Are these people not paying attention? Are they not aware of the c
 date: 2026-02-25
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 Are these people not paying attention?  Are they not aware of the concequences of their actions.  Seeing as she had a previous run in with ICE a month ago, it’s apparent that she didn’t learn.
 

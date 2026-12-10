@@ -4,7 +4,6 @@ description: "Amish families in upstate New York are asking the U.S. Supreme Cou
 date: 2026-10-01
 beat: statewide
 tags: ["Courts"]
-draft: true
 ---
 Amish families in upstate New York are asking the U.S. Supreme Court, for a second time, to strike down the state's school vaccine requirements. The case could reach back to a Wisconsin precedent.
 

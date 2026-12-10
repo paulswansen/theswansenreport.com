@@ -4,7 +4,6 @@ description: "If reporting is accomplished, maybe we get a snapshot of at least 
 date: 2026-10-17
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 If reporting is accomplished, maybe we get a snapshot of at least the state of Texas.
 

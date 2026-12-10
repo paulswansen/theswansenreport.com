@@ -4,7 +4,6 @@ description: "EXC: Walz-Tied Somali Nonprofit Founder Awarded Millions In Govern
 date: 2025-12-29
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 # [EXC: Walz-Tied Somali Nonprofit Founder Awarded Millions In Government Grants Leads PAC Funding Radical Democrats Like Keith Ellison](https://nataliegwinters.substack.com/p/exc-walz-tied-somali-nonprofit-founder)
 

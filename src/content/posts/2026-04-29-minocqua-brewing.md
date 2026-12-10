@@ -4,7 +4,6 @@ description: "Minocqua Brewing Owner Bangstad: Convicted, Losing His Taproom, an
 date: 2026-04-29
 beat: statewide
 tags: []
-draft: true
 ---
 **Minocqua Brewing Owner Bangstad: Convicted, Losing His Taproom, and Now Accused of Defrauding His Own Donors**
 

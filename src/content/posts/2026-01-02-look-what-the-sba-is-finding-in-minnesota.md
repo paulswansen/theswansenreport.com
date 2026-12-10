@@ -4,7 +4,6 @@ description: "- Look what the SBA is finding in Minnesota. The Paycheck Protecti
 date: 2026-01-02
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 - [Look what the SBA is finding in Minnesota.](https://x.com/SBA_Kelly/status/2006893291241980325)
 

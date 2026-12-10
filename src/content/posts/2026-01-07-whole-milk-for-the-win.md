@@ -4,7 +4,6 @@ description: "RFK Jr. rolls out new dietary guidelines backing more protein and 
 date: 2026-01-07
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [RFK Jr. rolls out new dietary guidelines backing more protein and full-fat dairy](https://www.nbcnews.com/health/health-news/us-dietary-guidelines-protein-dairy-fat-rfk-jr-rcna252656)
 

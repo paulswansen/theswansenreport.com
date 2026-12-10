@@ -4,7 +4,6 @@ description: "Wisconsin Department of Revenue agents seized roughly $25,000 wort
 date: 2026-06-13
 beat: statewide
 tags: []
-draft: true
 ---
 **Wisconsin Department of Revenue agents seized roughly $25,000 worth of canned beer from Minocqua Brewing Company's taprooms in Minocqua and Madison Thursday night, in a dispute over permits and excise taxes for beer the company has been having brewed under contract in Illinois. The company's outspoken owner says the enforcement action borders on harassment; the state says the inspection was planned and coordinated with the company's own legal counsel months in advance.**
 

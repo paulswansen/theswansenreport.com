@@ -4,7 +4,6 @@ description: "- <sarcasmThis is certainly an issue I’ve been concerned about f
 date: 2026-01-08
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 - <sarcasm>This is certainly an issue I’ve been concerned about for quite a while!  <end sarcasm>
 - [Republicans will make showerheads great again.](https://energycommerce.house.gov/posts/chairman-guthrie-delivers-floor-remarks-on-the-shower-act)

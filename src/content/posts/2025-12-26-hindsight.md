@@ -4,7 +4,6 @@ description: "Yes, Virginia, our election process and voting process needs a ser
 date: 2025-12-26
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Yes, Virginia, our election process and voting process needs a serious overhaul.
 

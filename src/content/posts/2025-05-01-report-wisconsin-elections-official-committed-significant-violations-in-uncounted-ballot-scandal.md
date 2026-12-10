@@ -4,7 +4,6 @@ description: "Yes, there continues to be voting related fraud here in Wisconsin.
 date: 2025-05-01
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 Yes, there continues to be voting related fraud here in Wisconsin.
 

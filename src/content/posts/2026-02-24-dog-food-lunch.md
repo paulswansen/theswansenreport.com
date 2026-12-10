@@ -4,7 +4,6 @@ description: "https://youtube.com/shorts/zeLKeCOWnyU?si=dDG44zpUzX28M4XL There a
 date: 2026-02-24
 beat: statewide
 tags: []
-draft: true
 ---
 https://youtube.com/shorts/zeLKeCOWnyU?si=dDG44zpUzX28M4XL
 There are so many questions to this story.

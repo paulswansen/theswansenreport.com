@@ -4,7 +4,6 @@ description: "And this happens why? Is no one paying attention? School District 
 date: 2025-09-27
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 ```
 And this happens why?  Is no one paying attention?

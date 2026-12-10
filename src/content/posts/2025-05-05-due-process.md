@@ -4,7 +4,6 @@ description: "The right of “due process” is to protect citizens from their g
 date: 2025-05-05
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 > The right of “due process” is to protect citizens from their government, not to protect foreign trespassers from removal. Due process guarantees the rights of a criminal defendant facing prosecution, not an illegal alien facing deportation.
 >

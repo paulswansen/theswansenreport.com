@@ -4,7 +4,6 @@ description: "And the institutional media continues to wonder why we don’t bel
 date: 2026-10-15
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And the institutional media continues to wonder why we don’t believe them.
 

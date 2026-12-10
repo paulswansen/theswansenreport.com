@@ -4,7 +4,6 @@ description: "Interesting to be sure. Top Democrats join the wealthiest in fight
 date: 2026-10-12
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ```
 Interesting to be sure.

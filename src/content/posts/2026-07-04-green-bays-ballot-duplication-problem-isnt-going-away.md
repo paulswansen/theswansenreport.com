@@ -4,7 +4,6 @@ description: "Green Bay City Clerk Celestine Jeffreys has now sent duplicate abs
 date: 2026-07-04
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 Green Bay City Clerk Celestine Jeffreys has now sent duplicate absentee ballots to voters twice in one election year. Twice.
 The first time was April, ahead of the spring Supreme Court election — 152 voters got two ballots each instead of one, the result of city staff inadvertently printing two copies of the same mailing labels. The Republican Party of Wisconsin filed a complaint. The city called it an administrative error, said no one voted twice, and asked the Wisconsin Elections Commission to dismiss the case.

@@ -4,7 +4,6 @@ description: "A Wisconsin congressman is drawing a line in the dairy aisle. Rep.
 date: 2026-06-23
 beat: statewide
 tags: []
-draft: true
 ---
 A Wisconsin congressman is drawing a line in the dairy aisle.
 

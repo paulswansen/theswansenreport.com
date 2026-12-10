@@ -4,7 +4,6 @@ description: "If nothing comes of Fulton County’s admission, the implication w
 date: 2025-12-26
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 *If nothing comes of Fulton County’s admission, the implication will be that election laws can be treated as optional rather than binding.*
 

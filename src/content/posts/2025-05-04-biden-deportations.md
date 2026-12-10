@@ -4,7 +4,6 @@ description: "It’s ok when the Democrats do it and the institutional press is 
 date: 2025-05-04
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 It’s ok when the Democrats do it and the institutional press is ackwardly silent.  However, let anyone else start to deport illegal criminal aliens and you are completely out of bounds in your actions.
 

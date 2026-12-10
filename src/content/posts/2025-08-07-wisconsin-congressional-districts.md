@@ -4,7 +4,6 @@ description: "Seeing as State congressional districts are all the talk of the to
 date: 2025-08-07
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 ***Seeing as State congressional districts are all the talk of the town, lets look at Wisconsin.***
 

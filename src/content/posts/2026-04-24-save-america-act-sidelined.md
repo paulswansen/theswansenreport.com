@@ -4,7 +4,6 @@ description: "For Shame! Senate Republicans Bench Trump’s Voting Bill"
 date: 2026-04-24
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 For Shame!
 

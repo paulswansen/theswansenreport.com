@@ -4,7 +4,6 @@ description: "Gee what could possible go wrong? Rockville Makes History: City Co
 date: 2026-11-17
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Gee what could possible go wrong?
 

@@ -4,7 +4,6 @@ description: "Follow-up video to the LG spying story. Yes, it's long. https://yo
 date: 2026-09-08
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Follow-up video to the LG spying story. Yes, it's long.
 https://youtu.be/6IFVTcM28KA?si=rO\_3F0K3ikiQemRv

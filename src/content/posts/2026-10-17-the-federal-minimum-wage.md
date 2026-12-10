@@ -4,7 +4,6 @@ description: "The Federal Minimum Wage Has Been Basically Repealed Without Congr
 date: 2026-10-17
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [The Federal Minimum Wage Has Been Basically Repealed Without Congress Lifting a Finger](https://townhall.com/news/dmitri-bolt/2026/10/16/the-federal-minimum-wage-has-been-repealed-well-kind-of-n2684809)
 

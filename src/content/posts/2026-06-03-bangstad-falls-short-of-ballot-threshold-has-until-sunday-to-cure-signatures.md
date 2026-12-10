@@ -4,7 +4,6 @@ description: "Bangstad Falls Short of Ballot Threshold, Has Until Sunday to Cure
 date: 2026-06-03
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 **Bangstad Falls Short of Ballot Threshold, Has Until Sunday to Cure Signatures**
 

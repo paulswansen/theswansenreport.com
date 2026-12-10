@@ -4,7 +4,6 @@ description: "Let’s remember that no one is above the law. https://youtu.be/e1
 date: 2026-07-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Let’s remember that ***no one*** is above the law.
 

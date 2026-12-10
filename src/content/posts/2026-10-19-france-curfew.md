@@ -4,7 +4,6 @@ description: "France orders night curfews after weekend riots; about 2,400 arres
 date: 2026-10-19
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **France orders night curfews after weekend riots; about 2,400 arrested**
 

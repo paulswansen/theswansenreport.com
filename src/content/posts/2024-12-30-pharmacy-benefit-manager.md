@@ -4,7 +4,6 @@ description: "Please read the following either before or after you listen to par
 date: 2024-12-30
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Please read the following either before or after you listen to part or all of - [***Brigham Buhler: UnitedHealthcare CEO Assassination, & the Mass Monetization of Chronic Illness***](https://tuckercarlson.com/tucker-show-brigham-buhler)
 

@@ -4,7 +4,6 @@ description: "'OUTRAGEOUS': Border Patrol head tears into Minnesota Dems' take o
 date: 2026-01-13
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 'OUTRAGEOUS': Border Patrol head tears into Minnesota Dems' take on ICE shooting
 

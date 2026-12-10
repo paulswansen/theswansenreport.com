@@ -4,7 +4,6 @@ description: "The U.S. Supreme Court began its December argument session Monday.
 date: 2026-11-30
 beat: statewide
 tags: ["National", "Courts", "Immigration"]
-draft: true
 ---
 The U.S. Supreme Court began its December argument session Monday. Four cases are on the docket for the first three days, and the most closely watched comes last.
 

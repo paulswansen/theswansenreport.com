@@ -4,7 +4,6 @@ description: "UW being a state public institution, we, the residents of the Stat
 date: 2025-06-05
 beat: statewide
 tags: []
-draft: true
 ---
 UW being a state public institution, we, the residents of the State of Wisconsin have a right to know who these people are.
 

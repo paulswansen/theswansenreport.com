@@ -4,7 +4,6 @@ description: "That Cheap Vizio TV Is Watching You Back — And Walmart Is Making
 date: 2026-05-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **That Cheap Vizio TV Is Watching You Back — And Walmart Is Making Billions From It**
 If you bought a Vizio television recently and wondered why it wouldn't turn on until you created a Walmart account, you weren't imagining things. That's by design — and it's the centerpiece of one of the most sophisticated consumer surveillance operations in American retail.

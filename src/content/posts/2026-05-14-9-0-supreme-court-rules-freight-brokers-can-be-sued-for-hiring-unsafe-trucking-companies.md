@@ -4,7 +4,6 @@ description: "9-0: Supreme Court Rules Freight Brokers Can Be Sued for Hiring Un
 date: 2026-05-14
 beat: statewide
 tags: ["Courts"]
-draft: true
 ---
 **9-0: Supreme Court Rules Freight Brokers Can Be Sued for Hiring Unsafe Trucking Companies**
 

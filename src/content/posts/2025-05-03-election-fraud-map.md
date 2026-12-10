@@ -4,7 +4,6 @@ description: "Election Fraud Map A Sampling of Proven Instances of Election Frau
 date: 2025-05-03
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 [Election Fraud Map](https://electionfraud.heritage.org/)
 

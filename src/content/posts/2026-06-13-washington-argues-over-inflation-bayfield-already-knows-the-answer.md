@@ -4,7 +4,6 @@ description: "A senior White House official is publicly urging the Federal Reser
 date: 2026-06-13
 beat: bayfield-county
 tags: []
-draft: true
 ---
 **A senior White House official is publicly urging the Federal Reserve not to raise interest rates, arguing this spring's inflation is an energy shock rather than an overheating economy. Up here, where gas prices have already been among the highest in the state, the debate over what's causing it matters less than what it's doing to the summer season.**
 

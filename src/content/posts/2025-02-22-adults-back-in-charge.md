@@ -4,7 +4,6 @@ description: "It is comforting and great to see the adults back in charge of our
 date: 2025-02-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 It is comforting and great to see the adults back in charge of our country.
 

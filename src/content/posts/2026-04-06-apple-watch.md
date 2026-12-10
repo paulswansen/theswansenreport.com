@@ -4,7 +4,6 @@ description: "So those of you who own and wear either of these watches, a questi
 date: 2026-04-06
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 So those of you who own and wear either of these watches, a question.  How either annoying or problematic is having to take off the watch and recharge?
 

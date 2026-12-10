@@ -4,7 +4,6 @@ description: "A Democratic effort to redraw Wisconsin's congressional district l
 date: 2026-04-28
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 A Democratic effort to redraw Wisconsin's congressional district lines before the November midterm election is effectively over, after a three-judge panel dismissed the lawsuit last month — a ruling that locks in the current Republican-friendly map for 2026.
 

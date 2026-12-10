@@ -4,7 +4,6 @@ description: "Gee, what could possibly go wrong??? Zohran Mamdani’s new NYC te
 date: 2026-01-05
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Gee, what could possibly go wrong???
 

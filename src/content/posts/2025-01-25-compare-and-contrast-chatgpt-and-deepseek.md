@@ -4,7 +4,6 @@ description: "Using ChatGPT 4o and Deepseek R1 ChatGPT - Ghee and tallow are bot
 date: 2025-01-25
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Using ChatGPT 4o and Deepseek R1
 

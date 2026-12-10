@@ -4,7 +4,6 @@ description: "Time to fire up Bill Blaster... House GOP’s Immigration Bill Gra
 date: 2025-01-02
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 Time to fire up Bill Blaster...
 

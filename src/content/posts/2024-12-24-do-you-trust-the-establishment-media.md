@@ -4,7 +4,6 @@ description: "New York City Has Lost Control of Crime This appears to be nothing
 date: 2024-12-24
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 [New York City Has Lost Control of Crime](https://www.theatlantic.com/ideas/archive/2024/12/new-york-city-has-lost-control-crime/681149/)
 

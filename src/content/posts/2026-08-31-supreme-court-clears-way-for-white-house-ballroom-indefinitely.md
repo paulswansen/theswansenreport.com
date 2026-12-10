@@ -4,7 +4,6 @@ description: "Trump wins yet again.. The Supreme Court ruled Monday that he can 
 date: 2026-08-31
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Trump wins yet again.. The Supreme Court ruled Monday that he can move forward indefinitely with the new White House ballroom, a project that's been fighting through the courts for months.
 

@@ -4,7 +4,6 @@ description: "Standard underground utility marking colors per the APWA (American
 date: 2026-05-15
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Standard underground utility marking colors per the APWA (American Public Works Association) uniform color code:
 

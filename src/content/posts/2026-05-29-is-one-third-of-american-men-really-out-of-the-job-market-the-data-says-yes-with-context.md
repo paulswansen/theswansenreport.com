@@ -4,7 +4,6 @@ description: "Is One Third of American Men Really Out of the Job Market? The Dat
 date: 2026-05-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Is One Third of American Men Really Out of the Job Market? The Data Says Yes — With Context.**
 

@@ -4,7 +4,6 @@ description: "AOC Blames Accounting Firm Deloitte for Polluting Rivers. Deloitte
 date: 2026-04-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **AOC Blames Accounting Firm Deloitte for Polluting Rivers. Deloitte Does Taxes.**
 

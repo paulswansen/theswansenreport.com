@@ -4,7 +4,6 @@ description: "Only in a government bureaucracy does this continue to make sense.
 date: 2025-02-10
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Only in a government bureaucracy does this continue to make sense.
 

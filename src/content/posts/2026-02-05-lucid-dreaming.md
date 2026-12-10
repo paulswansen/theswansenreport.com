@@ -4,7 +4,6 @@ description: "Christopher Nolan has long been fascinated by how the mind constru
 date: 2026-02-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [**Christopher Nolan**](//generic-entity?number=0) has long been fascinated by how the mind constructs reality—especially the blurred boundary between **dreams and waking consciousness**. His most direct exploration of lucid dreaming appears in the film [**Inception**](//generic-entity?number=1)**(2010)**, but the theme appears throughout his work (e.g., *Memento*, *The Prestige*, *Tenet*), all of which deal with perception, memory, and subjective reality.
 

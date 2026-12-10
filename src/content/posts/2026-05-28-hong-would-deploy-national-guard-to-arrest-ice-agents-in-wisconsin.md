@@ -4,7 +4,6 @@ description: "Hong Would Deploy National Guard to Arrest ICE Agents in Wisconsin
 date: 2026-05-28
 beat: statewide
 tags: ["Immigration"]
-draft: true
 ---
 **Hong Would Deploy National Guard to Arrest ICE Agents in Wisconsin**
 

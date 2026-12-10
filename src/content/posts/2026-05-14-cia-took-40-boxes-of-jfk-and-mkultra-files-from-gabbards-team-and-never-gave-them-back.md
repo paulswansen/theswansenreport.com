@@ -4,7 +4,6 @@ description: "CIA Took 40 Boxes of JFK and MKUltra Files From Gabbard's Team —
 date: 2026-05-14
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **CIA Took 40 Boxes of JFK and MKUltra Files From Gabbard's Team — and Never Gave Them Back**
 

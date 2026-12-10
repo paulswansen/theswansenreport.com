@@ -4,7 +4,6 @@ description: "Debt or Fraud?"
 date: 2026-09-03
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

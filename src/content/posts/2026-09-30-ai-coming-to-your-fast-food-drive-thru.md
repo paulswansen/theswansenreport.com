@@ -4,7 +4,6 @@ description: "McDonald's bets $8.5 billion on AI drive-thrus — even though the
 date: 2026-09-30
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 # [McDonald's bets $8.5 billion on AI drive-thrus — even though they get more orders wrong than humans. So why is it rolling out Archy?](https://moneywise.com/news/top-stories/mcdonalds-ai-drive-thru-archy-investment)
 

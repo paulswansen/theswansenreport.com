@@ -4,7 +4,6 @@ description: "SITREP: U.S. Strategic Interests in Panama and Weaponized Migratio
 date: 2025-03-15
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [SITREP: U.S. Strategic Interests in Panama and Weaponized Migration](https://warroom.org/sitrep-u-s-strategic-interests-in-panama-and-weaponized-migration/)
 

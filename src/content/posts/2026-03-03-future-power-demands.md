@@ -4,7 +4,6 @@ description: "Visualizing Data Center Power Surge Before White House Meets With 
 date: 2026-03-03
 beat: statewide
 tags: ["National", "Data centers"]
-draft: true
 ---
 [Visualizing Data Center Power Surge Before White House Meets With Big Tech](https://www.zerohedge.com/ai/visualizing-data-center-power-surge-white-house-meets-big-tech)
 

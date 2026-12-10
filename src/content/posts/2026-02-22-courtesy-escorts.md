@@ -4,7 +4,6 @@ description: "The third paragraph here is the important one. Why and how has thi
 date: 2026-02-22
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 ```
 The third paragraph here is the important one.  Why and how has this been going on and who is paying for it?  Are congressional members so inept as to not know how to enter and aniport and make their way to the correct gate for their flight?  Those in Congress who need this type of

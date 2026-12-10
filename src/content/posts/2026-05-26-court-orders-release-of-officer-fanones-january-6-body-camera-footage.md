@@ -4,7 +4,6 @@ description: "Court Orders Release of Officer Fanone's January 6 Body Camera Foo
 date: 2026-05-26
 beat: statewide
 tags: ["National", "Courts", "January 6"]
-draft: true
 ---
 **Court Orders Release of Officer Fanone's January 6 Body Camera Footage**
 

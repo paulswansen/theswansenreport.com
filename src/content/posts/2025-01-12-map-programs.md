@@ -4,7 +4,6 @@ description: "Map Programs Is anyone working on integration of AI and mapping pr
 date: 2025-01-12
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Map Programs
 

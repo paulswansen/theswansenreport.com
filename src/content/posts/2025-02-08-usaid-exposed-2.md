@@ -4,7 +4,6 @@ description: "USAID Exposed: Everything You Need to Know Featuring Mike Benz htt
 date: 2025-02-08
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [USAID Exposed: Everything You Need to Know Featuring Mike Benz](https://www.youtube.com/live/mrtnQopezaA?si=GlFciXpslNBFp1G0)
 

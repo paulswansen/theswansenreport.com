@@ -4,7 +4,6 @@ description: "This is pretty straightforward."
 date: 2025-05-05
 beat: statewide
 tags: ["National", "Immigration", "Humor"]
-draft: true
 ---
 This is pretty straightforward.
 

@@ -4,7 +4,6 @@ description: "Such great concern for the environment. What happened? New Tesla D
 date: 2025-03-18
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Such great concern for the environment.  What happened?
 

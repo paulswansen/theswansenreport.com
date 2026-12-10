@@ -4,7 +4,6 @@ description: "Something's been circulating on social media this week about Walma
 date: 2026-06-12
 beat: statewide
 tags: []
-draft: true
 ---
 Something's been circulating on social media this week about Walmart selling you a TV that "watches everything you do and reports it back to their $6.4 billion advertising machine." The framing is a little breathless, but the underlying story is real — and worth understanding clearly.
 Here's what's actually happening.

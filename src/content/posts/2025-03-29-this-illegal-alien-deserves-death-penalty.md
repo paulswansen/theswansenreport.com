@@ -4,7 +4,6 @@ description: "Judge James Boasberg and his minions continue to fight to have the
 date: 2025-03-29
 beat: statewide
 tags: ["National", "Courts", "Immigration"]
-draft: true
 ---
 Judge James Boasberg and his minions continue to fight to have these types of illegals remain here in the U.S..
 

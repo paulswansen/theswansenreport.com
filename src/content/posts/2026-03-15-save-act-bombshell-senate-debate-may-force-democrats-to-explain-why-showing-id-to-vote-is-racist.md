@@ -4,7 +4,6 @@ description: "Bravo! In fact anyone in opposition to showing an ID to vote, need
 date: 2026-03-15
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Bravo!  In fact anyone in opposition to showing an ID to vote, needs to clearly and calmly explain their reasoning.
 

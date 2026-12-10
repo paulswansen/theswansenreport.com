@@ -4,7 +4,6 @@ description: "Operation Northwoods What It Was Operation Northwoods was a series
 date: 2026-04-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 # Operation Northwoods
 

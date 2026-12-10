@@ -4,7 +4,6 @@ description: "An abridged posting due to the holidays. SCOTUStoday for Tuesday, 
 date: 2025-12-23
 beat: statewide
 tags: ["National", "Courts", "Immigration"]
-draft: true
 ---
 An abridged posting due to the holidays.
 

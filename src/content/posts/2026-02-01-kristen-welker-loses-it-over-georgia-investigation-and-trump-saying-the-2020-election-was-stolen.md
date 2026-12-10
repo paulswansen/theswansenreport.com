@@ -4,7 +4,6 @@ description: "Yet another case of headline writers not knowing what the article 
 date: 2026-02-01
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 ***Yet another case of headline writers not knowing what the article is about and simply guessing what the headline should be about.***
 

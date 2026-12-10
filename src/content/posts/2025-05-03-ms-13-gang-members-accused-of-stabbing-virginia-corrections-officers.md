@@ -4,7 +4,6 @@ description: "So these are the types of individuals that the Democrats and their
 date: 2025-05-03
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 So these are the types of individuals that the Democrats and their minions are supporting to continue to stay in the United States?
 

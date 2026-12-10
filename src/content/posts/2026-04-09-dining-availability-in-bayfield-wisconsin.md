@@ -4,7 +4,6 @@ description: "DINING AVAILABILITY BY DAY Last Updated 04/06/2026 Please Call Ahe
 date: 2026-04-09
 beat: south-shore
 tags: []
-draft: true
 ---
 [DINING AVAILABILITY BY DAY](https://assets.simpleviewinc.com/simpleview/image/upload/v1/clients/bayfieldwi/Dining_04_06_2026_008f96cd-36a7-471b-8248-d4112a2e844f.pdf)
 

@@ -4,7 +4,6 @@ description: "TSA is at work today, with no paychecks in sight. Congress began a
 date: 2026-03-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 TSA is at work today, with no paychecks in sight. Congress began a 4-day weekend fully paid.
 

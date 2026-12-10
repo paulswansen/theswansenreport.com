@@ -4,7 +4,6 @@ description: "Compare and Contrast. https://rumble.com/v6z5d0k-bannon-you-dont-s
 date: 2025-09-19
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Compare and Contrast.
 

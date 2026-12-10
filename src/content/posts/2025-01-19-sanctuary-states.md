@@ -4,7 +4,6 @@ description: "Really Oregon? You have an estimated 110,000 - 200,000 Illegal cri
 date: 2025-01-19
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 Really Oregon?  You have an estimated 110,000 - 200,000  Illegal criminal aliens in your state.
 

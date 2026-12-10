@@ -4,7 +4,6 @@ description: "Christopher B. Briggs - bio https://youtu.be/w72dxNPuGEY?si=Lfxb8G
 date: 2026-01-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [**Christopher B. Briggs - bio**](https://www.independent.org/person/christopher-b-briggs/)
 

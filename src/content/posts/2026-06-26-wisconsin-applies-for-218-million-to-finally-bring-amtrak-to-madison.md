@@ -4,7 +4,6 @@ description: "Fifteen years after Scott Walker killed Wisconsin's passenger rail
 date: 2026-06-26
 beat: statewide
 tags: []
-draft: true
 ---
 Fifteen years after Scott Walker killed Wisconsin's passenger rail future and sent two Milwaukee-built trains to Nigeria, Governor Tony Evers is trying again.
 

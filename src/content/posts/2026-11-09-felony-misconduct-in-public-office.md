@@ -4,7 +4,6 @@ description: "And will anyone take this to it’s full conclusion? Coverup of Mi
 date: 2026-11-09
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 # And will anyone take this to it’s full conclusion?
 

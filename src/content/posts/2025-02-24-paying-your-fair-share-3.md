@@ -4,7 +4,6 @@ description: "I have seen over the past four years and maybe more, Democrats and
 date: 2025-02-24
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 I have seen over the past four years and maybe more, Democrats and their minions bemoaning the fact that millionaires aren’t paying their fair share.
 

@@ -4,7 +4,6 @@ description: "Black Friday Redux..."
 date: 2025-12-04
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

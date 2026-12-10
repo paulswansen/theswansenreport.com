@@ -4,7 +4,6 @@ description: "EBT and SNAP"
 date: 2025-10-31
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

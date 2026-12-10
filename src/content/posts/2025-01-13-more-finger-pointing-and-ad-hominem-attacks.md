@@ -4,7 +4,6 @@ description: "Here's Who Maxine Waters Is Blaming for California's Disastrous Re
 date: 2025-01-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Here's Who Maxine Waters Is Blaming for California's Disastrous Response to the Fires](https://townhall.com/tipsheet/guybenson/2025/01/13/unreal-a-dem-congresswomans-unhinged-blame-game-scapegoat-on-the-california-fire-n2650390)
 

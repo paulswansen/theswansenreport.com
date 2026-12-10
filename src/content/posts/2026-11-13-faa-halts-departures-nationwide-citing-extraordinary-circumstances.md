@@ -4,7 +4,6 @@ description: "FAA halts departures nationwide, citing “extraordinary circumsta
 date: 2026-11-13
 beat: south-shore
 tags: []
-draft: true
 ---
 **FAA halts departures nationwide, citing “extraordinary circumstances”**
 

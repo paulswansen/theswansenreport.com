@@ -4,7 +4,6 @@ description: "SNAP Enrollment Declines Dramatically Amid Fraud Crackdown."
 date: 2026-08-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [SNAP Enrollment Declines Dramatically Amid Fraud Crackdown.](https://thenationalpulse.com/2026/08/21/snap-enrollment-declines-dramatically-amid-fraud-crackdown/)
 

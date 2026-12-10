@@ -4,7 +4,6 @@ description: "A clear understanding of the lawfare and judicial activism current
 date: 2025-04-09
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 A clear understanding of the lawfare and judicial activism currently being exercised by the Democrats and their minions.
 

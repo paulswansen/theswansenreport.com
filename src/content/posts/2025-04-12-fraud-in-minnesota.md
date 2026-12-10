@@ -4,7 +4,6 @@ description: "And to think that there were those who wanted the Governor Of Minn
 date: 2025-04-12
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 And to think that there were those who wanted the Governor Of Minnesota to become Vice President of the United States!  Yikes!!!
 

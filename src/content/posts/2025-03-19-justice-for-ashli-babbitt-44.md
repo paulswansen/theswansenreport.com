@@ -4,7 +4,6 @@ description: "It’s been 1531 days since the murder of Ashli Babbitt, and Micha
 date: 2025-03-19
 beat: statewide
 tags: ["National", "January 6", "Artificial intelligence"]
-draft: true
 ---
 It’s been 1531 days since the murder of Ashli Babbitt, and Michael Byrd is still walking around free.
 

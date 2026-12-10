@@ -4,7 +4,6 @@ description: "Vote YES on All Three Wisconsin Constitutional Amendments on Nov. 
 date: 2026-10-24
 beat: statewide
 tags: []
-draft: true
 ---
 [Vote YES on All Three Wisconsin Constitutional Amendments on Nov. 3](https://www.wisconsinrightnow.com/vote-yes-on-all-three-wisconsin-constitutional-amendments/)
 

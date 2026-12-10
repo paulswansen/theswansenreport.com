@@ -4,7 +4,6 @@ description: "Do the parties involved in this kerfuffle have nothing better to d
 date: 2025-05-09
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Do the parties involved in this kerfuffle have nothing better to do?  Is it really so important that the courts need to get involved?
 

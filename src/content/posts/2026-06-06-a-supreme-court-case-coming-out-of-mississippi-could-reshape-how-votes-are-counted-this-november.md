@@ -4,7 +4,6 @@ description: "This is important as they are continuing tocount ballots in the Ca
 date: 2026-06-06
 beat: statewide
 tags: ["Elections", "Courts"]
-draft: true
 ---
 **This is important as they are continuing to****count ballots in the California elections held earlier this week.**
 

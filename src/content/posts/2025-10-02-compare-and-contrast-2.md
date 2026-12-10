@@ -4,7 +4,6 @@ description: "Compare and contrast. Wondering about getting the Ray-Ban Meta (Ge
 date: 2025-10-02
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Compare and contrast.
 Wondering about getting the Ray-Ban Meta (Gen 2) instead of the AirPods Pro 3 .

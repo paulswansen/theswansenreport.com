@@ -4,7 +4,6 @@ description: "The disingenuous and sham nature of the Democrats and their minion
 date: 2025-04-20
 beat: statewide
 tags: ["National", "Courts", "Immigration"]
-draft: true
 ---
 The disingenuous and sham nature of the Democrats and their minions continues to grow and show up like a bad rash.
 

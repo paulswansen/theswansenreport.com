@@ -4,7 +4,6 @@ description: "It appears yet another instance of low information voters. Des Moi
 date: 2025-11-08
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 It appears yet another instance of low information voters.
 

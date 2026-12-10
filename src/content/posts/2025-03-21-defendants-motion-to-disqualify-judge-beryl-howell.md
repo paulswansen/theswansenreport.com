@@ -4,7 +4,6 @@ description: "Here are the key points of the Defendant's Motion to Disqualify Ju
 date: 2025-03-21
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Here are the key points of the [Defendant's Motion to Disqualify Judge Beryl Howell:](https://cdn.prod.website-files.com/65a5dbf7ffda034a47a316a2/67ddbfb4f6e170fa00b1b4ef_DQ_Motion.pdf)
 

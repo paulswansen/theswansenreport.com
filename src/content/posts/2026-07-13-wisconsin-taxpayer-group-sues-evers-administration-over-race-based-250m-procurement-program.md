@@ -4,7 +4,6 @@ description: "A Wisconsin taxpayer association has sued Gov. Tony Evers and Depa
 date: 2026-07-13
 beat: statewide
 tags: []
-draft: true
 ---
 A Wisconsin taxpayer association has sued Gov. Tony Evers and Department of Administration Secretary Kathy Blumenfeld, challenging a state procurement program that steers hundreds of millions of dollars a year based on race.
 

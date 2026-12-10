@@ -4,7 +4,6 @@ description: "And will anyone be held accountable for the missing records? Where
 date: 2026-04-06
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And will anyone be held accountable for the missing records?
 

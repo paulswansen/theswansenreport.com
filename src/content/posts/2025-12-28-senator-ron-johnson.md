@@ -4,7 +4,6 @@ description: "Wisconsin Senator Ron Johnson on the fraud in Minnesota. https://y
 date: 2025-12-28
 beat: statewide
 tags: ["Minnesota"]
-draft: true
 ---
 Wisconsin Senator Ron Johnson on the fraud in Minnesota.
 

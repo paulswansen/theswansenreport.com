@@ -4,7 +4,6 @@ description: "NEW: Details emerge on potential Somali-linked fraud in Minnesota 
 date: 2026-01-31
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 NEW: Details emerge on potential Somali-linked fraud in Minnesota
 

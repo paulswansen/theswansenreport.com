@@ -4,7 +4,6 @@ description: "More problems for the previous administration. 82,000 pages of ema
 date: 2025-03-13
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 More problems for the previous administration.
 

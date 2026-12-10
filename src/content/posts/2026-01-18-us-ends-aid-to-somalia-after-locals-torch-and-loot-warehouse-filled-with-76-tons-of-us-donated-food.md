@@ -4,7 +4,6 @@ description: "All fine and well with this action and now how about taking action
 date: 2026-01-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 All fine and well with this action and now how about taking action closer to home such as in Minnesota?
 

@@ -4,7 +4,6 @@ description: "The Airline WiFi Revolution Is Finally Here — And Starlink Is Wi
 date: 2026-05-16
 beat: statewide
 tags: []
-draft: true
 ---
 **The Airline WiFi Revolution Is Finally Here — And Starlink Is Winning**
 

@@ -4,7 +4,6 @@ description: "A Dying Student, Handcuffed Police, and a British Accountability C
 date: 2026-06-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **A Dying Student, Handcuffed Police, and a British Accountability Crisis Now Being Exported to American Politics**
 

@@ -4,7 +4,6 @@ description: "ChemTrails The Spark — 1996 Chemtrail conspiracy theories began 
 date: 2026-03-14
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 [**ChemTrails**](https://gettr.com/post/p3y6dmo4544)
 

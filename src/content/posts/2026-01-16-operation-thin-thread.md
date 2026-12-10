@@ -4,7 +4,6 @@ description: "Thin Thread. Operation ThinThread was a highly classified U.S. Nat
 date: 2026-01-16
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Thin Thread.**
 

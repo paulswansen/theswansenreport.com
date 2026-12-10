@@ -4,7 +4,6 @@ description: "Wisconsin K-12 officials challenge Trump demands to quash DEI, say
 date: 2025-04-12
 beat: statewide
 tags: ["Minnesota"]
-draft: true
 ---
 [Wisconsin K-12 officials challenge Trump demands to quash DEI, saying they appear ‘unlawful'](https://www.usatoday.com/story/news/education/2025/04/10/wisconsin-k-12-agency-has-not-signed-off-on-trump-anti-dei-demands/83013468007/?gnt-cfr=1&gca-cat=p)
 

@@ -4,7 +4,6 @@ description: "Background • Born: 1987, in Hawaii (raised in Colorado). • Edu
 date: 2025-08-31
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Background
 

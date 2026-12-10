@@ -4,7 +4,6 @@ description: "Neenah Foundry Company, located in Neenah, Wisconsin, is a histori
 date: 2025-07-30
 beat: statewide
 tags: []
-draft: true
 ---
 Neenah Foundry Company, located in Neenah, Wisconsin, is a historically significant and prominent manufacturer of cast iron products, particularly renowned for its municipal and construction castings. Its long history, range of products, and impact on the local community make it a notable entity.
 

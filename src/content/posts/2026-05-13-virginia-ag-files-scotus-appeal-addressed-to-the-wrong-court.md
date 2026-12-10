@@ -4,7 +4,6 @@ description: "Virginia AG Files SCOTUS Appeal — Addressed to the Wrong Court V
 date: 2026-05-13
 beat: statewide
 tags: ["Elections", "Courts"]
-draft: true
 ---
 **Virginia AG Files SCOTUS Appeal — Addressed to the Wrong Court**
 

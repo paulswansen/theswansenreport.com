@@ -4,7 +4,6 @@ description: "Maybe this will assist those who continue to have issues understan
 date: 2025-05-02
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 ***Maybe this will assist those who continue to have issues understanding the Constitution of the United States.***
 

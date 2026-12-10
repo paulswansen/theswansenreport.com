@@ -4,7 +4,6 @@ description: "Wisconsin Strikes $1.9 Billion Bipartisan Deal: Property Tax Relie
 date: 2026-05-12
 beat: statewide
 tags: []
-draft: true
 ---
 Wisconsin Strikes $1.9 Billion Bipartisan Deal: Property Tax Relief, $600 Checks, No Tax on Tips or Overtime
 In a rare act of bipartisan cooperation, Gov. Tony Evers and Republican legislative leaders announced Monday they have reached a nearly $1.9 billion deal to return a portion of Wisconsin's massive budget surplus directly to taxpayers — with rebate checks, property tax relief, and permanent elimination of state income tax on tips and overtime.

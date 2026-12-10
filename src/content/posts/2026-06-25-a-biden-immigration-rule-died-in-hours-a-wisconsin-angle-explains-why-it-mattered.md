@@ -4,7 +4,6 @@ description: "A federal judge in Texas quietly ended a Biden-era immigration rul
 date: 2026-06-25
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 A federal judge in Texas quietly ended a Biden-era immigration rule Monday — not after months of litigation, but within hours of a lawsuit being filed. The speed wasn't a coincidence. It was the point.
 

@@ -4,7 +4,6 @@ description: "Tuesday February 18, 2025"
 date: 2025-02-18
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

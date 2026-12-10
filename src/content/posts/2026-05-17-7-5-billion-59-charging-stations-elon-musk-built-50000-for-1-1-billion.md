@@ -4,7 +4,6 @@ description: "$7.5 Billion. 59 Charging Stations. Elon Musk Built 50,000 for $1.
 date: 2026-05-17
 beat: statewide
 tags: []
-draft: true
 ---
 **$7.5 Billion. 59 Charging Stations. Elon Musk Built 50,000 for $1.1 Billion.**
 

@@ -4,7 +4,6 @@ description: "Biden's FBI paid anti-Trump 'Sedition Hunters' as informants in J6
 date: 2026-01-21
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 [Biden's FBI paid anti-Trump 'Sedition Hunters' as informants in J6, Arctic Frost probes, memos show](https://justthenews.com/government/federal-agencies/biden-era-fbi-paid-anti-trump-sedition-hunters-informants-j6-arctic)
 

@@ -4,7 +4,6 @@ description: "Paddle Up: What to Know About the Apostle Islands Kayak Season 202
 date: 2026-05-07
 beat: south-shore
 tags: []
-draft: true
 ---
 Paddle Up: What to Know About the Apostle Islands Kayak Season 2026
 

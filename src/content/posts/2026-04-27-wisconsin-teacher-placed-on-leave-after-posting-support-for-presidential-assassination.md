@@ -4,7 +4,6 @@ description: "A Kaukauna, Wisconsin high school teacher has been placed on admin
 date: 2026-04-27
 beat: statewide
 tags: []
-draft: true
 ---
 A Kaukauna, Wisconsin high school teacher has been placed on administrative leave after posting a message on social media that appeared to celebrate the idea of presidential assassination, according to multiple Wisconsin news outlets.
 

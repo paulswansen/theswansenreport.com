@@ -4,7 +4,6 @@ description: "'This Was a Vortex of Fraud': Feeding Our Future Ringleader Gets 4
 date: 2026-05-21
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 ## 'This Was a Vortex of Fraud': Feeding Our Future Ringleader Gets 41.5 Years, $243 Million Restitution
 

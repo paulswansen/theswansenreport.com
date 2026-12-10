@@ -4,7 +4,6 @@ description: "The Overton Window and Color Revolutions concepts are related in t
 date: 2025-02-13
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 The Overton Window and Color Revolutions concepts are related in that both deal with shifts in societal and political norms to enable significant change. However, they operate in different but complementary spheres. Below is an explanation of their relationship:
 

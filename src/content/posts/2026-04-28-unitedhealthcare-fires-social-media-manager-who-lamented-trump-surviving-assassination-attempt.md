@@ -4,7 +4,6 @@ description: "UnitedHealthcare has fired a social media manager after she posted
 date: 2026-04-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 UnitedHealthcare has fired a social media manager after she posted a TikTok video expressing disappointment that Saturday night's assassination attempt on President Trump at the White House Correspondents' Dinner had failed — a move that drew immediate backlash given the company's own recent history with political violence.
 

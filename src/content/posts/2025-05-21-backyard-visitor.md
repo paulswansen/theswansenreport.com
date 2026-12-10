@@ -4,7 +4,6 @@ description: "https://youtu.be/3Nf2qB-ImAw?si=WYdLUbE-INY4Lex4"
 date: 2025-05-21
 beat: south-shore
 tags: []
-draft: true
 ---
 https://youtu.be/3Nf2qB-ImAw?si=WYdLUbE-INY4Lex4
 

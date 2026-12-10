@@ -4,7 +4,6 @@ description: "Where to Check-In Lakeside classic - Seagull Bay-A Lakeside Motel 
 date: 2025-05-29
 beat: south-shore
 tags: []
-draft: true
 ---
 ***Where to Check-In***
 

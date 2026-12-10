@@ -4,7 +4,6 @@ description: "President Trump’s Bold Plans for Government Reform President Don
 date: 2025-03-14
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 President Trump’s Bold Plans for Government Reform
 

@@ -4,7 +4,6 @@ description: "Thune Announces Senate Republican Committee Assignments for the 11
 date: 2024-12-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Thune Announces Senate Republican Committee Assignments for the 119th Congress](https://www.thune.senate.gov/public/index.cfm/press-releases?ID=35D445C9-906D-4766-B50E-75E53D511A31)
 

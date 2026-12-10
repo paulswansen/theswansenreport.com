@@ -4,7 +4,6 @@ description: "Are your property tax dollares being spent wisely? Here in Wiscons
 date: 2025-12-28
 beat: statewide
 tags: []
-draft: true
 ---
 Are your property tax dollares being spent wisely?  Here in Wisconsin, homeowners are wondering how to pay their increased property tax bills.
 

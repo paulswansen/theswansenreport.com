@@ -4,7 +4,6 @@ description: "89 democrats beg Trump to allow sexual mutilation of children. Inc
 date: 2025-02-26
 beat: statewide
 tags: []
-draft: true
 ---
 [89 democrats beg Trump to allow sexual mutilation of children.](https://balint.house.gov/uploadedfiles/balint_letter_to_trump_02.26.2025.pdf)
 

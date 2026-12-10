@@ -4,7 +4,6 @@ description: "https://youtu.be/76Z4KjpPOzQ?si=jCby\\FjSLamzs1Kj"
 date: 2026-07-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 https://youtu.be/76Z4KjpPOzQ?si=jCby\_FjSLamzs1Kj
 

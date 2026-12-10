@@ -4,7 +4,6 @@ description: "Who knew that William Shakespeare would have foreseen Senator Cory
 date: 2025-04-06
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Who knew that William Shakespeare would have foreseen Senator Cory Booker in 2025?**
 

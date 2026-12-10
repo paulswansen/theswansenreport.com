@@ -4,7 +4,6 @@ description: "Curious response or maybe not given the the current state of the D
 date: 2025-03-15
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Curious response or maybe not given the the current state of the Democrat party
 

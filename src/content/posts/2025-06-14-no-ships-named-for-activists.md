@@ -4,7 +4,6 @@ description: "https://youtube.com/shorts/Uc-SMifOk8c?si=hk5FIrxVQYUvc-Vg"
 date: 2025-06-14
 beat: statewide
 tags: []
-draft: true
 ---
 https://youtube.com/shorts/Uc-SMifOk8c?si=hk5FIrxVQYUvc-Vg
 

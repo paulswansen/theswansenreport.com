@@ -4,7 +4,6 @@ description: "And these are just the one’s being reported upon. How many other
 date: 2026-09-21
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 And these are just the one’s being reported upon.  How many others are still under investigation?  And why and how are these being uncovered when those on the left continue to bloviate that nothing of the sort goes on?
 

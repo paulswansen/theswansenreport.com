@@ -4,7 +4,6 @@ description: "Compare and contrast…What’s wrong with this picture? Who’s g
 date: 2025-10-17
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Compare and contrast…What’s wrong with this picture?
 

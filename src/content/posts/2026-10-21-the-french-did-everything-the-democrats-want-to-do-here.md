@@ -4,7 +4,6 @@ description: "https://youtube.com/shorts/Y-VSzAeShak?si=iEwnpQo-GX4B3IAo"
 date: 2026-10-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 https://youtube.com/shorts/Y-VSzAeShak?si=iEwnpQo-GX4B3IAo
 

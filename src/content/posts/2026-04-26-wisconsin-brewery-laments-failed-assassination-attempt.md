@@ -4,7 +4,6 @@ description: "Wisconsin Brewery Laments Failed Assassination Attempt Against Tru
 date: 2026-04-26
 beat: statewide
 tags: []
-draft: true
 ---
 # [Wisconsin Brewery Laments Failed Assassination Attempt Against Trump With Sick Promise to Customers](https://townhall.com/tipsheet/amy-curtis/2026/04/26/minocqua-brewing-n2675074)
 

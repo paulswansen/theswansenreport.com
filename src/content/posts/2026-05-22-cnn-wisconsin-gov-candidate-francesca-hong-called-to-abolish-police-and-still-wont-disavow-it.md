@@ -4,7 +4,6 @@ description: "CNN: Wisconsin Gov Candidate Francesca Hong Called to Abolish Poli
 date: 2026-05-22
 beat: statewide
 tags: []
-draft: true
 ---
 **CNN: Wisconsin Gov Candidate Francesca Hong Called to Abolish Police — And Still Won't Disavow It**
 

@@ -4,7 +4,6 @@ description: "Julie Kelly: Judge Boasberg Finds Trump Officials in Contempt Over
 date: 2025-04-17
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 [Julie Kelly: Judge Boasberg Finds Trump Officials in Contempt Over ‘Oral Command’—Despite SCOTUS Vacating His Orders…](https://threadreaderapp.com/thread/1912538136543977679.html)
 

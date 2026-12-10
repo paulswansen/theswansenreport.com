@@ -4,7 +4,6 @@ description: "Supporters urge MSHSL to advance amendment restricting girls’ sp
 date: 2026-10-15
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 [Supporters urge MSHSL to advance amendment restricting girls’ sports to biological females: ‘Do the right thing’](https://alphanews.org/supporters-urge-mshsl-to-advance-amendment-restricting-girls-sports-to-biological-females-do-the-right-thing/)
 

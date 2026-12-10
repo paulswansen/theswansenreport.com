@@ -4,7 +4,6 @@ description: "Bravo! Trump to announce huge foreign aid crackdown to protect US 
 date: 2025-01-20
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Bravo!
 

@@ -4,7 +4,6 @@ description: "- Can anyone with the ability to critically think respond to this 
 date: 2026-01-07
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 - Can anyone with the ability to critically think respond to this line of thinking?
 - Why do the Democrats, of for that matter anyone want to keep criminals in our neighborhood, our cities, town, state or Country?

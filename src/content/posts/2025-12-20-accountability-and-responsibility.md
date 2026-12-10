@@ -4,7 +4,6 @@ description: "Accountability and Responsibility..."
 date: 2025-12-20
 beat: statewide
 tags: ["National", "Humor"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

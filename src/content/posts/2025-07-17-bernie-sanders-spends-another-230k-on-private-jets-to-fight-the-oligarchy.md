@@ -4,7 +4,6 @@ description: "Has anyone other than Joe Rogan called Bernie out on his duplicity
 date: 2025-07-17
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Has anyone other than Joe Rogan called Bernie out on his duplicity?  Or is Bernie just someone’’s old uncle or grandfather that lives in the family basement and we just continue to ignore?
 

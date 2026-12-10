@@ -4,7 +4,6 @@ description: "Hallucinations, a current buzz word in the AI tech community is an
 date: 2025-09-23
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Hallucinations, a current buzz word in the AI tech community is and apparently has been quite prevalent in the Online Travel Agent (OTA) community for a while now.
 

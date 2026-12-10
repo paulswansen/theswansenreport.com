@@ -4,7 +4,6 @@ description: "It is press conferences like this that continue to ensure that the
 date: 2025-02-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 It is press conferences like this that continue to ensure that the Democrats have zero credibility.
 

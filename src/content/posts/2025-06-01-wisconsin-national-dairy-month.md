@@ -4,7 +4,6 @@ description: "It's June. 1st, and that means it’s time to celebrate National D
 date: 2025-06-01
 beat: statewide
 tags: []
-draft: true
 ---
 It's June. 1st, and that means it’s time to celebrate National Dairy Month here in Wisconsin.   Fly your flags proudly,
 

@@ -4,7 +4,6 @@ description: "Those Cameras on Highway 2? Here's What Dane County Just Did With 
 date: 2026-06-07
 beat: bayfield-county
 tags: []
-draft: true
 ---
 **Those Cameras on Highway 2? Here's What Dane County Just Did With Theirs.**
 

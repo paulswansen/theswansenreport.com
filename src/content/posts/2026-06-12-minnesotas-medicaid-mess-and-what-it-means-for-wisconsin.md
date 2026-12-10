@@ -4,7 +4,6 @@ description: "Minnesota's Medicaid Mess — And What It Means for Wisconsin Ever
 date: 2026-06-12
 beat: statewide
 tags: ["Minnesota"]
-draft: true
 ---
 # Minnesota's Medicaid Mess — And What It Means for Wisconsin
 

@@ -4,7 +4,6 @@ description: "Feeding Our Future: Keith Ellison caught on tape! Feeding Our Futu
 date: 2025-04-12
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 [Feeding Our Future: Keith Ellison caught on tape!](https://www.americanexperiment.org/feeding-our-future-keith-ellison-caught-on-tape/)
 

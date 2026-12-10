@@ -4,7 +4,6 @@ description: "What did the inadament object, ie: the statue, ever do to the alle
 date: 2026-10-27
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 # What did the inadament object, ie: the statue, ever do to the alledged, culprit?
 

@@ -4,7 +4,6 @@ description: "White House Chief of Staff Wiles Drops Bombshell: \"We're Going to
 date: 2026-05-12
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 **White House Chief of Staff Wiles Drops Bombshell: "We're Going to Find Out" Trump Won 2020 Swing States**
 White House Chief of Staff Susie Wiles — the most senior staffer in the Trump administration and historically the most cautious — made a striking public statement last Thursday that has set off a firestorm across the political spectrum: she believes the country is going to "find out" that President Trump actually won the swing states he lost in 2020.

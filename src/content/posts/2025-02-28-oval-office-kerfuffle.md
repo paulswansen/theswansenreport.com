@@ -4,7 +4,6 @@ description: "It has been great to see our elected officials of our Republic in 
 date: 2025-02-28
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 It has been great to see our elected officials of our Republic in action today in the Oval Office.
 

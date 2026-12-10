@@ -4,7 +4,6 @@ description: "By no means an exhaustive list AI Safety Guidelines, but maybe a s
 date: 2025-12-29
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 # *By no means an exhaustive list AI Safety Guidelines, but maybe a starting place for possibilities or suggestions.*
 

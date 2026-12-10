@@ -4,7 +4,6 @@ description: "And we wonder why no one trusted the Biden Administration? Immigra
 date: 2025-04-11
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 And we wonder why no one trusted the Biden Administration?
 

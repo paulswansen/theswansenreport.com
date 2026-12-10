@@ -4,7 +4,6 @@ description: "Mail Voting in Wisconsin Is About to Get a Lot More Complicated Tw
 date: 2026-06-13
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 # Mail Voting in Wisconsin Is About to Get a Lot More Complicated
 

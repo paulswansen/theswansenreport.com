@@ -4,7 +4,6 @@ description: "Troops Discharged Over Biden’s Vaccine Mandate to Receive Honora
 date: 2025-12-16
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 [Troops Discharged Over Biden’s Vaccine Mandate to Receive Honorable Status.](https://thenationalpulse.com/2025/12/16/troops-discharged-over-bidens-vaccine-mandate-to-receive-honorable-status/)
 

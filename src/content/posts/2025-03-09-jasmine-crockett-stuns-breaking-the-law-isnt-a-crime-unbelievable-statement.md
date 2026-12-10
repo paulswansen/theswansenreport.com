@@ -4,7 +4,6 @@ description: "This is what happens when you’re not prepared on National TV. Th
 date: 2025-03-09
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 This is what happens when you’re not prepared on National TV.  This is what occurrs when low information voters vote by the designation after the name of the individual running.
 

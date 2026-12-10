@@ -4,7 +4,6 @@ description: "Another instance where elections have consequences. Pay attention 
 date: 2025-02-20
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 Another instance where elections have consequences.  Pay attention Wisconsin Voters.
 

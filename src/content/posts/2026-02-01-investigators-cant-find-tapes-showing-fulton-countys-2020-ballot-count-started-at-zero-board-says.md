@@ -4,7 +4,6 @@ description: "And we’re just finding out abut this now? Where was the accounta
 date: 2026-02-01
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 And we’re just finding out abut this now?  Where was the accountability on Election Day 2020?  Having been a poll watcher at the beginning of election day and as election day wraps up, this is a critical process.
 

@@ -4,7 +4,6 @@ description: "At what point in time did Data Centers suddenly become the boogeym
 date: 2026-09-12
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 At what point in time did Data Centers suddenly become the boogeyman and/or a NIMBY for a majority of people? Inquiring minds want to know.
 

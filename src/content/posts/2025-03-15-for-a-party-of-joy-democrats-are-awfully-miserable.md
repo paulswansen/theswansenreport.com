@@ -4,7 +4,6 @@ description: "Democrats current state... https://youtu.be/ZAAKPJEq1Ew?si=Xe\\d6D
 date: 2025-03-15
 beat: statewide
 tags: ["National", "Elections", "Minnesota"]
-draft: true
 ---
 Democrats current state...
 

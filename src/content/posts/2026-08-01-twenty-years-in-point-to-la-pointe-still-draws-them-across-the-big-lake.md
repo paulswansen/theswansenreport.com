@@ -4,7 +4,6 @@ description: "\"Swimmers gather at Bayfield's Washington Ave Beach before Saturd
 date: 2026-08-01
 beat: south-shore
 tags: []
-draft: true
 ---
 ***"Swimmers gather at Bayfield's Washington Ave Beach before Saturday's 20th Point to La Pointe swim across Lake Superior to Madeline Island."***
 

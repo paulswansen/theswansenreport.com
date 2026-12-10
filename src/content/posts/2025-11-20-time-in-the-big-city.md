@@ -4,7 +4,6 @@ description: "A day trip yesterday to Duluth, MN. Nice to see they have cleaned 
 date: 2025-11-20
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 A day trip yesterday to Duluth, MN.  Nice to see they have cleaned up much of the I35 interchange from Duluth to Superior.
 

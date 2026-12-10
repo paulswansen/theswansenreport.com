@@ -4,7 +4,6 @@ description: "Yes, Chuck Schumer voted \"Yes\" on the Maritime Drug Law Enforcem
 date: 2025-12-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Yes, Chuck Schumer voted "Yes" on the Maritime Drug Law Enforcement Act of 1986.Background and Context
 

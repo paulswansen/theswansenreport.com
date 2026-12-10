@@ -4,7 +4,6 @@ description: "Remember, elections have consequences. Hackers Breach Payout Porta
 date: 2026-11-19
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Remember, elections have consequences.
 

@@ -4,7 +4,6 @@ description: "The Sprint missile was one of the most remarkable—and extreme—
 date: 2025-09-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The **Sprint missile** was one of the most remarkable—and extreme—missiles ever developed during the Cold War. It was part of the United States’ nuclear missile defense program in the 1960s and 1970s. Let’s break it down:
 

@@ -4,7 +4,6 @@ description: "All the more reason to be on a carnivore diet. Scientists Discover
 date: 2025-09-19
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ```
 All the more reason to be on a carnivore diet.

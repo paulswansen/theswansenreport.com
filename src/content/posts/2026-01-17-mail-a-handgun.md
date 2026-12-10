@@ -4,7 +4,6 @@ description: "For 99 Years It’s Been Illegal To Mail A Handgun, That Soon Coul
 date: 2026-01-17
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [For 99 Years It’s Been Illegal To Mail A Handgun, That Soon Could Change](https://cowboystatedaily.com/2026/01/16/wyomingites-cheer-potential-reversal-of-ban-on-mailing-guns/)
 

@@ -4,7 +4,6 @@ description: "What are Small Modular Reactors? • Definition: SMRs are nuclear 
 date: 2025-08-28
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 What are Small Modular Reactors?
 

@@ -4,7 +4,6 @@ description: "Wisconsin Judge Susan Crawford Tries to Hide Her Anti Voter ID Act
 date: 2025-02-12
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 [Wisconsin Judge Susan Crawford Tries to Hide Her Anti Voter ID Activism](https://www.wisconsinrightnow.com/susan-crawford-voter-id-2/?fsp_sid=2234)
 

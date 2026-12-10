@@ -4,7 +4,6 @@ description: "Judicial Watch Sues Justice Department for Epstein Client Lists"
 date: 2025-04-12
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Judicial Watch Sues Justice Department for Epstein Client Lists](https://www.judicialwatch.org/epstein-client-lists/)
 

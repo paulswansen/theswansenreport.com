@@ -4,7 +4,6 @@ description: "Happening right next door in Minnesota. From Minneapolis to Mogadi
 date: 2025-11-23
 beat: statewide
 tags: ["National", "Elections", "Immigration", "Minnesota"]
-draft: true
 ---
 # Happening right next door in Minnesota.
 

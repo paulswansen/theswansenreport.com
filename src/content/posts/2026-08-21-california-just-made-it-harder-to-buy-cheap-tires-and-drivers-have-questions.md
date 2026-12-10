@@ -4,7 +4,6 @@ description: "Being told how you can and can’t drive. California Just Made It 
 date: 2026-08-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Being told how you can and can’t drive.
 

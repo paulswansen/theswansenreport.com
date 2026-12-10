@@ -4,7 +4,6 @@ description: "The complete lack of common sense by UVA is astounding. ‘Weird, 
 date: 2026-05-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The complete lack of common sense by UVA is astounding.
 

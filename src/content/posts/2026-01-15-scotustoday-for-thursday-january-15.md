@@ -4,7 +4,6 @@ description: "SCOTUStoday for Thursday, January 15"
 date: 2026-01-15
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 ```
 SCOTUStoday for Thursday, January 15

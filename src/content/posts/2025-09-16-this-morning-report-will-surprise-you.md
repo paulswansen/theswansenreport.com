@@ -4,7 +4,6 @@ description: "[youtube https://www.youtube.com/watch?v=72vE4A21sVo?si=s0HNtbRskp
 date: 2025-09-16
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [youtube https://www.youtube.com/watch?v=72vE4A21sVo?si=s0HNtbRskpQGUJOp&w=560&h=315]
 

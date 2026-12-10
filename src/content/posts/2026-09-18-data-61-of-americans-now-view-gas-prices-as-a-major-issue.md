@@ -4,7 +4,6 @@ description: "Over the past two weeks filling vehicles in the $50-$60 range, yes
 date: 2026-09-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Over the past two weeks filling vehicles in the $50-$60 range, yes the curent price of gas is excessive and a major issue.  Locals are way more concerned with Data Centers and Flock Cameras than the price of gasoline.
 

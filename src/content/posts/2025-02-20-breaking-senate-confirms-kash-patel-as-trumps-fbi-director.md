@@ -4,7 +4,6 @@ description: "Bravo! Shame on Senator Thune and the rest of the Senate for dragg
 date: 2025-02-20
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Bravo!  Shame on Senator Thune and the rest of the Senate for dragging their feet on President Trumps nominations.
 

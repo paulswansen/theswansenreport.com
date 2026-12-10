@@ -4,7 +4,6 @@ description: "USAID provides detailed information about its funded projects on i
 date: 2025-02-07
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 USAID provides detailed information about its funded projects on its official website. You can access this information by visiting:
 

@@ -4,7 +4,6 @@ description: "Wisconsin becomes one step closer to legalizing online sports bett
 date: 2026-03-19
 beat: statewide
 tags: []
-draft: true
 ---
 [Wisconsin becomes one step closer to legalizing online sports betting](https://www.northernnewsnow.com/2026/03/18/wisconsin-becomes-one-step-closer-legalizing-online-sports-betting/)
 

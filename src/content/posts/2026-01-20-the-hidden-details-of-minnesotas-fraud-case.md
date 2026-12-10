@@ -4,7 +4,6 @@ description: "https://youtu.be/0zaxME4cfwM?si=BlqnYCjvcNwvkp3j"
 date: 2026-01-20
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 https://youtu.be/0zaxME4cfwM?si=BlqnYCjvcNwvkp3j
 

@@ -4,7 +4,6 @@ description: "Great to see changes to begin to take place. Identity Months Dead 
 date: 2025-02-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Great to see changes to begin to take place.
 

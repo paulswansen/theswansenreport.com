@@ -4,7 +4,6 @@ description: "Bill to ban soda, candy from FoodShare heads to Evers’ desk"
 date: 2026-03-19
 beat: south-shore
 tags: []
-draft: true
 ---
 [Bill to ban soda, candy from FoodShare heads to Evers’ desk](https://www.northernnewsnow.com/2026/03/19/bill-ban-soda-candy-foodshare-heads-evers-desk/)
 

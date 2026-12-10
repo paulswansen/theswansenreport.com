@@ -4,7 +4,6 @@ description: "When It Rains It Pours: Morton Salt Leaves Chicago After 176 Years
 date: 2026-05-08
 beat: statewide
 tags: []
-draft: true
 ---
 **When It Rains It Pours: Morton Salt Leaves Chicago After 176 Years**
 

@@ -4,7 +4,6 @@ description: "I’ve yet to have any reasoned discussion as to why we are voting
 date: 2026-04-06
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Courts"]
-draft: true
 ---
 I’ve yet to have any reasoned discussion as to why we are voting for Judges for the Wisconsin Supreme Court.  I’d surmise that few if any can speak to either candidates judical insight or intelligence.
 

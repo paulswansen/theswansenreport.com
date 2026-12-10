@@ -4,7 +4,6 @@ description: "What about votes on RFK, Jr, Kash Patel and Tulsi Gabbard? U.S. Se
 date: 2025-02-03
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 What about votes on RFK, Jr, Kash Patel and Tulsi Gabbard?
 

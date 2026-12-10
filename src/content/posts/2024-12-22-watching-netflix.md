@@ -4,7 +4,6 @@ description: "I’ve read that your Tesla is continually connected to the intern
 date: 2024-12-22
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 I’ve read that your Tesla is continually connected to the internet.
 

@@ -4,7 +4,6 @@ description: "Something’s wrong with Hong"
 date: 2026-08-02
 beat: statewide
 tags: []
-draft: true
 ---
 # [Something’s wrong with Hong](https://floppingaces.net/2026/08/01/somethings-wrong-with-hong/)
 

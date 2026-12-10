@@ -4,7 +4,6 @@ description: "Pew: 76% of Black Americans, 82% of Latinos, 83% of All Americans 
 date: 2026-05-17
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 **Pew: 76% of Black Americans, 82% of Latinos, 83% of All Americans Support Voter ID — Democrats Are Alone**
 

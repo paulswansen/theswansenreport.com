@@ -4,7 +4,6 @@ description: "This is the first year in the ten years we’ve lived here that I�
 date: 2026-01-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 This is the first year in the ten years we’ve lived here that I’ve not heard any celebratory fireworks.  A very nice and quiet New Years Eve.
 

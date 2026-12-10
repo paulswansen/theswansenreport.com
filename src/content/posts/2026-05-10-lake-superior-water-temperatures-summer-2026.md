@@ -4,7 +4,6 @@ description: "Right now (early May 2026) the lake is still very cold. Current re
 date: 2026-05-10
 beat: south-shore
 tags: []
-draft: true
 ---
 **Right now (early May 2026)** the lake is still very cold. Current readings range from about 34°F at Grand Portage up to roughly 46°F near Duluth, which is normal for this time of year — Lake Superior is one of the slowest Great Lakes to warm because of its volume and depth.
 

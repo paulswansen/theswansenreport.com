@@ -4,7 +4,6 @@ description: "What if anything is your state doing to clean up their voter rolls
 date: 2026-02-25
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 What if anything is your state doing to clean up their voter rolls?
 

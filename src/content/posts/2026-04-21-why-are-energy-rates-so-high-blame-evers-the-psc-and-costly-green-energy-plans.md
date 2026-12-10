@@ -4,7 +4,6 @@ description: "Indeed. My 2025 utility usage dropped 47% from the previous year a
 date: 2026-04-21
 beat: statewide
 tags: []
-draft: true
 ---
 # Indeed.  My 2025 utility usage dropped 47% from the previous year and yet my 2026 utility bill went up 23%.
 

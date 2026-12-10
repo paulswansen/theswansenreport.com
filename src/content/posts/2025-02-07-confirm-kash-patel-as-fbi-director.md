@@ -4,7 +4,6 @@ description: "Tell your U.S. Senators to confirm Kash Patel as FBI Director Kash
 date: 2025-02-07
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [Tell your U.S. Senators to confirm Kash Patel as FBI Director](https://article3project.quorum.us/campaign/confirmkash/)
 

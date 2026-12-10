@@ -4,7 +4,6 @@ description: "AI. FAIL There doesn’t seem to be any middle ground on the subje
 date: 2026-02-21
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 AI. #FAIL
 There doesn’t seem to be any middle ground on the subject of Artificial Intelligence (AI). Either AI is the greatest thing to come along in social evolution since sliced bread, or it is the eve of Armageddon.

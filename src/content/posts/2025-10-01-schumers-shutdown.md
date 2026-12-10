@@ -4,7 +4,6 @@ description: "Those who fail to learn from history are doomed to repeat it. Demo
 date: 2025-10-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 # **Those who fail to learn from history are doomed to repeat it.**
 

@@ -4,7 +4,6 @@ description: "Tina Peters"
 date: 2026-03-14
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [Tina Peters](https://gettr.com/post/p3y5cz59c38)
 

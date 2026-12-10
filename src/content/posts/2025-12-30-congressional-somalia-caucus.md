@@ -4,7 +4,6 @@ description: "In June 2015, Republican Rep. Tom Emmer (representing Minnesota's 
 date: 2025-12-30
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 In June 2015, Republican Rep. Tom Emmer (representing Minnesota's 6th Congressional District) and Democratic Rep. Keith Ellison (representing the 5th District) announced the formation of the Congressional Somalia Caucus, a bipartisan informal group in the U.S. House of Representatives. The Minnesota Star Tribune reported on this development in an article titled "From two political worlds, Emmer, Ellison join together to create Somalia Caucus," highlighting the stark ideological contrast between the two lawmakers and their districts.Background and MotivationMinnesota is home to the largest Somali-American population in the United States, with significant communities in Minneapolis (Ellison's liberal-leaning district) and areas like St. Cloud (part of Emmer's more conservative district). Many Somalis fled civil war and instability in Somalia beginning in the 1990s, resettling as refugees.By 2015, concerns about Somalia's ongoing fragility—including the threat from the terrorist group al-Shabaab—had domestic implications for Minnesota. Reports of a small number of young Somali-Americans being recruited by al-Shabaab raised national security issues, while remittances from the diaspora supported families back home.Emmer and Ellison framed the caucus as a way to bridge foreign and domestic policy. In their joint statement, they emphasized:
 

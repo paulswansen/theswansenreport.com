@@ -4,7 +4,6 @@ description: "Foldable’s? Who is asking for foldable phones? I’ve only seen 
 date: 2025-08-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Foldable’s?
 

@@ -4,7 +4,6 @@ description: "I am not surprised about Gov. Newsom and California. I’m am cert
 date: 2025-02-07
 beat: statewide
 tags: ["National", "Elections", "Minnesota"]
-draft: true
 ---
 I am not surprised about Gov. Newsom and California.  I’m am certainly glad we as a nation dodged the bullet with Minnesota Gov. Walz and the rest of his ilk.
 

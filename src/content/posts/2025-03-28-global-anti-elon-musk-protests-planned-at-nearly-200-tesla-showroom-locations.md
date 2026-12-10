@@ -4,7 +4,6 @@ description: "Can anyone explain this action and what is the end game to be acco
 date: 2025-03-28
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Can anyone explain this action and what is the end game to be accomplished?  Why are there protests against an automobile line?  Also, what personally has Elon Musk done to any of the protesters?  Protestors keep repeating, “no one voted for Elon.”  No one voted for the DC District court and it’s corrupt judges, and yet, here we are.
 

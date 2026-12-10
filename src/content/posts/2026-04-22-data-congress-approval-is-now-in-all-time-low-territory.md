@@ -4,7 +4,6 @@ description: "Given the current listless and Slothful state of the congress is a
 date: 2026-04-22
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Given the current listless and Slothful state of the congress is anyone surprised?  Have you contacted your local senator or representative to express your opinion on local or regional issues?
 

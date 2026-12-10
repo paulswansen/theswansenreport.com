@@ -4,7 +4,6 @@ description: "Since the election in 2024, the Republican majority holds both leg
 date: 2026-03-09
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Since the election in 2024, the Republican majority holds both legislative houses and the White House.  Since that time there is a ground swell of voters seeking the security of our elections.  No complicated or political mumbo jumbo regarding our elections.  Only four simple requirements - 
 

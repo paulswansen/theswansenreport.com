@@ -4,7 +4,6 @@ description: "Of course, the Democrats are the party that cares about you, the w
 date: 2025-12-13
 beat: statewide
 tags: []
-draft: true
 ---
 ***Of course, the Democrats are the party that cares about you, the working class family.***
 

@@ -4,7 +4,6 @@ description: "This appears to be akin to a leopard changing its spots. Versant t
 date: 2025-08-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 This appears to be akin to a leopard changing its spots.
 

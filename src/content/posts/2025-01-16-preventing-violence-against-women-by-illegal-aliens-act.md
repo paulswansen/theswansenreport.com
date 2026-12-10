@@ -4,7 +4,6 @@ description: "(HT- Rep. Tom Tiffany - WI-7) How did your congressional represent
 date: 2025-01-16
 beat: statewide
 tags: ["Elections", "Immigration"]
-draft: true
 ---
 [(HT- Rep. Tom Tiffany - WI-7)](https://x.com/RepTiffany)
 

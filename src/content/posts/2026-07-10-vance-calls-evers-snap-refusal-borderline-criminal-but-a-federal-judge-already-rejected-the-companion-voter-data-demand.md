@@ -4,7 +4,6 @@ description: "Vice President JD Vance stood in front of Wisconsin Air National G
 date: 2026-07-10
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections", "Courts", "Immigration"]
-draft: true
 ---
 Vice President JD Vance stood in front of Wisconsin Air National Guard personnel Wednesday and called Gov. Tony Evers' refusal to hand over food-stamp enrollment data "borderline criminal." It was the kind of line built for a headline, and conservative outlets ran with it. What most of them left out: the legal argument underneath it has already lost in federal court once. [WisPolitics](https://www.wispolitics.com/2026/vance-calls-evers-refusal-to-turn-over-snap-enrollment-borderline-criminal/)
 

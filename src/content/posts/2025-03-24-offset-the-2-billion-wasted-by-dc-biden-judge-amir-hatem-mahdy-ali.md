@@ -4,7 +4,6 @@ description: "The Supreme Court’s recent decision to allow an activist DC judg
 date: 2025-03-24
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 The Supreme Court’s recent decision to allow an activist DC judge, Amir Hatem Mahdy Ali, to spend $2 billion in foreign aid—against the President's objection—is a blatant judicial sabotaging of the President’s core Article II executive powers and dangerous misuse of taxpayer funds.
 

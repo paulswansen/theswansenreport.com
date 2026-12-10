@@ -4,7 +4,6 @@ description: "And anyone is surprised about this why? Why is this “news?” It
 date: 2025-06-08
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 And anyone is surprised about this why?  Why is this “news?”
 

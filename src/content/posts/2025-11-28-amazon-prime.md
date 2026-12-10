@@ -4,7 +4,6 @@ description: "Amazon has lots of data on our buying and shopping habits. And yet
 date: 2025-11-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Amazon has lots of data on our buying and shopping habits.  And yet Amazon Prime fails miserably at keeping updated with our viewing habits.
 

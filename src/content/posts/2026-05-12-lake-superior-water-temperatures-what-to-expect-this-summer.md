@@ -4,7 +4,6 @@ description: "Lake Superior Water Temperatures: What to Expect This Summer If yo
 date: 2026-05-12
 beat: south-shore
 tags: []
-draft: true
 ---
 Lake Superior Water Temperatures: What to Expect This Summer
 

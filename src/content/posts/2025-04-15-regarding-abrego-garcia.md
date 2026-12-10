@@ -4,7 +4,6 @@ description: "Regarding Abrego Garcia the deported MS-13 gang member that libera
 date: 2025-04-15
 beat: statewide
 tags: ["National", "Courts", "Immigration"]
-draft: true
 ---
 Regarding Abrego Garcia the deported MS-13 gang member that liberals are demanding be returned home. The Supreme Court "CAN NOT" compel the United States to conduct diplomacy or foreign policy.
 

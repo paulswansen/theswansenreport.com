@@ -4,7 +4,6 @@ description: "The Intel Letter That Wasn't: Former Official Says 51 Signers Ran 
 date: 2026-06-02
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 ## The Intel Letter That Wasn't: Former Official Says 51 Signers Ran a 'Textbook Deception Scheme' Against Voters
 

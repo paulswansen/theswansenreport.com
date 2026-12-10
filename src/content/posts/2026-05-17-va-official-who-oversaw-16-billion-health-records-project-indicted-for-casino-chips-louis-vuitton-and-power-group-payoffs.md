@@ -4,7 +4,6 @@ description: "VA Official Who Oversaw $16 Billion Health Records Project Indicte
 date: 2026-05-17
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **VA Official Who Oversaw $16 Billion Health Records Project Indicted for Casino Chips, Louis Vuitton, and 'Power Group' Payoffs**
 

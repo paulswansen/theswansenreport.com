@@ -4,7 +4,6 @@ description: "Russia hoaxer Marc Elias just humiliated himself in front of Clare
 date: 2025-12-11
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 # [Russia hoaxer Marc Elias just humiliated himself in front of Clarence Thomas…](https://revolver.news/2025/12/russia-hoaxer-marc-elias-just-humiliated-himself-in-front-of-clarence-thomas/)
 

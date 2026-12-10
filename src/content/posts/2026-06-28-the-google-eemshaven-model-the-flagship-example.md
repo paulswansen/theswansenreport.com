@@ -4,7 +4,6 @@ description: "When Google built its data center in 2016 in Eemshaven, it chose w
 date: 2026-06-28
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 When Google built its data center in 2016 in Eemshaven, it chose water cooling because it's more energy-efficient than air cooling, and less energy means fewer emissions and more efficient use of renewables. [Google](https://blog.google/inside-google/infrastructure/a-sustainable-solution-helped-a-small-town-cool-its-data-center/)
 

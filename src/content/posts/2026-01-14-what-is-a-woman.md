@@ -4,7 +4,6 @@ description: "Justice Alito’s ‘What Is A Woman?’ Question Leaves Left-Wing
 date: 2026-01-14
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 [Justice Alito’s ‘What Is A Woman?’ Question Leaves Left-Wing Attorney Flailing](https://thefederalist.com/2026/01/13/justice-alitos-what-is-a-woman-question-leaves-left-wing-attorney-flailing/)
 

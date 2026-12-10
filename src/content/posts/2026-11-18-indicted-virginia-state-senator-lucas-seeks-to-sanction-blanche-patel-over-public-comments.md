@@ -4,7 +4,6 @@ description: "Indicted Virginia state senator Lucas seeks to sanction Blanche, P
 date: 2026-11-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Indicted Virginia state senator Lucas seeks to sanction Blanche, Patel over public comments](https://justthenews.com/government/courts-law/indicted-virginia-state-senator-lucas-seeks-sanction-blanche-patel-over)
 

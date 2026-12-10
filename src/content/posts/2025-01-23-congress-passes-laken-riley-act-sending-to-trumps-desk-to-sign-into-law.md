@@ -4,7 +4,6 @@ description: "A good start for the new administration. Congress Passes Laken Ril
 date: 2025-01-23
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 A good start for the new administration.
 

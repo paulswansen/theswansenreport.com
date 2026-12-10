@@ -4,7 +4,6 @@ description: "Humphrey’s Executor v. United States (often misspelled as \"Hump
 date: 2025-03-13
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Humphrey’s Executor v. United States (often misspelled as "Humphrey's Executive"), a landmark U.S. Supreme Court case decided in 1935. This case is a cornerstone of constitutional law, shaping the balance of power between the President and independent federal agencies. It’s a fascinating dive into the tension between executive authority and legislative intent, with ripples still felt in today’s debates over government structure. Let’s break it down, explore its context, unpack the ruling, and reflect on its lasting impact.
 

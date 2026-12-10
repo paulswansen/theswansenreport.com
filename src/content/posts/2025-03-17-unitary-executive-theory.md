@@ -4,7 +4,6 @@ description: "The Unitary Executive Theory (UET) is a constitutional theory abou
 date: 2025-03-17
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 The Unitary Executive Theory (UET) is a constitutional theory about the nature of executive power in the United States. It argues that the President has full control over the executive branch of government and that all executive authority is vested solely in the President, with little to no interference from Congress or the courts.
 

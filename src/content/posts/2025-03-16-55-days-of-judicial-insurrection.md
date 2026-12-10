@@ -4,7 +4,6 @@ description: "Since January 20, 2025 there have been 125 legal challenges agains
 date: 2025-03-16
 beat: statewide
 tags: ["Elections", "Courts"]
-draft: true
 ---
 Since January 20, 2025 there have been [125 legal challenges](https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/) against President Trump and his administration.  The democrats and their minions have been filing more than two legal challenges a day since the inauguration.  This is not a grassroots effort as the first legal challenge was filed on January 20, 2025.
 

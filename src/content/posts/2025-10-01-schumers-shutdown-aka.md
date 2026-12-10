@@ -4,7 +4,6 @@ description: "Schumer's Shutdown AKA - Schumer Stop-gap Shutdown, Schumer Shutdo
 date: 2025-10-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Schumer's Shutdown AKA -
 

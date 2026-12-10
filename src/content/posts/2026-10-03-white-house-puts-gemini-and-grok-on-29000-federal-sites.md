@@ -4,7 +4,6 @@ description: "Post from a friend of mine. White House Puts Gemini and Grok on 29
 date: 2026-10-03
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Post from a friend of mine.
 

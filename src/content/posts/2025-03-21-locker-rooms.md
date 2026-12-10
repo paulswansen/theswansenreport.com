@@ -4,7 +4,6 @@ description: "Who on the democrat left and their minions think that this continu
 date: 2025-03-21
 beat: statewide
 tags: []
-draft: true
 ---
 Who on the democrat left and their minions think that this continues to be a good idea?
 

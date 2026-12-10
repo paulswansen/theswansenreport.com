@@ -4,7 +4,6 @@ description: "And the call for the banning for cars will begin in…. Two dead, 
 date: 2024-12-20
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And the call for the banning for cars will begin in….
 

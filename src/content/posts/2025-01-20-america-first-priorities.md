@@ -4,7 +4,6 @@ description: "PRESIDENT TRUMP’S AMERICA FIRST PRIORITIES January 20, 2025 MAKE
 date: 2025-01-20
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 [PRESIDENT TRUMP’S AMERICA FIRST PRIORITIES](https://www.whitehouse.gov/briefings-statements/2025/01/president-trumps-america-first-priorities/)
 

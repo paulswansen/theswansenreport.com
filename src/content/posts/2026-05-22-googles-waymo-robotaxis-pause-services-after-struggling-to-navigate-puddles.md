@@ -4,7 +4,6 @@ description: "Puddles, really??? Google’s Waymo Robotaxis Pause Services After
 date: 2026-05-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Puddles, really???
 

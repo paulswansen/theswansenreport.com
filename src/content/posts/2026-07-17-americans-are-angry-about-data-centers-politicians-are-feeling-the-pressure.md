@@ -4,7 +4,6 @@ description: "Some gaslighting here by AOL. I’m not angry or furious. I would 
 date: 2026-07-17
 beat: statewide
 tags: ["National", "Data centers"]
-draft: true
 ---
 Some gaslighting here by AOL.  I’m not angry or furious.  I would like to know more from an objective source inorder to make an informed decision.
 

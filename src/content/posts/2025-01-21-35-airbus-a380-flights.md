@@ -4,7 +4,6 @@ description: "It’s a massive task to undertake. India Set to Take Back 18,000 
 date: 2025-01-21
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 It’s a massive task to undertake.
 

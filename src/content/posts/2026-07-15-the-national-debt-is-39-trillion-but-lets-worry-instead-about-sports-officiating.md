@@ -4,7 +4,6 @@ description: "In the congressional list of 101 things to address, why is the fol
 date: 2026-07-15
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 In the congressional list of 101 things to address, why is the following even in the top 500???
 

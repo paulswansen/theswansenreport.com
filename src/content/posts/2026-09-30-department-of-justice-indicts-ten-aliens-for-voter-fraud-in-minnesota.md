@@ -4,7 +4,6 @@ description: "Well, thiis a start. Department of Justice Indicts Ten Aliens for 
 date: 2026-09-30
 beat: statewide
 tags: ["National", "Elections", "Immigration", "Minnesota"]
-draft: true
 ---
 Well, thiis a start.
 

@@ -4,7 +4,6 @@ description: "If it can be done in the Uk, why not here in the United States? In
 date: 2026-02-26
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 If it can be done in the Uk, why not here in the United States?  Inquiring minds want to know.
 

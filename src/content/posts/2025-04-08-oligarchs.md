@@ -4,7 +4,6 @@ description: "Like the poles changing… We are seeing changes in the Political 
 date: 2025-04-08
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Like the poles changing…
 We are seeing changes in the Political Parties just as the changes in the North and South poles of our earth.

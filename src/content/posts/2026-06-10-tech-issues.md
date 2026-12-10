@@ -4,7 +4,6 @@ description: "It’s a wonder that tech problems continue to plague us. Why does
 date: 2026-06-10
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 It’s a wonder that tech problems continue to plague us.
 

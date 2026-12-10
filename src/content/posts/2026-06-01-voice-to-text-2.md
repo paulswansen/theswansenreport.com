@@ -4,7 +4,6 @@ description: "A couple of weeks ago I briefly wrote about the lack of a quality 
 date: 2026-06-01
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 A couple of weeks ago I briefly wrote about the lack of a quality [voice to text](https://swansenreport.com/2026/05/19/voice-to-text/) app for those of us in the real world.
 

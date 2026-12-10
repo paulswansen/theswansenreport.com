@@ -4,7 +4,6 @@ description: "Pursuant to the Constitution and the laws of the United States, in
 date: 2025-01-20
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Pursuant to the Constitution and the laws of the United States, including but not limited to 5 U.S.C. 3345 et seq., I hereby direct the following individuals to perform the functions and duties of the indicated positions in an acting capacity until the position is filled by appointment.
 

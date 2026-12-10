@@ -4,7 +4,6 @@ description: "Great. Now what will the justice system do to make an example of t
 date: 2025-12-20
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 Great.   Now what will the justice system do to make an example of this individual?
 

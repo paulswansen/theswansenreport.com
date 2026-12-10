@@ -4,7 +4,6 @@ description: "More issues in Minnesota. Thanks to independent journalists for br
 date: 2025-12-01
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 # More issues in Minnesota.  Thanks to independent journalists for bringing this to light.  Now who in Minnesota or in the federal government will follow through with criminal prosecution?
 

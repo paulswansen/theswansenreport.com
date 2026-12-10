@@ -4,7 +4,6 @@ description: "When were the Wisconsin Voter rolls last audited? Inquiring minds 
 date: 2026-04-25
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 When were the Wisconsin Voter rolls last audited? Inquiring minds want to know.
 

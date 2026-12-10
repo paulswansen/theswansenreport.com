@@ -4,7 +4,6 @@ description: "justice for Ashli Babbitt It’s been 1554 days since the murder o
 date: 2025-04-13
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 justice for Ashli Babbitt
 

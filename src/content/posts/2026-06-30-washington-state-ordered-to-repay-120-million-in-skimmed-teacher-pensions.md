@@ -4,7 +4,6 @@ description: "More than 26,000 Washington state public school teachers just won 
 date: 2026-06-30
 beat: statewide
 tags: ["Courts"]
-draft: true
 ---
 More than 26,000 Washington state public school teachers just won a fight that started before some of their current students were born. Thurston County Superior Court entered a final order last week, June 25, requiring the Washington State Department of Retirement Systems to return about $120 million in skimmed interest and investment returns to teachers' retirement accounts. The case took 23 years to resolve.
 

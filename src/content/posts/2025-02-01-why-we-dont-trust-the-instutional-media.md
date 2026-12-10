@@ -4,7 +4,6 @@ description: "It’s headlines and articles like this that make us distrustful o
 date: 2025-02-01
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 It’s headlines and articles like this that make us distrustful of the institutional media.
 

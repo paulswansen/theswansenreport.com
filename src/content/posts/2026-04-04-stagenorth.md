@@ -4,7 +4,6 @@ description: "Friday, April 10, 7:30 p.m. The Groove Project performs on April 1
 date: 2026-04-04
 beat: south-shore
 tags: []
-draft: true
 ---
 Friday, April 10, 7:30 p.m.
 

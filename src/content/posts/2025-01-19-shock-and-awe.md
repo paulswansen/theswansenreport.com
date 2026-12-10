@@ -4,7 +4,6 @@ description: "Change is coming. 'Shock and awe': Trump plans 100 immediate execu
 date: 2025-01-19
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 Change is coming.
 

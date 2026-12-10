@@ -4,7 +4,6 @@ description: "Newark Imposes Indefinite Curfew Around Delaney Hall as Anti-ICE P
 date: 2026-05-31
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 **Newark Imposes Indefinite Curfew Around Delaney Hall as Anti-ICE Protests Enter Day Nine**
 

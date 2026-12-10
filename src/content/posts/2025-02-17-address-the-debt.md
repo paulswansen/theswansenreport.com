@@ -4,7 +4,6 @@ description: "Lets look at the Budget. Start with Zeroing Out All Non-Citizens a
 date: 2025-02-17
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 Lets look at the Budget.
 

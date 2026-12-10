@@ -4,7 +4,6 @@ description: "Dems Set The Stage To Silence Election Integrity Groups When Theyâ
 date: 2026-05-18
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [Dems Set The Stage To Silence Election Integrity Groups When Theyâ€™re Back In Power](https://thefederalist.com/2026/05/18/dems-set-the-stage-to-silence-election-integrity-groups-when-theyre-back-in-power/)
 

@@ -4,7 +4,6 @@ description: "Bravo! White House orders government DEI employees to be placed on
 date: 2025-01-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Bravo!
 

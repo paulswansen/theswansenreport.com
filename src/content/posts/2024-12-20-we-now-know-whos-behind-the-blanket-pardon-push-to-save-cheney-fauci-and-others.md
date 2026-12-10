@@ -4,7 +4,6 @@ description: "We now know who’s behind the ‘blanket pardon’ push to save C
 date: 2024-12-20
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [We now know who’s behind the ‘blanket pardon’ push to save Cheney, Fauci, and others…](https://revolver.news/2024/12/we-now-know-who-is-behind-blanket-pardon-push-to-save-cheney-fauci-others/)
 

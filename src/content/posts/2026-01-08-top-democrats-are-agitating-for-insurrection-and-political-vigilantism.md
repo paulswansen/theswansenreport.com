@@ -4,7 +4,6 @@ description: "The time has come to end, hastly assembled press conferences, and 
 date: 2026-01-08
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 ***The time has come to end, hastly assembled press conferences, and state and federal officials pontificating about dangerous incidents.  Rioters need to be arrested and held accountable for their actions.  State officials flouting state and federal law need to be arrested and perp walked to jail as well.***
 

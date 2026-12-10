@@ -4,7 +4,6 @@ description: "Is Amazon conducting a test to revive the annual Christmas Catalog
 date: 2025-11-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Is Amazon conducting a test to revive the annual Christmas Catalog as a tribute to Sears?
 

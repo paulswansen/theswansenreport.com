@@ -4,7 +4,6 @@ description: "Voice to Text. Having been using voice to text on my iPhone 17 Pro
 date: 2026-05-19
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 **Voice to Text.**
 

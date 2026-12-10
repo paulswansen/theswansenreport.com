@@ -4,7 +4,6 @@ description: "The cold, soulless Dominion EVM voting machine hums its mechanical
 date: 2025-04-20
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 The cold, soulless Dominion EVM voting machine hums its mechanical hymn, swearing on a stack of circuit boards that our elections are cleaner than a Mormon’s conscience. Pure as the driven snow, it claims, while the gears grind and the ballots vanish into its guts like Jameson
 down Boston Main Drainage System (BMDS).  Election Reform? Hell, it’s not just overdue—it’s screaming for a lunatic overhaul, a wild-eyed crusade to rip the system apart before it spits out another sanitized lie.

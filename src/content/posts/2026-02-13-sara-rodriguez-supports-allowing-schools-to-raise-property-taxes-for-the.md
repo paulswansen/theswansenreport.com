@@ -4,7 +4,6 @@ description: "Sara Rodriguez SUPPORTS Allowing Schools to Raise Property Taxes f
 date: 2026-02-13
 beat: statewide
 tags: []
-draft: true
 ---
 ### [Sara Rodriguez SUPPORTS Allowing Schools to Raise Property Taxes for the...](https://www.wisconsinrightnow.com/sara-rodriguez-property-taxes-wisconsin-governor/ "Sara Rodriguez SUPPORTS Allowing Schools to Raise Property Taxes for the Next 400 Years")
 

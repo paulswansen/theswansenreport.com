@@ -4,7 +4,6 @@ description: "The Department of Justice announced Tuesday it has indicted Dr. Da
 date: 2026-04-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The Department of Justice announced Tuesday it has indicted Dr. David Morens, a longtime senior advisor to former NIAID Director Anthony Fauci, on federal charges alleging he conspired to conceal and falsify records related to COVID-19 research grants and the origins of the pandemic.
 

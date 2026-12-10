@@ -4,7 +4,6 @@ description: "Color Revolutions refers to a series of political movements, prima
 date: 2025-02-13
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Color Revolutions refers to a series of political movements, primarily in post-Soviet states and other parts of the world, aimed at promoting democratic reform, overthrowing authoritarian regimes, or challenging disputed elections. These movements are often characterized by nonviolent resistance and use a specific color or symbol to represent their cause.
 

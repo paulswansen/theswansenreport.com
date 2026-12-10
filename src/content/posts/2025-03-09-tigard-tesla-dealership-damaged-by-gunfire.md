@@ -4,7 +4,6 @@ description: "Has anyone seen any reasoned explanation for this type of activity
 date: 2025-03-09
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Has anyone seen any reasoned explanation for this type of activity?  What are the perpetrators of this action hoping to accomplish?  It would seem that this is more of an annoyance and criminal property damage
 

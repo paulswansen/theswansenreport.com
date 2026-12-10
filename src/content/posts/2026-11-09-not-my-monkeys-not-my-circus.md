@@ -4,7 +4,6 @@ description: "This will be another two years of zero legislative accomplishments
 date: 2026-11-09
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 # This will be another two years of zero legislative accomplishments by the Democrats.
 

@@ -4,7 +4,6 @@ description: "The idea of a deployable Burger King sounds like urban legend—bu
 date: 2026-01-17
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The idea of a **deployable Burger King** sounds like urban legend—but it’s very real, and it sits at the intersection of military logistics, morale management, and modern expeditionary warfare.
 

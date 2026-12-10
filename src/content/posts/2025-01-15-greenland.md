@@ -4,7 +4,6 @@ description: "Thule Air Base, located in northwestern Greenland, is one of the m
 date: 2025-01-15
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Thule Air Base, located in northwestern Greenland, is one of the most strategically significant military installations in the Arctic region. Here's an in-depth look at various aspects of Thule Air Base:
 

@@ -4,7 +4,6 @@ description: "Gee, and anyone is surprised about this why? EXCLUSIVE: Memo Revea
 date: 2025-07-16
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Gee, and anyone is surprised about this why?
 

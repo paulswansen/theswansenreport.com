@@ -4,7 +4,6 @@ description: "Apparently Wisconsin Department of Natural Resources is telling ev
 date: 2026-07-16
 beat: south-shore
 tags: []
-draft: true
 ---
 Apparently [Wisconsin Department of Natural Resources](https://airquality.wi.gov/) is telling everyone that our morning view is nothing but gray air.
 

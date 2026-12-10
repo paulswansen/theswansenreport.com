@@ -4,7 +4,6 @@ description: "And can Minnesota be far behind? The Democrats continue to hide th
 date: 2026-04-14
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And can Minnesota be far behind?  The Democrats continue to hide their heads in the sand, not wanting to hold anyone accountable for their actions.
 

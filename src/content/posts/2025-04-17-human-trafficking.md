@@ -4,7 +4,6 @@ description: "The more the democrats continue to support Kilmar Abrego Garcia, t
 date: 2025-04-17
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The more the democrats continue to support Kilmar Abrego Garcia, the more we find out why he doesn’t belong here in the United States.  There has been no reasonable response on why the Democrats and their minions continue to support this issue of this illegal criminal alien.
 

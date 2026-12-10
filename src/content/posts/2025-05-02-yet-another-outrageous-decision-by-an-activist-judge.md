@@ -4,7 +4,6 @@ description: "Yet Another Outrageous Decision by an Activist Judge https://youtu
 date: 2025-05-02
 beat: statewide
 tags: ["National", "Courts", "Tesla"]
-draft: true
 ---
 Yet Another Outrageous Decision by an Activist Judge
 

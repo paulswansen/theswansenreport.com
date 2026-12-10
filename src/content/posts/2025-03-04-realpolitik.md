@@ -4,7 +4,6 @@ description: "With all of the weeping and wailing and gnashing of teeth over the
 date: 2025-03-04
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 With all of the weeping and wailing and gnashing of teeth over the recent Oval Office tumult with President Trump, VP Vance and Zelensky, I’ve not heard a substantive thing from those aghast at the incident.
 

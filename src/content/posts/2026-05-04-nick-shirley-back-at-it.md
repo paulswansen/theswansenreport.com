@@ -4,7 +4,6 @@ description: "Viral Fraud Investigator Returns to Minneapolis, Finds 'Three Busi
 date: 2026-05-04
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 **Viral Fraud Investigator Returns to Minneapolis, Finds 'Three Businesses' in One House — Nobody Inside Knows Where They Are**
 

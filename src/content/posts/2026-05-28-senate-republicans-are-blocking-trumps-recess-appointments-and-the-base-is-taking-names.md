@@ -4,7 +4,6 @@ description: "Senate Republicans Are Blocking Trump's Recess Appointments — An
 date: 2026-05-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Senate Republicans Are Blocking Trump's Recess Appointments — And the Base Is Taking Names**
 

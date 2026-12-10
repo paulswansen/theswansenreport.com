@@ -4,7 +4,6 @@ description: "In 2025, wanderlust looks different. Forget sprawling vacations sp
 date: 2025-03-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 In 2025, wanderlust looks different. Forget sprawling vacations spanning weeks—micro-travel is stealing the spotlight. These bite-sized trips, often weekend getaways or day escapes within a few hours of home, are reshaping how we explore. But why is everyone buzzing about this trend now?
 

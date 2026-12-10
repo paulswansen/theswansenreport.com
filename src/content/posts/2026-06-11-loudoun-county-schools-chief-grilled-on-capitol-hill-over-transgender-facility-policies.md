@@ -4,7 +4,6 @@ description: "The superintendent of one of Virginia's most scrutinized school di
 date: 2026-06-11
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The superintendent of one of Virginia's most scrutinized school districts spent Wednesday in the hot seat before a House committee, defending policies that federal agencies have repeatedly found to violate Title IX.
 

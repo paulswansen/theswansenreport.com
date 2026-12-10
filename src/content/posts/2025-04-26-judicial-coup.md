@@ -4,7 +4,6 @@ description: "SCOTUS’s Refusal To End Leftists’ Judicial Coup Is Damaging It
 date: 2025-04-26
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 [SCOTUS’s Refusal To End Leftists’ Judicial Coup Is Damaging Its Credibility More Than The Media Ever Could](https://thefederalist.com/2025/04/25/scotuss-refusal-to-end-leftists-judicial-coup-is-damaging-its-credibility-more-than-the-media-ever-could/)
 

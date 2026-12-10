@@ -4,7 +4,6 @@ description: "What happened: A derecho tore through Northwest Indiana on August 
 date: 2026-08-21
 beat: statewide
 tags: ["National", "Data centers"]
-draft: true
 ---
 **What happened:** A derecho tore through Northwest Indiana on August 11, 2026, with wind gusts hitting 99 mph at Gary Chicago International Airport, and the storm system also spawned tornadoes elsewhere in the region. It became NIPSCO's largest power outage event in company history, affecting roughly 301,000 customers at its peak. [Baller Alert](https://balleralert.com/gary-indiana-power-outage-residents-ignored/)[eciks](https://eciks.org/22219-indiana-power-outage-storms)
 

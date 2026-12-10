@@ -4,7 +4,6 @@ description: "I’m old enough to remember the following - During President Bill
 date: 2025-04-20
 beat: statewide
 tags: ["National", "Courts", "Immigration"]
-draft: true
 ---
 ***I’m old enough to remember the following -***
 

@@ -4,7 +4,6 @@ description: "A well reasoned look at the issue that has lots of folks up in arm
 date: 2025-01-23
 beat: statewide
 tags: ["National", "Elections", "Courts", "Immigration"]
-draft: true
 ---
 A well reasoned look at the issue that has lots of folks up in arms.
 

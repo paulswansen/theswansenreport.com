@@ -4,7 +4,6 @@ description: "Loeffler at Cabinet Meeting: $200 Billion in Fraudulent PPP Loans 
 date: 2026-05-27
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Loeffler at Cabinet Meeting: $200 Billion in Fraudulent PPP Loans Found — Biden Tried to Bury Them**
 

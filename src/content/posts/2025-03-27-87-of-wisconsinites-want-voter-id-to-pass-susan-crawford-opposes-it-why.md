@@ -4,7 +4,6 @@ description: "Susan Crawford has no business anywhere near the Wisconsin Supreme
 date: 2025-03-27
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 Susan Crawford has no business anywhere near the Wisconsin Supreme Court.  Vote Brad Schimel. Vote yes for Wisconsin Voter ID.
 

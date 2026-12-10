@@ -4,7 +4,6 @@ description: "Be careful what you wish for. Monies potentially raised don’t go
 date: 2026-03-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Be careful what you wish for.  Monies potentially raised don’t go towards the national debt/deficit, but rather to additional governmental programs.
 

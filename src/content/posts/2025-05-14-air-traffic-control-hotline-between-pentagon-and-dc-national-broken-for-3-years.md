@@ -4,7 +4,6 @@ description: "And we’re surprised about just finding out about this now? No on
 date: 2025-05-14
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And we’re surprised about just finding out about this now?
 

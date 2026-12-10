@@ -4,7 +4,6 @@ description: "(HT - The Vigilant Fox 🦊 @VigilantFox via X) Pete Hegseth Wows 
 date: 2025-01-14
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 (HT - The Vigilant Fox 🦊 @VigilantFox via X)
 

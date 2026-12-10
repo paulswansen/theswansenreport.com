@@ -4,7 +4,6 @@ description: "The ongoing faux Due Process which the Democrats and their minions
 date: 2025-04-27
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 The ongoing faux Due Process which the Democrats and their minions have been hanging on to tor 25 years.
 

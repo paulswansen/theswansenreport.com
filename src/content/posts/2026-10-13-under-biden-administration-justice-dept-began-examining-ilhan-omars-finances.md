@@ -4,7 +4,6 @@ description: "Under Biden Administration, Justice Dept. Began Examining Ilhan Om
 date: 2026-10-13
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 [Under Biden Administration, Justice Dept. Began Examining Ilhan Omar’s Finances](https://www.nytimes.com/2026/01/26/us/politics/ilhan-omar-investigation-finances.html?eafs_enabled=false)
 

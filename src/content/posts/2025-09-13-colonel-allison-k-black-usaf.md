@@ -4,7 +4,6 @@ description: "Here’s a detailed look at Colonel Allison K. Black, USAF (“All
 date: 2025-09-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Here’s a detailed look at Colonel Allison K. Black, USAF (“Allison Black”), her background, career, and why she’s been a notable figure.
 

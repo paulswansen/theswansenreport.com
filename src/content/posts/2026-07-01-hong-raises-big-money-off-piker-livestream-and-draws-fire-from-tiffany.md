@@ -4,7 +4,6 @@ description: "Fifty-seven thousand dollars. One livestream. That's what Francesc
 date: 2026-07-01
 beat: statewide
 tags: []
-draft: true
 ---
 Fifty-seven thousand dollars. One livestream. That's what Francesca Hong's campaign for governor pulled in last week, and the company she kept while doing it has become its own story in Wisconsin's crowded Democratic primary.
 

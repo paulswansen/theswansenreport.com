@@ -4,7 +4,6 @@ description: "No developer has filed a single application. Not in Bayfield Count
 date: 2026-08-07
 beat: bayfield-county
 tags: ["Data centers", "Artificial intelligence"]
-draft: true
 ---
 No developer has filed a single application. Not in Bayfield County, not in Ashland County. And yet last week, both county boards spent real time — public comment, presentations, pointed questions — on a technology that, as far as anyone in the room could confirm, isn't actually coming.
 

@@ -4,7 +4,6 @@ description: "Madeline Island Ferry Schedule Update."
 date: 2026-04-12
 beat: south-shore
 tags: []
-draft: true
 ---
 [Madeline Island Ferry Schedule Update.](https://madferry.com/ferry-schedule)
 

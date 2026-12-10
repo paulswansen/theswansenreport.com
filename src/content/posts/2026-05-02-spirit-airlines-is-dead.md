@@ -4,7 +4,6 @@ description: "Spirit Airlines Is Dead. Wisconsin's Sean Duffy Says Biden and But
 date: 2026-05-02
 beat: statewide
 tags: []
-draft: true
 ---
 **Spirit Airlines Is Dead. Wisconsin's Sean Duffy Says Biden and Buttigieg Killed It.**
 

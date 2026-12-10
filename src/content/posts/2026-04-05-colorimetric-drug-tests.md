@@ -4,7 +4,6 @@ description: "These common drug tests lead to tens of thousands of wrongful arre
 date: 2026-04-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [These common drug tests lead to tens of thousands of wrongful arrests a year, experts say. One state is fighting back](https://www.cnn.com/2026/04/05/us/colorado-field-drug-test-law)
 An Overview

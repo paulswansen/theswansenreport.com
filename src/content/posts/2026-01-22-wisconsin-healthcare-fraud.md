@@ -4,7 +4,6 @@ description: "Yes it’s been happening here in Wisconsin. Owner of Defunct Pren
 date: 2026-01-22
 beat: statewide
 tags: []
-draft: true
 ---
 Yes it’s been happening here in Wisconsin.
 

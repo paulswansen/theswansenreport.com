@@ -4,7 +4,6 @@ description: "Lets continue to maintain a modicum of civility please. ‘We’ve
 date: 2026-02-26
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Lets continue to maintain a modicum of civility please.
 

@@ -4,7 +4,6 @@ description: "Sriram Krishnan is a technology executive, venture capitalist, and
 date: 2025-09-28
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Sriram Krishnan is a **technology executive, venture capitalist, and media personality** who has worked at the intersection of social media, product development, and early-stage investing. Here’s a detailed overview of who he is and why he’s notable:
 

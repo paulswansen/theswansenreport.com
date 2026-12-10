@@ -4,7 +4,6 @@ description: "Border crossings from 800,000 to 8,000. See, it’s not that hard 
 date: 2025-03-03
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 Border crossings from 800,000 to 8,000.  See, it’s not that hard to deal with Democrats.
 

@@ -4,7 +4,6 @@ description: "This is really the only wat to portray the faux member of the Unit
 date: 2026-03-22
 beat: statewide
 tags: ["National", "Immigration", "Humor"]
-draft: true
 ---
 This is really the only wat to portray the faux member of the United States Senate.  He certainly qualifies as  a
 

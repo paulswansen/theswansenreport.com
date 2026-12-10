@@ -4,7 +4,6 @@ description: "(HT: Rep. Tom Tiffany @RepTiffany) How did your representative vot
 date: 2025-01-16
 beat: statewide
 tags: []
-draft: true
 ---
 ([HT: Rep. Tom Tiffany @RepTiffany](https://x.com/RepTiffany))
 

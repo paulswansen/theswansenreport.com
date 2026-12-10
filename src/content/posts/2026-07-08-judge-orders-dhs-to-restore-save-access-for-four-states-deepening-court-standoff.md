@@ -4,7 +4,6 @@ description: "A federal judge in Pensacola just handed DHS a headache it can't f
 date: 2026-07-08
 beat: statewide
 tags: ["National", "Elections", "Courts", "Immigration"]
-draft: true
 ---
 A federal judge in Pensacola just handed DHS a headache it can't fully resolve. On Tuesday, U.S. District Judge T. Kent Wetherell II ordered the Department of Homeland Security to immediately restore bulk-upload and Social Security number search functions in its SAVE database — the tool Florida, Ohio, Iowa and Indiana rely on to check voter citizenship status. The problem: DHS turned those features off nine days earlier to comply with a completely different judge's order, one issued 800 miles north in Washington.
 

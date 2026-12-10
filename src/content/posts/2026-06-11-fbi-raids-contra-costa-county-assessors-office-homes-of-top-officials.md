@@ -4,7 +4,6 @@ description: "Federal agents descended on the Contra Costa County Assessor's Off
 date: 2026-06-11
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Federal agents descended on the Contra Costa County Assessor's Office Tuesday morning, executing three search warrants as part of what the FBI described only as an "ongoing investigation."
 

@@ -4,7 +4,6 @@ description: "Elon Musk said Monday he plans to sue Rep. Ro Khanna (D-CA) after 
 date: 2026-06-22
 beat: statewide
 tags: []
-draft: true
 ---
 Elon Musk said Monday he plans to sue Rep. Ro Khanna (D-CA) after the congressman accused the tech billionaire of "possibly sentencing to death" 4.5 million children around the world through his work dismantling USAID as the symbolic head of the Department of Government Efficiency.
 

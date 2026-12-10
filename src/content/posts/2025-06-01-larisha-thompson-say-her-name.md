@@ -4,7 +4,6 @@ description: "https://youtu.be/2aql6sWj9sU?si=W4cpS85yb1J7fpmX In this explosive
 date: 2025-06-01
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 https://youtu.be/2aql6sWj9sU?si=W4cpS85yb1J7fpmX
 

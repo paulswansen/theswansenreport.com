@@ -4,7 +4,6 @@ description: "Tell Congress to Impeach DC Obama Judge Jeb Boasberg for Keeping T
 date: 2025-04-16
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Tell Congress to Impeach DC Obama Judge Jeb Boasberg for Keeping Terrorists in America
 

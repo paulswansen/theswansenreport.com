@@ -4,7 +4,6 @@ description: "No one is above the law. Why is the Judge, Sen. Tammy Baldwin, and
 date: 2025-04-25
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 No one is above the law.  Why is the Judge, Sen. Tammy Baldwin, and the rest of the Democrats and their minions so desirous of keeping illegal criminal aliens in this country?
 

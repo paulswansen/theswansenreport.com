@@ -4,7 +4,6 @@ description: "The Apple Watch does offer limited Apple Intelligence capabilities
 date: 2025-01-15
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 The Apple Watch does offer limited Apple Intelligence capabilities, specifically related to notification summaries. Apple Intelligence, which was introduced with iOS 18.1, iPadOS 18.1, and macOS Sequoia 15.1, primarily focuses on devices like the iPhone, iPad, and Mac. However, one feature that extends to the Apple Watch is the ability to provide summarized notifications.
 

@@ -4,7 +4,6 @@ description: "Another take on the ongoing fraud in Minnesota. https://youtu.be/9
 date: 2025-12-31
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 Another take on the ongoing fraud in Minnesota.
 

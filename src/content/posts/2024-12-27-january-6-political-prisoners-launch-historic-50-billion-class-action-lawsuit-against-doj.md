@@ -4,7 +4,6 @@ description: "Bravo and about time. January 6 Political Prisoners Launch Histori
 date: 2024-12-27
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 **Bravo and about time.**
 

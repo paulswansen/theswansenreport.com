@@ -4,7 +4,6 @@ description: "The \"Andrew Jackson Option\" is not a term commonly used in histo
 date: 2025-02-08
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 The "Andrew Jackson Option" is not a term commonly used in historical or political discourse, but it can be inferred to relate to certain aspects of Andrew Jackson's presidency that might be considered by some as a model for political action or governance. Here's an explanation and expansion on what might be meant by this concept:
 

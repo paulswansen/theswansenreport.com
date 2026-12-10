@@ -4,7 +4,6 @@ description: "Tina Peters, the then-Mesa County, Colorado clerk and recorder, in
 date: 2025-12-09
 beat: statewide
 tags: ["National", "Elections", "Courts"]
-draft: true
 ---
 Tina Peters, the then-Mesa County, Colorado clerk and recorder, investigated voter fraud after the 2021 Grand Junction municipal election. Hyper-partisan Democrat Colorado Secretary of State Jena Griswold and Attorney General Phil Weiser, along with a weak Republican local District Attorney Dan Rubenstein, brought trumped-up felony charges against Tina Peters and falsely accused her of unauthorized access to voting machines.  
   

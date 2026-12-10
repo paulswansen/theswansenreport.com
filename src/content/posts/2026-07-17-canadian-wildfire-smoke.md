@@ -4,7 +4,6 @@ description: "Fair question, and there's no tidy number to hand you. Depends wha
 date: 2026-07-17
 beat: statewide
 tags: []
-draft: true
 ---
 Fair question, and there's no tidy number to hand you. Depends what you're actually asking.
 

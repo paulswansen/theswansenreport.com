@@ -4,7 +4,6 @@ description: "Editor's note: This story references allegations against Mandela B
 date: 2026-07-31
 beat: statewide
 tags: []
-draft: true
 ---
 ***Editor's note: This story references allegations against Mandela Barnes reported by the Milwaukee Journal Sentinel that are anonymously sourced and were found "anonymous and unspecific" by an independent review commissioned by the state Democratic Party. Barnes has not been charged with any crime, and his campaign has denied any wrongdoing. We include this reporting because it is directly tied to the timing of his withdrawal, not as a settled account of events.***
 

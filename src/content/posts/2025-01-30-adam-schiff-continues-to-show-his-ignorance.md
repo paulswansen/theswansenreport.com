@@ -4,7 +4,6 @@ description: "Call your Senators and let them know we need Kash at FBI Director.
 date: 2025-01-30
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Call your Senators and let them know we need Kash at FBI Director.
 

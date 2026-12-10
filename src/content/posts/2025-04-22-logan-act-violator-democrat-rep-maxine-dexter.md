@@ -4,7 +4,6 @@ description: "Democrat Rep. Maxine Dexter says she will not leave El Salvador un
 date: 2025-04-22
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 Democrat Rep. Maxine Dexter says she will not leave El Salvador until Kilmar Abrego Garcia returns to the United States.
 

@@ -4,7 +4,6 @@ description: "Gee, what could possibly go wrong??? Madison is a perfect example 
 date: 2025-12-17
 beat: statewide
 tags: []
-draft: true
 ---
 # Gee, what could possibly go wrong???
 

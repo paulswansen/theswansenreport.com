@@ -4,7 +4,6 @@ description: "It’s been 1488 days since the murder of Ashli Babbitt and Michae
 date: 2025-02-03
 beat: statewide
 tags: ["National", "Elections", "January 6"]
-draft: true
 ---
 It’s been 1488 days since the murder of Ashli Babbitt and Michael Byrd is still walking around free.
 

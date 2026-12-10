@@ -4,7 +4,6 @@ description: "There is no room for judical activism in our Republic. These are t
 date: 2025-03-22
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 There is no room for judical activism in our Republic.
 

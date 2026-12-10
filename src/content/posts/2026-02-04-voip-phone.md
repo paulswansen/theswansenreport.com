@@ -4,7 +4,6 @@ description: "And set up a new VOIP Phone for our office, and needed no assistan
 date: 2026-02-04
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And set up a new VOIP Phone for our office, and needed no assistance from the vendor or our ISP.
 

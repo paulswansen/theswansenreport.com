@@ -4,7 +4,6 @@ description: "After seeing this you are better off, contributing to the individu
 date: 2026-04-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 # After seeing this you are better off, contributing to the individual candidate than the RNC.
 

@@ -4,7 +4,6 @@ description: "With not quite a year until the election, the gubernatorial race h
 date: 2025-12-03
 beat: statewide
 tags: ["Elections", "Immigration"]
-draft: true
 ---
 With not quite a year until the election, the gubernatorial race here in Wisconsin just became much more fun.
 

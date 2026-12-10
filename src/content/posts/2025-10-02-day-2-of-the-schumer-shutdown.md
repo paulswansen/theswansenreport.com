@@ -4,7 +4,6 @@ description: "Day 2 of the Schumer Shutdown According to the Democrats and their
 date: 2025-10-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Day 2 of the Schumer Shutdown**
 

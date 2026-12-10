@@ -4,7 +4,6 @@ description: "More than 2,200 Wisconsin families are waiting on pending family-b
 date: 2026-06-17
 beat: statewide
 tags: []
-draft: true
 ---
 More than 2,200 Wisconsin families are waiting on pending family-based green card applications — and a new federal policy shift is adding uncertainty to an already backlogged system.
 

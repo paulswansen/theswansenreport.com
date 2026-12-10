@@ -4,7 +4,6 @@ description: "Sam Altman Listened to the Podcast of Tucker Carlson and his inter
 date: 2025-09-14
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 **Sam Altman**
 

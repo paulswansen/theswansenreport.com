@@ -4,7 +4,6 @@ description: "A clear indication that after last Saturday’s incident that Sena
 date: 2026-04-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 A clear indication that after last Saturday’s incident that Senator Schumer, and Hakeem Jeffries, are not paying attention, and haven’t read the room.
 

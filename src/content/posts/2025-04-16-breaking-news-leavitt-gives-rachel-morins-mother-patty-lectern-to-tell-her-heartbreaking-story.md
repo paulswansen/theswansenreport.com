@@ -4,7 +4,6 @@ description: "Why are the Democrats continuing to support this type of activity 
 date: 2025-04-16
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Why are the Democrats continuing to support this type of activity by illegal criminal alliens?  The past fours years of the Biden Administration and their open border policy is the clear driver behind this type of activity by the illegal criminal aliens.
 

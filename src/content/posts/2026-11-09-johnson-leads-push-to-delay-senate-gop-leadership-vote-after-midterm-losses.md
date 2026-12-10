@@ -4,7 +4,6 @@ description: "Johnson Leads Push to Delay Senate GOP Leadership Vote After Midte
 date: 2026-11-09
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 **Johnson Leads Push to Delay Senate GOP Leadership Vote After Midterm Losses**
 

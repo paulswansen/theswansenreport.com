@@ -4,7 +4,6 @@ description: "We will have to investigate this more when in Michigan next month.
 date: 2024-12-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ***We will have to investigate this more when in Michigan next month.***
 

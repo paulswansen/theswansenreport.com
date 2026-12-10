@@ -4,7 +4,6 @@ description: "Not paying attention to detail. Nearly 400 gallons of fuel dumped 
 date: 2025-11-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Not paying attention to detail.
 

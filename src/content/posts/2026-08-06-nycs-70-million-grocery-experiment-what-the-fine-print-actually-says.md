@@ -4,7 +4,6 @@ description: "Given the unrest across the country and with state primaries and t
 date: 2026-08-06
 beat: statewide
 tags: []
-draft: true
 ---
 ***Given the unrest across the country and with state primaries and the Mid Terms up coming this is a story that we all should be paying attention to.  (See featured image on trends across Wisconsin)***
 

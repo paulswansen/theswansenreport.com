@@ -4,7 +4,6 @@ description: "Robotaxi services are operational in several major U.S. cities, pr
 date: 2025-10-04
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Robotaxi services are operational in several major U.S. cities, primarily led by Waymo (Alphabet), with emerging deployments from Tesla, Zoox (Amazon), and partnerships like Uber-Waymo. Services are fully driverless in most cases, though some (e.g., early Tesla pilots) may include safety monitors. Availability varies by operator and geofenced zones within cities.
 

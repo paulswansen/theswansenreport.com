@@ -4,7 +4,6 @@ description: "With the firehose output of AI related products and services, I sh
 date: 2025-11-20
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 # With the firehose output of AI related products and services, I should care about this why?  Google, you’re not enrolling me as to the features and benefits of this product.
 

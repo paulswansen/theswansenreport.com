@@ -4,7 +4,6 @@ description: "The Sage Wall in Montana is one of those mysterious places where g
 date: 2025-09-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The **Sage Wall** in Montana is one of those mysterious places where geology, natural beauty, and a touch of legend all meet. Here’s a detailed exploration:
 

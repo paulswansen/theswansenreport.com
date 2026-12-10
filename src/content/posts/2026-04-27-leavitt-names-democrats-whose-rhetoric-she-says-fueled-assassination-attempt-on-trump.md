@@ -4,7 +4,6 @@ description: "White House Press Secretary Karoline Leavitt used Monday's press b
 date: 2026-04-27
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 White House Press Secretary Karoline Leavitt used Monday's press briefing to directly blame Democratic elected officials by name for the political climate she says inspired Saturday night's assassination attempt on President Trump at the White House Correspondents' Dinner.
 

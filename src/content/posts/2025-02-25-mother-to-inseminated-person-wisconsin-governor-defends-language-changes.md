@@ -4,7 +4,6 @@ description: "(HT - @ericjbott on X) Sorry, not sorry, Governor Evers, as you di
 date: 2025-02-25
 beat: statewide
 tags: []
-draft: true
 ---
 (HT - @ericjbott on X)
 

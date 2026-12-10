@@ -4,7 +4,6 @@ description: "Anawers are one thing. Action to correct the misuse and theft of t
 date: 2025-12-28
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 Anawers are one thing.  Action to correct the misuse and theft of taxpayer dollars is what is needed.  Who will step up?
 

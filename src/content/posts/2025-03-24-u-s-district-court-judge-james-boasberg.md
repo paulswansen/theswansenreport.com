@@ -4,7 +4,6 @@ description: "Now, the Judge can attend and listen to whomever he wishes. That a
 date: 2025-03-24
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Now, the Judge can attend and listen to whomever he wishes.  That activity should not interfere with his day job.  Indeed, the optics of his activity are a cause for concern.
 

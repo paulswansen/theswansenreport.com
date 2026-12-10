@@ -4,7 +4,6 @@ description: "It is interesting to see those who are quick with their praise for
 date: 2025-03-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 It is interesting to see those who are quick with their praise for the plethora of legal challenges currently ongoing against the Trump Administration. These democrat acolytes are completely ignorant of Article 2 to the Constitution.
 

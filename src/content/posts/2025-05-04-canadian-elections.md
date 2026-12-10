@@ -4,7 +4,6 @@ description: "Canadians failed to heed the warning that Elections have consequen
 date: 2025-05-04
 beat: statewide
 tags: ["National", "Elections", "Humor"]
-draft: true
 ---
 Canadians failed to heed the warning that Elections have consequences.
 

@@ -4,7 +4,6 @@ description: "SBA Chief Loeffler: Biden Officials Ordered Staff to Ignore Treasu
 date: 2026-05-22
 beat: statewide
 tags: ["Minnesota"]
-draft: true
 ---
 **SBA Chief Loeffler: Biden Officials Ordered Staff to Ignore Treasury's Fraud Watch List — $14 Billion Went Out Anyway**
 

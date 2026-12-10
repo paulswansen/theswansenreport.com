@@ -4,7 +4,6 @@ description: "The accompanying photo is from the Kwik-Trip at the west end of As
 date: 2025-09-06
 beat: south-shore
 tags: []
-draft: true
 ---
 The accompanying photo is from the Kwik-Trip at the west end of Ashland, Wisconsin.
 

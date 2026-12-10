@@ -4,7 +4,6 @@ description: "The Judge needs to appear in court and be held accountable. Rememb
 date: 2025-04-25
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 ***The Judge needs to appear in court and be held accountable.  Remember Democrats and your minions, no one is above the law.***
 

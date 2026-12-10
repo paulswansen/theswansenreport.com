@@ -4,7 +4,6 @@ description: "Great question — this gets to the heart of how we should think a
 date: 2025-09-14
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Great question — this gets to the heart of how we should *think about* language models and their behavior. The distinction between **lying** and **hallucinating** in LLMs is subtle but important:
 

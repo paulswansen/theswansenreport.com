@@ -4,7 +4,6 @@ description: "As Legacy Media Freaks Over 1 DOGE Employee Getting IRS Access, We
 date: 2025-02-20
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [As Legacy Media Freaks Over 1 DOGE Employee Getting IRS Access, We Learn Biden Gave 919 People Access](https://www.thegatewaypundit.com/2025/02/media-freaks-1-doge-employee-getting-irs-access/)
 

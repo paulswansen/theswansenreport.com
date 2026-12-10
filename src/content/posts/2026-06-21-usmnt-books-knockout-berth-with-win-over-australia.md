@@ -4,7 +4,6 @@ description: "The U.S. men's national team beat Australia 2-0 in Seattle on Frid
 date: 2026-06-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The U.S. men's national team beat Australia 2-0 in Seattle on Friday, punching its ticket to the World Cup knockout rounds with a game still left on the group-stage schedule. Notable: it's the first time since 1930 the Americans have won back-to-back World Cup matches.
 

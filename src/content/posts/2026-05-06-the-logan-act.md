@@ -4,7 +4,6 @@ description: "The Logan Act Origins and Text The Logan Act is a federal statute 
 date: 2026-05-06
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ### The Logan Act
 

@@ -4,7 +4,6 @@ description: "A brief wind shift has made it slightly better than this time yest
 date: 2026-07-17
 beat: statewide
 tags: []
-draft: true
 ---
 A brief wind shift has made it slightly better than this time yesterday.
 

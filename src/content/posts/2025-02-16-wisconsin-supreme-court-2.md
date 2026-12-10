@@ -4,7 +4,6 @@ description: "She doesn’t belong on the Wisconsin Supreme Court."
 date: 2025-02-16
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 She doesn’t belong on the Wisconsin Supreme Court.
 

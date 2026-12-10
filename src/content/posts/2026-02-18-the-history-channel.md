@@ -4,7 +4,6 @@ description: "Things that make you go hmmmm. The Nazi's got all of their ideas f
 date: 2026-02-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Things that make you go hmmmm. The Nazi's got all of their ideas from the History Channel.
 

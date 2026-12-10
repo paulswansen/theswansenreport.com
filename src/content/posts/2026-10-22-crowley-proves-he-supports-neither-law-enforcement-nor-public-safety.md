@@ -4,7 +4,6 @@ description: "Yes, your vote does matter. Crowley Proves He Supports Neither Law
 date: 2026-10-22
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 Yes, your vote does matter.
 [Crowley Proves He Supports Neither Law Enforcement nor Public Safety](https://heartlandpost.com/crowley-proves-he-supports-neither-law-enforcement-nor-public-safety/)

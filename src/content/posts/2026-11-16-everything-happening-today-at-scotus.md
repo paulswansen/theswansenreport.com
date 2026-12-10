@@ -4,7 +4,6 @@ description: "Supreme Court turns down DEI-related disputes and Second Amendment
 date: 2026-11-16
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 [Supreme Court turns down DEI-related disputes and Second Amendment challenge to gun bans in “sensitive places”](https://www.scotusblog.com/2026/11/supreme-court-turns-down-dei-related-disputes-and-second-amendment-challenge-to-gun-bans-in-sens/)
 

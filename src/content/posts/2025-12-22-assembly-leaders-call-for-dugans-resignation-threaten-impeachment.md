@@ -4,7 +4,6 @@ description: "She needs to be held accountable and responsible for her actions. 
 date: 2025-12-22
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 **She needs to be held accountable and responsible for her actions.**
 

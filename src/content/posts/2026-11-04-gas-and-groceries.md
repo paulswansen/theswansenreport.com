@@ -4,7 +4,6 @@ description: "Gas and Groceries..."
 date: 2026-11-04
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

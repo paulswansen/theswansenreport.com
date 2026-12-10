@@ -4,7 +4,6 @@ description: "In doing some searches I came across the following - ChatGPT 4o an
 date: 2024-12-21
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 In doing some searches I came across the following -
 

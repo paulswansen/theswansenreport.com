@@ -4,7 +4,6 @@ description: "This isn’t sustainable. Does anyone understand this? If Congress
 date: 2025-05-02
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 [This isn’t sustainable.](https://www.usdebtclock.org/current-rates.html)  Does anyone understand this?
 

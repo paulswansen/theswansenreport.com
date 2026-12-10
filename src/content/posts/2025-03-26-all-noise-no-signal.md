@@ -4,7 +4,6 @@ description: "The Atlantic released the so-called “war plans.” The released 
 date: 2025-03-26
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The Atlantic released the so-called “war plans.”
 

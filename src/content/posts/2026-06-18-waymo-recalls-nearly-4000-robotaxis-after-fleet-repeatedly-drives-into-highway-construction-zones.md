@@ -4,7 +4,6 @@ description: "Waymo has issued its sixth recall in under a year, pulling nearly 
 date: 2026-06-18
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Waymo has issued its sixth recall in under a year, pulling nearly 4,000 robotaxis from highway service after the vehicles drove into closed freeway construction zones at least 13 times across two cities.
 

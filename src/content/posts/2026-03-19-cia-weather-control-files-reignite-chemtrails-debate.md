@@ -4,7 +4,6 @@ description: "CIA Weather Control Files Reignite Chemtrails Debate. See also - C
 date: 2026-03-19
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [CIA Weather Control Files Reignite Chemtrails Debate.](https://thenationalpulse.com/2026/03/18/cia-weather-control-files-reignite-chemtrails-debate/)
 

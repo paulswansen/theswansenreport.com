@@ -4,7 +4,6 @@ description: "Once a ballot's in the clerk's hands, is it final? Wisconsin's ele
 date: 2026-07-24
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 Once a ballot's in the clerk's hands, is it final? Wisconsin's elections commission and the state Democratic Party can't agree, and the fight is landing eleven days before a primary that's already been unusually messy.
 

@@ -4,7 +4,6 @@ description: "Let’s be clear. All congressional members, Democrats and Republi
 date: 2026-02-19
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Let’s be clear.  All congressional members, Democrats and Republicans need to act and call out Jerry Nadler (D-NY) on his despicable and disqualifying behaviour.
 

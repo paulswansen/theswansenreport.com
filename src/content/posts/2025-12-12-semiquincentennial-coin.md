@@ -4,7 +4,6 @@ description: "Semiquincentennial Coin"
 date: 2025-12-12
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Semiquincentennial Coin](https://www.usmint.gov/news/media-kit/semiq-resources)
 

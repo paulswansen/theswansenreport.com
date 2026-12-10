@@ -4,7 +4,6 @@ description: "As someone who’s on Social Security for the past 8 years, this h
 date: 2026-05-08
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **As someone who’s on Social Security for the past 8 years, this hits close to home.**
 

@@ -4,7 +4,6 @@ description: "The federal government is suing the same company Wisconsin just hi
 date: 2026-06-25
 beat: bayfield-county
 tags: []
-draft: true
 ---
 The federal government is suing the same company Wisconsin just hired to manage a $1.4 billion Medicaid program that helps elderly residents and people with disabilities — including those in Bayfield County — stay in their homes rather than nursing facilities.
 

@@ -4,7 +4,6 @@ description: "The Madison Metropolitan School District will cancel all classes a
 date: 2026-04-28
 beat: statewide
 tags: ["Immigration"]
-draft: true
 ---
 The Madison Metropolitan School District will cancel all classes and after-school care this Friday, May 1, after the teachers union announced that roughly 70 percent of its members plan to skip work to participate in "A Day Without Immigrants" — drawing sharp criticism from Wisconsin's own Rep. Tom Tiffany.
 

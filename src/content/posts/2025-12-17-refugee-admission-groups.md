@@ -4,7 +4,6 @@ description: "EXC: Trump Administration Hands Millions to Refugee Admission Grou
 date: 2025-12-17
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 # [EXC: Trump Administration Hands Millions to Refugee Admission Groups](https://nataliegwinters.substack.com/p/exc-trump-administration-hands-millions)
 

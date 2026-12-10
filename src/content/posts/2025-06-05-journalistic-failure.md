@@ -4,7 +4,6 @@ description: "The naming of the ship has no place in the U.S. Navy. Media, Democ
 date: 2025-06-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The naming of the ship has no place in the U.S. Navy.
 

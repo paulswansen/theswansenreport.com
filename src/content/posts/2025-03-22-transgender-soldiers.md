@@ -4,7 +4,6 @@ description: "Stephen Miller is spot on with his assessment. Transgender active 
 date: 2025-03-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Stephen Miller is spot on with his assessment.  Transgender active duty military members do not add to military readiness.
 

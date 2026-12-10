@@ -4,7 +4,6 @@ description: "Representative Sheila Cherfilus-McCormick (D-FL) has resigned imme
 date: 2026-04-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Representative Sheila Cherfilus-McCormick (D-FL) has resigned immediately to avoid an ethics inquiry regarding alledged misuse of federal Covid funds.  She also continues to face federal charges for the mismanagement of the funds.
 

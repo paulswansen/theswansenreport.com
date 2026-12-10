@@ -4,7 +4,6 @@ description: "Local EV Chargers. The thin charger is a 200A while the gray charg
 date: 2026-10-04
 beat: south-shore
 tags: []
-draft: true
 ---
 [Local EV Chargers.](https://washburn.hansensiga.com/)
 

@@ -4,7 +4,6 @@ description: "Finally, some folks thinking outside the box. The Used-Battery Gol
 date: 2026-11-09
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 Finally, some folks thinking outside the box.
 

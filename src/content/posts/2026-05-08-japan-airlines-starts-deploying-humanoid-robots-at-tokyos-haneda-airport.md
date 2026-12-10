@@ -4,7 +4,6 @@ description: "The future of air travel ground operations arrived this week at To
 date: 2026-05-08
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 The future of air travel ground operations arrived this week at Tokyo's Haneda Airport, where Japan Airlines has launched what it calls Japan's first demonstration experiment using humanoid robots for baggage handling and aircraft cleaning — a two-year trial that could reshape how airlines think about their ground workforce worldwide.
 

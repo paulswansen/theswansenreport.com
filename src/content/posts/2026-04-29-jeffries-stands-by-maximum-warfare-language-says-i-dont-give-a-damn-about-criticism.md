@@ -4,7 +4,6 @@ description: "Jeffries Stands by 'Maximum Warfare' Language, Says 'I Don't Give 
 date: 2026-04-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Jeffries Stands by 'Maximum Warfare' Language, Says 'I Don't Give a Damn' About Criticism**
 

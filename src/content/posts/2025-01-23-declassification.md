@@ -4,7 +4,6 @@ description: "Update - Note, this process is going to take the next two weeks, b
 date: 2025-01-23
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ***Update - Note, this process is going to take the next two weeks, before anything begins to happen.***
 

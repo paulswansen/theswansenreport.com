@@ -4,7 +4,6 @@ description: "Well, waiting on Tuesday’s unveiling of the Apple iPhone Pro Max
 date: 2025-09-07
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Well, waiting on Tuesday’s unveiling of the Apple iPhone Pro Max iPhone 17.
 

@@ -4,7 +4,6 @@ description: "42 million low-income Americans This democrat problem can be solve
 date: 2025-10-27
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [42 million low-income Americans](https://www.politico.com/live-updates/2025/10/27/congress/johnson-backs-trumps-plans-not-to-tap-contingency-dollars-for-food-aid-ahead-of-funding-cliff-00623672)
 

@@ -4,7 +4,6 @@ description: "Major changes coming to Social Security regardless of Trump’s pr
 date: 2024-12-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Major changes coming to Social Security regardless of Trump’s presence](https://www.washingtonexaminer.com/in_focus/3256937/major-changes-coming-to-social-security-regardless-trump-presence/)
 

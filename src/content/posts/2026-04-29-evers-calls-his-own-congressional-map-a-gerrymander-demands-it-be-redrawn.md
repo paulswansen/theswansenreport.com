@@ -4,7 +4,6 @@ description: "Our Governor here in Wisconsin is, absentminded, bewildered and sc
 date: 2026-04-29
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 **Our Governor here in Wisconsin is, absentminded, bewildered and scatterbrained when it comes to his own redrawn state congressional maps.**
 

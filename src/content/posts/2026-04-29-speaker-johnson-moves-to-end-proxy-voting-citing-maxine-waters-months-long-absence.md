@@ -4,7 +4,6 @@ description: "Speaker Johnson Moves to End Proxy Voting, Citing Maxine Waters' M
 date: 2026-04-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Speaker Johnson Moves to End Proxy Voting, Citing Maxine Waters' Months-Long Absence**
 

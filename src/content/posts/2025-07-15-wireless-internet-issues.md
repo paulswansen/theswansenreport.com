@@ -4,7 +4,6 @@ description: "Wireless internet buffering and slowdowns during rain and thunders
 date: 2025-07-15
 beat: south-shore
 tags: ["Artificial intelligence"]
-draft: true
 ---
 Wireless internet buffering and slowdowns during rain and thunderstorms occur due to several interconnected physical phenomena that affect radio wave propagation. Here's a comprehensive explanation of the underlying causes:
 

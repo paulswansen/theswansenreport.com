@@ -4,7 +4,6 @@ description: "Hopefully the start of many to get the countries financial house i
 date: 2025-01-18
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Hopefully the start of many to get the countries financial house in order.
 

@@ -4,7 +4,6 @@ description: "The following was. generated with ChatGPT 4o Video Summarizer - Yo
 date: 2024-12-21
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The following was. generated with ChatGPT 4o Video Summarizer -
 

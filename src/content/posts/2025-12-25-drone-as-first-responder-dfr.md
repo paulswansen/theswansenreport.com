@@ -4,7 +4,6 @@ description: "DFR is an emerging public safety technology program where drones a
 date: 2025-12-25
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **DFR** is an emerging public safety technology program where drones are launched immediately to emergency scenes to provide real-time aerial footage and data to first responders [National League of Cities](https://www.nlc.org/article/2023/11/03/drones-the-new-first-responder-tool/). Rather than waiting for officers or emergency personnel to arrive and manually deploy drones, strategically placed drone dock stations house ready-to-launch drones that can be deployed within seconds [Positively Osceola](https://www.positivelyosceola.com/st-cloud-unveils-drone-as-first-responder-initiative-bringing-faster-smarter-public-safety-tools-to-the-community/).
 

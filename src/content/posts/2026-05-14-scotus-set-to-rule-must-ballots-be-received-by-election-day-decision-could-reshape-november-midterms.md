@@ -4,7 +4,6 @@ description: "SCOTUS Set to Rule: Must Ballots Be Received by Election Day? Deci
 date: 2026-05-14
 beat: statewide
 tags: ["Elections", "Courts"]
-draft: true
 ---
 **SCOTUS Set to Rule: Must Ballots Be Received by Election Day? Decision Could Reshape November Midterms.**
 

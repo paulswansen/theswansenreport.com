@@ -4,7 +4,6 @@ description: "“The lady doth protest too much, methinks”, The quote from Ham
 date: 2025-09-06
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 “The lady doth protest too much, methinks”,
 

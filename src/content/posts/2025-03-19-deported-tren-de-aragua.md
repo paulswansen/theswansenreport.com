@@ -4,7 +4,6 @@ description: "Why is anyone desirous of allowing or needing these illegal crimin
 date: 2025-03-19
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 ***Why is anyone desirous of allowing or needing these illegal criminal aliens to remain here in the United States? I’ve yet to see any logical or reasoned argument for keeping them here. It appears that those who are supportive of Tren de Aragua not having been deported have completely failed to grasp the meaning and nature of “illegal criminal alien.” Those supporters of not having Tren de Aragua deported need to read and understand Immigration and Nationality Act (INA), codified under Title 8 of the United States Code (8 U.S.C.). Members of this gang are not likely neighborhood individuals who would come by your grandmothers house and see if her lawn needs mowing, or stop by to shovel her walkway or driveway of snow during the winter.***
 

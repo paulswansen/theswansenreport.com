@@ -4,7 +4,6 @@ description: "TikTok Bans Reform UK Immigration Video as \"Hate Speech\" — The
 date: 2026-05-18
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 **TikTok Bans Reform UK Immigration Video as "Hate Speech" — Then Quietly Reinstates It**
 

@@ -4,7 +4,6 @@ description: "Now we willl have to keep track of this incident and then follow u
 date: 2026-01-28
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 Now we willl have to keep track of this incident and then follow up to see what has happened to these fine upstanding citizens of Minnesota.
 

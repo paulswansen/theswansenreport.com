@@ -4,7 +4,6 @@ description: "Wisconsin Democrats are settling for a chaotic four-way primary fo
 date: 2026-08-11
 beat: statewide
 tags: []
-draft: true
 ---
 Wisconsin Democrats are settling for a chaotic four-way primary for governor today, capping a race that saw a lieutenant governor's campaign collapse under a finance scandal, a county executive quit and un-quit within ten days, and Republicans quietly spend millions trying to shape who comes out on top.
 

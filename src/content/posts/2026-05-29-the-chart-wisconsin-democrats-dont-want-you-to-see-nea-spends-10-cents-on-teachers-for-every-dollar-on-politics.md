@@ -4,7 +4,6 @@ description: "The Chart Wisconsin Democrats Don't Want You to See: NEA Spends 10
 date: 2026-05-29
 beat: statewide
 tags: []
-draft: true
 ---
 **The Chart Wisconsin Democrats Don't Want You to See: NEA Spends 10 Cents on Teachers for Every Dollar on Politics**
 

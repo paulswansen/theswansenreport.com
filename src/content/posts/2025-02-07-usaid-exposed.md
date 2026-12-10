@@ -4,7 +4,6 @@ description: "A very worthwhile 11 minutes of your time to spend watching this e
 date: 2025-02-07
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 A very worthwhile 11 minutes of your time to spend watching this expose.
 

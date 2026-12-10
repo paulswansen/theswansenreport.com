@@ -4,7 +4,6 @@ description: "Wisconsin has a history of not cleaning up its voter rolls. The gr
 date: 2025-03-29
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 ***Wisconsin has a history of not cleaning up its voter rolls.***
 

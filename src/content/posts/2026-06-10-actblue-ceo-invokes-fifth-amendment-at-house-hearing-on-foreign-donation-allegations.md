@@ -4,7 +4,6 @@ description: "ActBlue CEO Invokes Fifth Amendment at House Hearing on Foreign Do
 date: 2026-06-10
 beat: statewide
 tags: []
-draft: true
 ---
 **ActBlue CEO Invokes Fifth Amendment at House Hearing on Foreign Donation Allegations**
 

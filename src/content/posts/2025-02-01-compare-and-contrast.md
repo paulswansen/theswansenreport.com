@@ -4,7 +4,6 @@ description: "It’s the weekend and the nation is awaiting the up or down vote 
 date: 2025-02-01
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 It’s the weekend and the nation is awaiting the up or down vote on Kash Patel, Robert F. Kennedy, Jr and Tulsi Gabbard to round out President Trumps Cabinet.  Why the Senate is slow walking this process I’m certain is of the utmost of spectulation of many.
 

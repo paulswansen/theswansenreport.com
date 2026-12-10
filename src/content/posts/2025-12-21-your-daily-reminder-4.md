@@ -4,7 +4,6 @@ description: "Your Daily Reminder… It’s been 1810 days since the murder of A
 date: 2025-12-21
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 Your Daily Reminder…
 

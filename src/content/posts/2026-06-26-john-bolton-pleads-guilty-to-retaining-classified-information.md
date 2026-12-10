@@ -4,7 +4,6 @@ description: "The man who went on television after the Mar-a-Lago raid to critic
 date: 2026-06-26
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The man who went on television after the Mar-a-Lago raid to criticize Donald Trump's handling of classified documents pleaded guilty this morning to mishandling classified documents.
 

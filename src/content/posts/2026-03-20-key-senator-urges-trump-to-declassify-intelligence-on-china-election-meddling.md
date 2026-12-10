@@ -4,7 +4,6 @@ description: "Yes please. There are those of us who are capable of critical thin
 date: 2026-03-20
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 Yes please.  There are those of us who are capable of critical thinking to sort thru this issue
 

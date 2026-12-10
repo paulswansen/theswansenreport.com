@@ -4,7 +4,6 @@ description: "Port Superior. Pikes Bay Marina Bayfield Inn. Madeline Island from
 date: 2025-05-30
 beat: south-shore
 tags: []
-draft: true
 ---
 [Port Superior.](https://portsuperior.com/port-superior-live-feed/)
 

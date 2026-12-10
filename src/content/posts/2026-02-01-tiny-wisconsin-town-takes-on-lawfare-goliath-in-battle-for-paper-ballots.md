@@ -4,7 +4,6 @@ description: "Small town wins for election integrity. Tiny Wisconsin Town Takes 
 date: 2026-02-01
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 Small town wins for election integrity.
 [```

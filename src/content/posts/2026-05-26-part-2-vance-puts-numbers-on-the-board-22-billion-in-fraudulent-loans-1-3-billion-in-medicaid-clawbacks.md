@@ -4,7 +4,6 @@ description: "Part 2 follow up to the previous story. Vance Puts Numbers on the 
 date: 2026-05-26
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 **Part 2 follow up to the previous story.**
 

@@ -4,7 +4,6 @@ description: "April 2025 Wisconsin Election. I suppose that I should be pleased 
 date: 2025-03-29
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections", "Courts"]
-draft: true
 ---
 April 2025 Wisconsin Election.
 

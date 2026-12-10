@@ -4,7 +4,6 @@ description: "If you blinked on February 16, 2026, you missed it. For the first 
 date: 2026-05-07
 beat: south-shore
 tags: []
-draft: true
 ---
 If you blinked on February 16, 2026, you missed it. For the first time since 2015, the ice caves at Apostle Islands National Lakeshore opened to the public — and then, barely 24 hours later, a gale off Lake Superior erased them.
 

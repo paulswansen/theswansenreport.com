@@ -4,7 +4,6 @@ description: "How does this process make any sense in any major metropolitan are
 date: 2026-11-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 How does this process make any sense in any major metropolitan area?  Make it make sense.
 

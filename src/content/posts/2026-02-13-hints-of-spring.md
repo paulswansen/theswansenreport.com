@@ -4,7 +4,6 @@ description: "Sunshine, blue skies, temps in the low 40's and you suddenly find 
 date: 2026-02-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Sunshine, blue skies, temps in the low 40's and you suddenly find out how the highways and city streets haven't fared well over the winter.
 

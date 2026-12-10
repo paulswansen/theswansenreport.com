@@ -4,7 +4,6 @@ description: "Of the continuing wars, this needs to be the first priority to end
 date: 2025-01-23
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Of the continuing wars, this needs to be the first priority to end.
 

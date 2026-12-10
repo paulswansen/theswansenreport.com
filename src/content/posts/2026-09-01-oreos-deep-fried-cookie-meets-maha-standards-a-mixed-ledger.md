@@ -4,7 +4,6 @@ description: "Oreo's new limited-edition \"Deep Fried\" sandwich cookie hit shel
 date: 2026-09-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Oreo's new limited-edition "Deep Fried" sandwich cookie hit shelves August 24, one of three flavors in a "Twist, Lick, Vote" campaign. Pull the label, though, and the product runs headlong into several targets of the federal Make America Healthy Again initiative.
 

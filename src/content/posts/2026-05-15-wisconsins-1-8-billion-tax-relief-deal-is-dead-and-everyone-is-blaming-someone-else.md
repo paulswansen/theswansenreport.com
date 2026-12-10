@@ -4,7 +4,6 @@ description: "Wisconsin's $1.8 Billion Tax Relief Deal Is Dead — And Everyone 
 date: 2026-05-15
 beat: statewide
 tags: []
-draft: true
 ---
 **Wisconsin's $1.8 Billion Tax Relief Deal Is Dead — And Everyone Is Blaming Someone Else**
 

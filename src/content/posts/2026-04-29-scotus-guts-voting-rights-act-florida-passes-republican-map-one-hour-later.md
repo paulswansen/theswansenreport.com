@@ -4,7 +4,6 @@ description: "The Supreme Court issued a landmark ruling Wednesday morning that 
 date: 2026-04-29
 beat: statewide
 tags: ["National", "Elections", "Courts"]
-draft: true
 ---
 The Supreme Court issued a landmark ruling Wednesday morning that dramatically curtails the Voting Rights Act — and within an hour, the Florida House had voted to pass a new congressional map designed to add up to four Republican seats before November's midterm elections.
 

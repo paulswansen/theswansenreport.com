@@ -4,7 +4,6 @@ description: "Yes, I’m aware this is a week old, and hopefully it will be upda
 date: 2026-05-25
 beat: south-shore
 tags: []
-draft: true
 ---
 Yes, I’m aware this is a week old, and hopefully it will be updated soon.  Please not that contact information for all locations is in the list.
 

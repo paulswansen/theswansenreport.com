@@ -4,7 +4,6 @@ description: "EPA Chief Zeldin Sends Criminal Referrals to DOJ Over Green Energy
 date: 2026-06-03
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **EPA Chief Zeldin Sends Criminal Referrals to DOJ Over Green Energy Grants**
 

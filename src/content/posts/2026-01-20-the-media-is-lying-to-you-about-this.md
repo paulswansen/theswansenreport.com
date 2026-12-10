@@ -4,7 +4,6 @@ description: "A great breakdown of the ongoing issues in Minnesota and the failu
 date: 2026-01-20
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 A great breakdown of the ongoing issues in Minnesota and the failure of Minnesota State authorities to quell the situation.  [See Also.](https://swansenreport.com/2026/01/15/insurrection-act/)
 

@@ -4,7 +4,6 @@ description: "The U.S. Department of Justice filed a civil lawsuit on June 16 ag
 date: 2026-06-28
 beat: statewide
 tags: []
-draft: true
 ---
 The U.S. Department of Justice filed a civil lawsuit on June 16 against [Public Partnerships LLC](https://swansenreport.com/2026/06/25/a-company-hired-to-run-wisconsins-disability-care-program-just-got-sued-for-fraud-elsewhere/) — the same Georgia-based company Wisconsin's Department of Health Services selected earlier this year to run the state's IRIS Medicaid program.
 

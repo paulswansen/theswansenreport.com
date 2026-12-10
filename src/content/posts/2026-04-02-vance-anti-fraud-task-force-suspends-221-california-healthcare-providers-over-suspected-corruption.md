@@ -4,7 +4,6 @@ description: "Seeing a trend here after what was exposed in Minnesota. Vance Ant
 date: 2026-04-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Seeing a trend here after what was exposed in Minnesota.
 

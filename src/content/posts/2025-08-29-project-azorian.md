@@ -4,7 +4,6 @@ description: "Project Azorian was one of the most daring and secretive Cold War 
 date: 2025-08-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Project Azorian was one of the most daring and secretive Cold War intelligence operations ever attempted by the United States. It blended deep-sea engineering, espionage, and geopolitical rivalry into a story that almost sounds like science fiction — except it really happened. Here’s a full breakdown:
 

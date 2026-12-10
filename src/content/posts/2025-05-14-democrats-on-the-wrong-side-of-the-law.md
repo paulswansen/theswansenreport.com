@@ -4,7 +4,6 @@ description: "Democrats moving even further to the wrong side of the law. https:
 date: 2025-05-14
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 Democrats moving even further to the wrong side of the law.
 

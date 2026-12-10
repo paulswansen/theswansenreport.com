@@ -4,7 +4,6 @@ description: "DEVELOPING: At Least 16 People Injured in Massive Explosion at New
 date: 2026-05-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [DEVELOPING: At Least 16 People Injured in Massive Explosion at New York Shipyard](https://www.thegatewaypundit.com/2026/05/developing-least-16-people-injured-massive-explosion-new/)
 

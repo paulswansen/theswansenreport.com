@@ -4,7 +4,6 @@ description: "White House Locked Down Again After Secret Service Shoots Man Near
 date: 2026-05-04
 beat: statewide
 tags: []
-draft: true
 ---
 **White House Locked Down Again After Secret Service Shoots Man Near Washington Monument**
 

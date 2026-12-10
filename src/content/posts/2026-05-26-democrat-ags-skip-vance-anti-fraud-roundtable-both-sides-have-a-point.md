@@ -4,7 +4,6 @@ description: "Democrat AGs Skip Vance Anti-Fraud Roundtable — Both Sides Have 
 date: 2026-05-26
 beat: statewide
 tags: ["Minnesota"]
-draft: true
 ---
 **Democrat AGs Skip Vance Anti-Fraud Roundtable — Both Sides Have a Point**
 

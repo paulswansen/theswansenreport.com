@@ -4,7 +4,6 @@ description: "Fort Pierce Prosecutor Indicted for Smuggling Sealed Jack Smith Tr
 date: 2026-05-21
 beat: statewide
 tags: []
-draft: true
 ---
 **Fort Pierce Prosecutor Indicted for Smuggling Sealed Jack Smith Trump Report — Disguised as Cake Recipes**
 

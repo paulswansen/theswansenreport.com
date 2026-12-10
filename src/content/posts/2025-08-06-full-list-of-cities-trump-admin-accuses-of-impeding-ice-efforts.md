@@ -4,7 +4,6 @@ description: "Is your city on the list? Full List of Cities Trump Admin Accuses 
 date: 2025-08-06
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 Is your city on the list?
 

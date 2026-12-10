@@ -4,7 +4,6 @@ description: "- Don Lemon is involved somehow, video. - See also video from Figh
 date: 2026-01-19
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 - [Don Lemon is involved somehow, video.](https://x.com/Rightanglenews/status/2012977084440731734)
 - [See also video from Fight Back Media.](https://youtu.be/dPYVimnOIxc?si=jTSX_wXtEZEV-N7x)

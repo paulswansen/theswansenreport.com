@@ -4,7 +4,6 @@ description: "Anthropic launched its most powerful publicly available AI model, 
 date: 2026-06-23
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Anthropic launched its most powerful publicly available AI model, Claude Fable 5, on June 9. Paying subscribers got a two-week free window to try it before it moved behind a usage-based paywall. What followed was a lesson in what happens when Washington decides it doesn't like your product launch.
 

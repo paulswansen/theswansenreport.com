@@ -4,7 +4,6 @@ description: "Kanakuk Kamps is a large Christian sports-camp ministry based in t
 date: 2026-02-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Kanakuk Kamps is a large Christian sports-camp ministry based in the Branson/Hollister, Missouri area. The “ongoing lawsuits” trace back to a long-running abuse scandal involving former Kanakuk staff member Peter (Pete) Newman, who pleaded guilty in 2010 and is serving two consecutive life sentences plus 30 years for sexually abusing boys connected to the camp.
 

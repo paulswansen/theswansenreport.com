@@ -4,7 +4,6 @@ description: "Why do elections put those in office who have no rational grasp of
 date: 2025-11-21
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 ## Why do elections put those in office who have no rational grasp of the concept of Illegal Immigrants?
 

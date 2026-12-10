@@ -4,7 +4,6 @@ description: "The Democrats can’t help themselves. Fact-Checking 3 Claims in B
 date: 2025-01-16
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The Democrats can’t help themselves.
 

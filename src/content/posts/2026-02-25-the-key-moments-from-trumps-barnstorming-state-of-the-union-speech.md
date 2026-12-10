@@ -4,7 +4,6 @@ description: "H/T to Raheem Kassam for the text."
 date: 2026-02-25
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ```
 H/T to Raheem Kassam for the text.

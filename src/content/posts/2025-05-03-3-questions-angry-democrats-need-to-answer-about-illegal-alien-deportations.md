@@ -4,7 +4,6 @@ description: "Asking serious questions here. 3 Questions Angry Democrats Need To
 date: 2025-05-03
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 Asking serious questions here.
 

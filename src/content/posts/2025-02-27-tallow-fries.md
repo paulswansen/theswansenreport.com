@@ -4,7 +4,6 @@ description: "Burger Chain Announces States Where Fries Have Been ‘RFK'd' Howe
 date: 2025-02-27
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Burger Chain Announces States Where Fries Have Been ‘RFK'd'](https://www.newsweek.com/steak-n-shake-beef-tallow-fries-five-states-robert-f-kennedy-jr-2035884)
 

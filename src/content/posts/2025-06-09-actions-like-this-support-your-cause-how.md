@@ -4,7 +4,6 @@ description: "I’m sure we’re not going to get a mainstream reporter or “jo
 date: 2025-06-09
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 I’m sure we’re not going to get a mainstream reporter or “journalist” to ask the obvious question - “How does burning and destroying inanimate objects, not central to whatever the protest goals are, support your cause?
 

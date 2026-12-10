@@ -4,7 +4,6 @@ description: "I’m continuing to await a reasoned discourse from those on the l
 date: 2025-05-01
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 I’m continuing to await a reasoned discourse from those on the left as to their fascination and desire to keep all of the millions of illegal criminal aliens here in the United States.  We as a nation and our economy are unable to sustain that which as transpired from January 2021 until January 2025.
 

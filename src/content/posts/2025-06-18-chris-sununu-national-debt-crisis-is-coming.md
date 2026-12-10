@@ -4,7 +4,6 @@ description: "CNBC and their ilk pushing what we all know as a Blinding Flash of
 date: 2025-06-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ***CNBC and their ilk pushing what we all know as a Blinding Flash of the Obvious or BFO.***
 

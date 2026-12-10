@@ -4,7 +4,6 @@ description: "No, not an Onion post or a Babylon Bee posting. This from the Mary
 date: 2026-03-25
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 No, not an Onion post or a Babylon Bee posting.  This from the Maryland House of Representatives Chamber.
 

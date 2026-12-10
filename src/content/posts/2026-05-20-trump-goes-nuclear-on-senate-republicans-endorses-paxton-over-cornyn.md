@@ -4,7 +4,6 @@ description: "Trump Goes Nuclear on Senate Republicans — Endorses Paxton Over 
 date: 2026-05-20
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 **Trump Goes Nuclear on Senate Republicans — Endorses Paxton Over Cornyn**
 

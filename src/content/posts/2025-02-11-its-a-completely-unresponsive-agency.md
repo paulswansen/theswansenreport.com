@@ -4,7 +4,6 @@ description: "Sec. Rubio speaks to press about USAID, calls it a 'completely unr
 date: 2025-02-11
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Sec. Rubio speaks to press about USAID, calls it a 'completely unresponsive’ agency
 

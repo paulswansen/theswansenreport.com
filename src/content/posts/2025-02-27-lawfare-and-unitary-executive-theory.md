@@ -4,7 +4,6 @@ description: "The Unitary Executive Theory is a constitutional interpretation of
 date: 2025-02-27
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 The Unitary Executive Theory is a constitutional interpretation of presidential power that asserts the President has control over the entire executive branch, with minimal interference from Congress or the judiciary. This theory is rooted in Article II of the U.S. Constitution, which states that "The executive Power shall be vested in a President of the United States of America.”
 

@@ -4,7 +4,6 @@ description: "I live here so I can poke some fun at this town I call home. (HT -
 date: 2025-03-23
 beat: south-shore
 tags: ["Artificial intelligence"]
-draft: true
 ---
 ***I live here so I can poke some fun at this town I call home.  (HT - Grok 3)***
 

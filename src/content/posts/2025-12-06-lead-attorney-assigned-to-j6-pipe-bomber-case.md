@@ -4,7 +4,6 @@ description: "While congratulations are in order to the FBI for making an arrest
 date: 2025-12-06
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 # While congratulations are in order to the FBI for making an arrest, is it any wonder that many don’t trust our Department of Justice.
 

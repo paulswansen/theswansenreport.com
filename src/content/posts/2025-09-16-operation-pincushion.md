@@ -4,7 +4,6 @@ description: "Operation Pincushion is one of those obscure Cold War–era projec
 date: 2025-09-16
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Operation **Pincushion** is one of those obscure Cold War–era projects that doesn’t get much public attention but is important in the history of U.S. foreign policy and covert operations in Southeast Asia. Here’s an in-depth explanation:
 

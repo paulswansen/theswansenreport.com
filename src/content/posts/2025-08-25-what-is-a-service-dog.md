@@ -4,7 +4,6 @@ description: "🦮 Service Dog Designation: Key Criteria 1. Legal Definition (U.
 date: 2025-08-25
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 🦮 Service Dog Designation: Key Criteria
 

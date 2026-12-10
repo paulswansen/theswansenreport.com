@@ -4,7 +4,6 @@ description: "All the clues Ilhan Omar had sham marriage to brother — from mar
 date: 2026-10-23
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 [All the clues Ilhan Omar had sham marriage to brother — from marriage certificate to living with ‘dirty dandy’](https://nypost.com/2026/10/23/us-news/all-the-clues-ilhan-omar-had-sham-marriage-to-brother-from-marriage-certificate-to-living-with-dirty-dandy/)
 

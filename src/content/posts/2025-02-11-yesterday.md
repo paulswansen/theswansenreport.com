@@ -4,7 +4,6 @@ description: "Yesterday..."
 date: 2025-02-11
 beat: statewide
 tags: ["National", "Elections", "Humor"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

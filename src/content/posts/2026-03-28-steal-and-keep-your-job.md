@@ -4,7 +4,6 @@ description: "Please, Gov. Evers, tell me how this makes sense? Gov. Evers Vetoe
 date: 2026-03-28
 beat: statewide
 tags: []
-draft: true
 ---
 Please, Gov. Evers, tell me how this makes sense?
 [Gov. Evers Vetoes Bill ‘Allowing Employers to Fire Employees That Steal’](https://www.wisconsinrightnow.com/cota-case-oconomowoc-schools-evers-veto/)

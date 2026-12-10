@@ -4,7 +4,6 @@ description: "In Wisconsin, interest in small-scale nuclear power has been growi
 date: 2026-03-05
 beat: statewide
 tags: ["Data centers", "Artificial intelligence"]
-draft: true
 ---
 In Wisconsin, interest in small-scale nuclear power has been growing, particularly for applications such as powering data centers. Here are some of the key organizations and initiatives related to the development and promotion of small-scale nuclear power in the state:
 

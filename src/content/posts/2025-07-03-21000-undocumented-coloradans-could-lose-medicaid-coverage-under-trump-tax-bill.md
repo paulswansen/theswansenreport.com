@@ -4,7 +4,6 @@ description: "Why any critical thinking individual would be upset about this hap
 date: 2025-07-03
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Why any critical thinking individual would be upset about this happening is beyond me.
 

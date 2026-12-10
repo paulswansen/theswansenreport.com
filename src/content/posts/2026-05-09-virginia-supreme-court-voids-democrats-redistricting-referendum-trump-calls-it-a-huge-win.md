@@ -4,7 +4,6 @@ description: "Virginia Supreme Court Voids Democrats' Redistricting Referendum â
 date: 2026-05-09
 beat: statewide
 tags: ["National", "Elections", "Courts"]
-draft: true
 ---
 **Virginia Supreme Court Voids Democrats' Redistricting Referendum â€” Trump Calls It a 'Huge Win'**
 

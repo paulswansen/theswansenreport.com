@@ -4,7 +4,6 @@ description: "Is it more beneficial to listen to books, from Audible or the plet
 date: 2026-04-06
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Is it more beneficial to listen to books, from Audible or the plethora of Podcasts available?
 

@@ -4,7 +4,6 @@ description: "daysofthunder Trump to take more than 200 executive actions on day
 date: 2025-01-19
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 #daysofthunder
 

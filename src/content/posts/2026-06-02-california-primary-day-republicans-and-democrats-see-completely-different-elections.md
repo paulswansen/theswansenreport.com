@@ -4,7 +4,6 @@ description: "California Primary Day: Republicans and Democrats See Completely D
 date: 2026-06-02
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 ## California Primary Day: Republicans and Democrats See Completely Different Elections
 

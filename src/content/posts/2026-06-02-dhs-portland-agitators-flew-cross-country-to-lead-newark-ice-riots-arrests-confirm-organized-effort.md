@@ -4,7 +4,6 @@ description: "DHS: Portland Agitators Flew Cross-Country to Lead Newark ICE Riot
 date: 2026-06-02
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 **DHS: Portland Agitators Flew Cross-Country to Lead Newark ICE Riots — Arrests Confirm Organized Effort**
 

@@ -4,7 +4,6 @@ description: "Where indeed? Does Georgin really want their citizens to trust ele
 date: 2026-03-22
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Where indeed?  Does Georgin really want their citizens to trust elections again?
 

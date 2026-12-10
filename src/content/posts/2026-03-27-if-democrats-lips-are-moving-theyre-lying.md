@@ -4,7 +4,6 @@ description: "Piling on more evidence that the Democrats can't be trusted in any
 date: 2026-03-27
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Piling on more evidence that the Democrats can't be trusted in anything they say.
 [47 Democrats Vote Against Voter ID After Claiming They’d Support It](https://thefederalist.com/2026/03/27/47-democrats-vote-against-voter-id-after-claiming-theyd-support-it/)

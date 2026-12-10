@@ -4,7 +4,6 @@ description: "DOJ Finds Duke Law Kept Discriminating Against White Applicants De
 date: 2026-08-09
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 [DOJ Finds Duke Law Kept Discriminating Against White Applicants Despite SCOTUS Ruling.](https://thenationalpulse.com/2026/08/07/doj-finds-duke-law-kept-discriminating-against-white-applicants-despite-scotus-ruling/)
 

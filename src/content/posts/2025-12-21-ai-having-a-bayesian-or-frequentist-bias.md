@@ -4,7 +4,6 @@ description: "The notion of AI having a Bayesian or Frequentist \"bias\" refers 
 date: 2025-12-21
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 The notion of AI having a Bayesian or Frequentist "bias" refers to the dominant philosophical and methodological leanings in how modern artificial intelligence systems—particularly machine learning models—are trained, optimized, and interpreted. While AI isn't strictly one or the other, the majority of practical AI (especially deep learning) aligns more closely with frequentist principles, though Bayesian approaches offer conceptual advantages in certain areas like uncertainty quantification.Core Distinctions Between Bayesian and Frequentist Approaches
 

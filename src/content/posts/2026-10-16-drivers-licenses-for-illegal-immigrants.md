@@ -4,7 +4,6 @@ description: "Yet another Democrat who is ignorant on the concept of illegal imm
 date: 2026-10-16
 beat: statewide
 tags: ["Immigration"]
-draft: true
 ---
 # Yet another Democrat who is ignorant on the concept of illegal immigrants.
 

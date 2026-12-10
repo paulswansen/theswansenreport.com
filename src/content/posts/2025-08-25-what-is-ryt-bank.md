@@ -4,7 +4,6 @@ description: "Here’s a closer look at Ryt Bank, hailed as the world’s first 
 date: 2025-08-25
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Here’s a closer look at Ryt Bank, hailed as the world’s first AI-powered bank—built in Malaysia for Malaysians:
 

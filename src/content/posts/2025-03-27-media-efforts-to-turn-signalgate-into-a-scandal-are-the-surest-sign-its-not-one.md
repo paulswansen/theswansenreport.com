@@ -4,7 +4,6 @@ description: "To quote author Gertrude Stein, “There’s no there there.\" The
 date: 2025-03-27
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ***To quote author Gertrude Stein, “There’s no there there."***
 

@@ -4,7 +4,6 @@ description: "A routine congressional budget hearing turned into must-see televi
 date: 2026-04-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 A routine congressional budget hearing turned into must-see television Monday when EPA Administrator Lee Zeldin coolly dismantled Rep. Rosa DeLauro (D-CT) on live camera — leaving the veteran congresswoman flustered, shouting, and ultimately telling Zeldin she didn't "have to listen to this BS."
 

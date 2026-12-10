@@ -4,7 +4,6 @@ description: "More indications of the previous administrations incompetence! Bid
 date: 2026-01-16
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 More indications of the previous administrations incompetence!
 

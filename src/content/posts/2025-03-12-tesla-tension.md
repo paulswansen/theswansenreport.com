@@ -4,7 +4,6 @@ description: "The legacy media announces or reports that Congress will help the 
 date: 2025-03-12
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 The legacy media announces or reports that Congress will help the FBI investigate attacks on Tesla dealerships nationwide. It seems to me that this investigation should be done on the local level. Since Elon Musk is part of the federal government, why would the federal government and the FBI get involved? However, it should initially be the task of the local authorities to prosecute these individuals to the fullest extent of the law.
 

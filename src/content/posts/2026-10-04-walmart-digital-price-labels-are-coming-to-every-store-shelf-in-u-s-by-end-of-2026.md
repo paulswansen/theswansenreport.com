@@ -4,7 +4,6 @@ description: "We will have to see if and when this appears in our local Walmart.
 date: 2026-10-04
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 We will have to see if and when this appears in our local Walmart.
 

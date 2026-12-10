@@ -4,7 +4,6 @@ description: "In addition to this, let’s get some movement on Justice for Ashl
 date: 2025-04-17
 beat: statewide
 tags: ["January 6"]
-draft: true
 ---
 In addition to this, let’s get some movement on [Justice for Ashli Babbitt.](https://swansenreport.com/2025/04/17/justic-for-ashli-babbitt-2/)
 

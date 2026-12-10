@@ -4,7 +4,6 @@ description: "Hey, Gov. Evers, how and why does this type of language belong in 
 date: 2025-02-24
 beat: statewide
 tags: []
-draft: true
 ---
 Hey, Gov. Evers, how and why does this type of language belong in a state budget bill?
 

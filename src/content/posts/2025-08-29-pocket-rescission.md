@@ -4,7 +4,6 @@ description: "Background: Rescissions in General • A rescission is when the Pr
 date: 2025-08-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Background: Rescissions in General
 

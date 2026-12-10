@@ -4,7 +4,6 @@ description: "Rapid Dragon is a palletized munitions deployment system developed
 date: 2025-12-25
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Rapid Dragon** is a palletized munitions deployment system developed by the U.S. Air Force that transforms cargo aircraft into standoff precision strike platforms. It represents an innovative approach to air-launched weaponry that significantly expands strike capabilities.
 

@@ -4,7 +4,6 @@ description: "What is Ibogaine? • Origin: Ibogaine is a naturally occurring ps
 date: 2025-08-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 What is Ibogaine?
 

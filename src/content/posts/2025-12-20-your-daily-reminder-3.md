@@ -4,7 +4,6 @@ description: "Your Daily Reminder... It's been 1809 days since the murder of Ash
 date: 2025-12-20
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 Your Daily Reminder...
 It's been 1809 days since the murder of Ashli Babbitt and Michael Byrd is still walking around free.

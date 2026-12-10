@@ -4,7 +4,6 @@ description: "Again we will have to follow up and see what the ultimate results 
 date: 2026-01-28
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 ***Again we will have to follow up and see what the ultimate results will be from these arrests.***
 

@@ -4,7 +4,6 @@ description: "RFK Jr. Calls It 'Largest Autism Fraud Bust in American History' â
 date: 2026-05-28
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 **RFK Jr. Calls It 'Largest Autism Fraud Bust in American History' â€” $90 Million Minnesota Takedown Nets 15 Defendants**
 

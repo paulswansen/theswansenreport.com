@@ -4,7 +4,6 @@ description: "City Clerk Celestine Jeffreys is on administrative leave in Green 
 date: 2026-07-10
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 City Clerk Celestine Jeffreys is on administrative leave in Green Bay, Wisconsin, while state officials sort out how her office managed to send duplicate absentee ballots to voters twice in a row.
 

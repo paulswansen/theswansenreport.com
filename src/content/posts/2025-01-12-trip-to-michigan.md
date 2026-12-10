@@ -4,7 +4,6 @@ description: "Other than our driving time spent on I-75 from Mackinaw City to Ga
 date: 2025-01-12
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Other than our driving time spent on I-75 from Mackinaw City to Gaylord, Michigan roads are horrible. It snowed almost daily and the streets and county roads were not well taken care of.
 

@@ -4,7 +4,6 @@ description: "Defending Trump's Vision for Trade The second part of the intervie
 date: 2025-04-04
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Defending Trump's Vision for Trade](https://www.cortesinvestigates.com/p/defending-trumps-vision-for-trade)
 

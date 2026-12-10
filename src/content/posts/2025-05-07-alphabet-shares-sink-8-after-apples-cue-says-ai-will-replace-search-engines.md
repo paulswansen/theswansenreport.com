@@ -4,7 +4,6 @@ description: "Over the past month or so, I’ve used AI nearly exclusively and n
 date: 2025-05-07
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Over the past month or so, I’ve used AI nearly exclusively and not relied on any of the traditional web search tools.  I do find I get much better and faster results working this way.
 

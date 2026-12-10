@@ -4,7 +4,6 @@ description: "Birthright Citizenship..."
 date: 2026-04-12
 beat: statewide
 tags: ["National", "Immigration", "Humor"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

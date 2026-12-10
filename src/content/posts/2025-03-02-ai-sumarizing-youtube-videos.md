@@ -4,7 +4,6 @@ description: "Interesting that two of the AI apps, both have issues with complet
 date: 2025-03-02
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Interesting that two of the AI apps, both have issues with completing summaries for YouTube videos and with distinct issues.
 

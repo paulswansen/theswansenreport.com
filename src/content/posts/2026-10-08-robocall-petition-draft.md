@@ -4,7 +4,6 @@ description: "FCC Opens Comment on Bid to Let AI-Voiced Political Robocalls Reac
 date: 2026-10-08
 beat: statewide
 tags: ["National", "Elections", "Artificial intelligence"]
-draft: true
 ---
 **FCC Opens Comment on Bid to Let AI-Voiced Political Robocalls Reach Cellphones Without Consent**
 

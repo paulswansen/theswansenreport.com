@@ -4,7 +4,6 @@ description: "Apparently Perkins Coie, has no knowledge of legal work outside of
 date: 2025-03-13
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Apparently Perkins Coie, has no knowledge of legal work outside of that which requires security clearances for their legal staff?
 

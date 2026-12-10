@@ -4,7 +4,6 @@ description: "Wisconsin voters who already mailed or hand-delivered their absent
 date: 2026-07-21
 beat: statewide
 tags: ["Wisconsin Elections Commission", "Elections"]
-draft: true
 ---
 Wisconsin voters who already mailed or hand-delivered their absentee ballots for the August 11 primary cannot take them back — not even if their candidate has since dropped out of the race. The Wisconsin Elections Commission made that official on July 9, voting 4-2 to bar what's known as ballot spoiling once a ballot has been returned to a clerk. It's a reversal, and not a small one. For years the commission itself argued against this exact position in court.
 

@@ -4,7 +4,6 @@ description: "Gee, ya think! Media, not Trump, told ‘lie of the year’"
 date: 2025-01-03
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Gee, ya think!
 

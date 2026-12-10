@@ -4,7 +4,6 @@ description: "Live updates: FAA lifts ground stop as U.S. airports grapple with 
 date: 2026-11-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 # [Live updates: FAA lifts ground stop as U.S. airports grapple with thousands of canceled flights](https://www.nbcnews.com/news/us-news/live-blog/live-updates-flights-grounded-faa-communications-outage-rcna609268)
 

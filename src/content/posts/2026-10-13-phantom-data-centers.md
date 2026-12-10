@@ -4,7 +4,6 @@ description: "Many, if not all of the articles and new stories, I see about data
 date: 2026-10-13
 beat: statewide
 tags: ["National", "Data centers"]
-draft: true
 ---
 Many, if not all of the articles and new stories, I see about data centers, all addressing or have points regarding the current electrical grid system. I have yet to see any new articles or related story address whether one may be looking at a new source of power or a small nuclear-type power generator for these without impacting the current electrical grid.
 

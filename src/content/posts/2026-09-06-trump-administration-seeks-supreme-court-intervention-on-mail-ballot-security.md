@@ -4,7 +4,6 @@ description: "Why is it that those on the left are so unconcerned or indifferent
 date: 2026-09-06
 beat: statewide
 tags: ["National", "Elections", "Courts"]
-draft: true
 ---
 Why is it that those on the left are so unconcerned or indifferent about our national elections being secure?  Are those not wanting safe and secure elections not aware of or fearful of SCOTUS rulings.
 

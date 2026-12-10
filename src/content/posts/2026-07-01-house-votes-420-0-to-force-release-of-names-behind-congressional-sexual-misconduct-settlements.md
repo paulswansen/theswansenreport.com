@@ -4,7 +4,6 @@ description: "The House doesn't agree on much these days. On Tuesday, it agreed 
 date: 2026-07-01
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The House doesn't agree on much these days. On Tuesday, it agreed on this: lawmakers who used taxpayer money to settle sexual misconduct claims should have their names made public.
 

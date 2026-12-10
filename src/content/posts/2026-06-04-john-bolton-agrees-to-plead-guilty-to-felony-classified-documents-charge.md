@@ -4,7 +4,6 @@ description: "John Bolton Agrees to Plead Guilty to Felony Classified Documents 
 date: 2026-06-04
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **John Bolton Agrees to Plead Guilty to Felony Classified Documents Charge**
 

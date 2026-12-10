@@ -4,7 +4,6 @@ description: "Minnesota Whistleblower: Walz Officials Ordered Me to Delete Fraud
 date: 2026-05-01
 beat: statewide
 tags: ["Minnesota"]
-draft: true
 ---
 **Minnesota Whistleblower: Walz Officials Ordered Me to Delete Fraud Report, Then Shut Down My Unit**
 

@@ -4,7 +4,6 @@ description: "Atlanta Passes Northern Virginia in Data Center Capacity Under Con
 date: 2026-11-01
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 [Atlanta Passes Northern Virginia in Data Center Capacity Under Construction](https://www.shashi.co/2026/11/atlanta-passes-northern-virginia-as.html#gsc.tab=0)
 

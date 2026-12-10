@@ -4,7 +4,6 @@ description: "We’re not seeing any of the reported article facts here in fly-o
 date: 2025-08-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 We’re not seeing any of the reported article facts here in fly-over country.
 

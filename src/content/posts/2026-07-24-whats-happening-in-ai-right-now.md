@@ -4,7 +4,6 @@ description: "Nvidia CEO Jensen Huang joined X this week. His first post wasn't 
 date: 2026-07-24
 beat: statewide
 tags: ["Artificial intelligence"]
-draft: true
 ---
 Nvidia CEO Jensen Huang joined X this week. His first post wasn't a product pitch. It was a policy letter.
 

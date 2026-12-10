@@ -4,7 +4,6 @@ description: "Senator Warren Wants to Tax AI Data Centers. The Electricity Fight
 date: 2026-06-06
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence"]
-draft: true
 ---
 **Senator Warren Wants to Tax AI Data Centers. The Electricity Fight Behind That Proposal Is Real.**
 

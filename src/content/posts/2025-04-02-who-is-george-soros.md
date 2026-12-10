@@ -4,7 +4,6 @@ description: "This headline and article by the institutional media in Milwaukee 
 date: 2025-04-02
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 This headline and article by the institutional media in Milwaukee is a prime example of why informed and critical-thinking voters don’t trust the media.  It’s strange enough that the article is published and published the day after a critical spring election here in Wisconsin.  These are not journalists at this bird cage liner or fish wrap.
 

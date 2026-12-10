@@ -4,7 +4,6 @@ description: "HT: War Room and X https://x.com/i/status/1996612536787939535 MIKE
 date: 2025-12-04
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 HT: [War Room](https://x.com/Bannons_WarRoom) and [X](https://x.com/home)
 

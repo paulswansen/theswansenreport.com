@@ -4,7 +4,6 @@ description: "I watched some of the Committee hearing yesterday. Pete came away 
 date: 2025-01-15
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 I watched some of the Committee hearing yesterday.  Pete came away a winner.  That the Democrats on the committee were unable to form any questions of Defense Department policy either by design or sheer incompetence is telling.  The harridan trio of Kirsten Gillibrand (NY), Elizabeth Warren (MA) and Mazie Hirono (HI), were particularly egregious.
 

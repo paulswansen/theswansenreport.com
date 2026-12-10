@@ -4,7 +4,6 @@ description: "It’s 2025 and this requirement is just now being put in place? W
 date: 2025-03-24
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 It’s 2025 and this requirement is just now being put in place?  WTF?
 

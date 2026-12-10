@@ -4,7 +4,6 @@ description: "Hey Democrats and your Minions, maybe you should be listening to y
 date: 2025-04-24
 beat: statewide
 tags: ["National", "Immigration", "Artificial intelligence"]
-draft: true
 ---
 Hey Democrats and your Minions, maybe you should be listening to your base.
 

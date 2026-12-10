@@ -4,7 +4,6 @@ description: "How the SPLC Indictment Will Change ‘Dark Money’ Operations Fo
 date: 2026-04-24
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [How the SPLC Indictment Will Change ‘Dark Money’ Operations Forever.](https://thenationalpulse.com/2026/04/24/splc-indictment-spurs-treasury-probe-into-partisan-nonprofits/)
 

@@ -4,7 +4,6 @@ description: "Sweet Jesus, what a generation of beautiful, contradictory bastard
 date: 2026-04-04
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Sweet Jesus, what a generation of beautiful, contradictory bastards. They'll crawl through broken glass, paint a sign, book a flight, and show up — *synchronized, coordinated, caffeinated* — in every godforsaken city from Portland to Pensacola on the same Tuesday afternoon [to scream about kings.](https://www.nokings.org/) The logistics alone would make [a field general weep with admiration.](https://www.war.gov/)
 

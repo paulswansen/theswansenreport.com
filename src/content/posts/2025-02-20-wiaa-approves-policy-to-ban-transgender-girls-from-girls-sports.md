@@ -4,7 +4,6 @@ description: "Bravo! WIAA approves policy to ban transgender girls from girls' s
 date: 2025-02-20
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 Bravo!
 

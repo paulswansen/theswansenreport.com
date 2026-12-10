@@ -4,7 +4,6 @@ description: "Senate votes to continue Biden-era owl-killing plan Wait, what? Th
 date: 2025-10-30
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 ## [Senate votes to continue **Biden-era owl-killing plan**](https://www.politico.com/live-updates/2025/10/29/congress/senate-supports-owl-killing-plan-00628599)
 

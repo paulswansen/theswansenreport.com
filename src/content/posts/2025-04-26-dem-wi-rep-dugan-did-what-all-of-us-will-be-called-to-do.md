@@ -4,7 +4,6 @@ description: "That’s if you want to collect two federal offenses on your recor
 date: 2025-04-26
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 That’s if you want to collect two federal offenses on your record.
 

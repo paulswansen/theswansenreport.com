@@ -4,7 +4,6 @@ description: "Until we see a perp walk and the arrested individual convicted in 
 date: 2025-03-28
 beat: statewide
 tags: ["National", "Tesla"]
-draft: true
 ---
 Until we see a perp walk and the arrested individual convicted in a court of law, this is nothing more than a Kabuki theater production.
 

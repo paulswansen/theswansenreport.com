@@ -4,7 +4,6 @@ description: "The Justice Department isn't asking. It's telling. In a July 10 le
 date: 2026-07-13
 beat: statewide
 tags: ["Immigration"]
-draft: true
 ---
 The Justice Department isn't asking. It's telling.
 

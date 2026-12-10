@@ -4,7 +4,6 @@ description: "Vance Drops $1.3 Billion Hammer on California; Nationwide Hospice 
 date: 2026-05-14
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Vance Drops $1.3 Billion Hammer on California; Nationwide Hospice Freeze Takes Effect**
 

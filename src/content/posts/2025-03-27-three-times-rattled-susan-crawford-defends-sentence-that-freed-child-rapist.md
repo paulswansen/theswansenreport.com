@@ -4,7 +4,6 @@ description: "Susan Crawford has no business being anywhere near the Wisconsin S
 date: 2025-03-27
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections"]
-draft: true
 ---
 Susan Crawford has no business being anywhere near the Wisconsin Supreme Court.  Wisconsin doesn’t need to have a DC style of court system
 

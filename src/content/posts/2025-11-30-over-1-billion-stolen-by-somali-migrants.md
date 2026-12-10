@@ -4,7 +4,6 @@ description: "Lets not even begin to ponder the potential level of fraud had he 
 date: 2025-11-30
 beat: statewide
 tags: ["National", "Elections", "Minnesota"]
-draft: true
 ---
 # Lets not even begin to ponder the potential level of fraud had he become the VP.
 

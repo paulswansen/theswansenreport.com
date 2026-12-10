@@ -4,7 +4,6 @@ description: "Rubio Faces Pointed Questioning on Iran War Strategy as Wisconsin 
 date: 2026-06-02
 beat: statewide
 tags: []
-draft: true
 ---
 **Rubio Faces Pointed Questioning on Iran War Strategy as Wisconsin Gas Prices Climb**
 

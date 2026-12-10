@@ -4,7 +4,6 @@ description: "There is a curious wonder as to the sudden amount of near miss and
 date: 2025-05-03
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 There is a curious wonder as to the sudden amount of near miss and go arounds at Reagan National recently.  What has changed?
 

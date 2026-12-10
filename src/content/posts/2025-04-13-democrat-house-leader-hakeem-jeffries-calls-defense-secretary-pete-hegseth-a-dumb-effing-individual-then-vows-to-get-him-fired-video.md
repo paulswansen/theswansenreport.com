@@ -4,7 +4,6 @@ description: "Hakeem Jefferies forgets that the purpose of the military is to ki
 date: 2025-04-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Hakeem Jefferies forgets that the purpose of the military is to kill enemies and break things.
 

@@ -4,7 +4,6 @@ description: "Please read and check our American History, prior to you clutching
 date: 2025-06-22
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Please read and check our American History, prior to you clutching at your pearls and looking for a fainting couch due to the actions of President Trump on the night of June 21, 2025.
 

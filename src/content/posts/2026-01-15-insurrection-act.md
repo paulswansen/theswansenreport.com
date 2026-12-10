@@ -4,7 +4,6 @@ description: "Trump threatens to use the Insurrection Act to end protests in Min
 date: 2026-01-15
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 [Trump threatens to use the Insurrection Act to end protests in Minneapolis](https://www.cnbc.com/2026/01/15/trump-insurrection-act-minneapolis-protests.html)
 Insurrection Act

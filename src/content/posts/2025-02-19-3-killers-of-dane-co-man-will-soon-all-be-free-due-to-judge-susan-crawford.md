@@ -4,7 +4,6 @@ description: "Yet again, an example of why she has no business being on the Wisc
 date: 2025-02-19
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 Yet again, an example of why she has no business being on the Wisconsin Supreme Court.
 

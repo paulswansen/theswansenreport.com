@@ -4,7 +4,6 @@ description: "I’ve received a call like this on several occasions. After 10 se
 date: 2026-05-02
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 I’ve  received a call like this on several occasions.  After 10 secons or so, it is very apparent, at least to me that the “caller,” wasn’t real.  I’ve worked in several call centers, and it’s evident when taking a phone call, it the caller is a seasoned call center individual or a newbie.  It is very painful to have to listen to a newbie reading from their prepared script.  The AI Agent’s I’ve encountered have been just as sad.  There has been no human voice variation or resonance.  They have sounded hollow and forced, and I’d hate to think of attempting to have a face to face conversation with one.
 

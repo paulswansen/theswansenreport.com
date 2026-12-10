@@ -4,7 +4,6 @@ description: "This needs to begin immediately! - Insurrection Act first. - Troop
 date: 2026-01-15
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 This needs to begin immediately!
 

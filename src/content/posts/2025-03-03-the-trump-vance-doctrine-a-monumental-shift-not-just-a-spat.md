@@ -4,7 +4,6 @@ description: "We’re always told we should “stand with Ukraine,” but we’r
 date: 2025-03-03
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 ***We’re always told we should “stand with Ukraine,” but we’re rarely (not never) told why.***
 

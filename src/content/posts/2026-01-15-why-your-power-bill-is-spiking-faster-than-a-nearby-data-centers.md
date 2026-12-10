@@ -4,7 +4,6 @@ description: "Yes, our electric bill is going up. We’re using 26% less electri
 date: 2026-01-15
 beat: statewide
 tags: ["Data centers", "Artificial intelligence"]
-draft: true
 ---
 # Yes, our electric bill is going up.  We’re using 26% less electricity, 200 Kw hrs let month to month over the past year and yet out bill has increased 12.6% for 2026.
 

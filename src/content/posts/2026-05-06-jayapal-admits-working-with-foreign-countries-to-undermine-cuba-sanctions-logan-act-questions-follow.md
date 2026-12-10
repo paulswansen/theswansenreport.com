@@ -4,7 +4,6 @@ description: "Is this activity by Rep. Pramila Jayapal (D-WA) truely in the best
 date: 2026-05-06
 beat: statewide
 tags: []
-draft: true
 ---
 **Is this activity by Rep. Pramila Jayapal (D-WA)  truely in the best interest of her****constituents.  How soon will the questiions regarding her involvemt in this action and the [Logan Act](https://swansenreport.com/2026/05/06/the-logan-act/) follow?  People need to be held accountable.**
 

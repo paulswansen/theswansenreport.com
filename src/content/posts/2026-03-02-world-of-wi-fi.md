@@ -4,7 +4,6 @@ description: "Key Takeaway 2.4GHz = Better range, more interference 5GHz = Bette
 date: 2026-03-02
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Key Takeaway
 > 2.4GHz = Better range, more interference

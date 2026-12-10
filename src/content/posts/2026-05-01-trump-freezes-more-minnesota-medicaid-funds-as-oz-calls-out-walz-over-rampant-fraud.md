@@ -4,7 +4,6 @@ description: "Trump Freezes More Minnesota Medicaid Funds as Oz Calls Out Walz O
 date: 2026-05-01
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 **Trump Freezes More Minnesota Medicaid Funds as Oz Calls Out Walz Over Rampant Fraud**
 The Trump administration has frozen an additional $91 million in federal Medicaid funding for Minnesota, CMS Administrator Dr. Mehmet Oz announced Wednesday — the latest escalation in a months-long standoff between the federal government and Democratic Gov. Tim Walz over what the administration describes as rampant and ongoing fraud in the state's Medicaid program.

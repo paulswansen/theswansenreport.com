@@ -4,7 +4,6 @@ description: "Google notes on the right side of the gmail page doesn't carry acr
 date: 2026-02-18
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Google notes on the right side of the gmail page doesn't carry across your various devices.
 

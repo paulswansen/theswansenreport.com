@@ -4,7 +4,6 @@ description: "Delaney Hall Returns: Congress Members Visit Newark ICE Detention 
 date: 2026-05-27
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 **Delaney Hall Returns: Congress Members Visit Newark ICE Detention Amid Hunger Strike Claims**
 

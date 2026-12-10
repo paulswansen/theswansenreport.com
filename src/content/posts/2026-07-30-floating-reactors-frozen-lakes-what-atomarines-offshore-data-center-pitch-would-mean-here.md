@@ -4,7 +4,6 @@ description: "A Boston startup wants to put AI data centers on barges and float 
 date: 2026-07-30
 beat: south-shore
 tags: ["Data centers", "Artificial intelligence"]
-draft: true
 ---
 A Boston startup wants to put AI data centers on barges and float them out to sea. Not solar-powered, not wind — nuclear, eventually. For now, natural gas. The company is called Atomarine, it just launched out of Y Combinator's Summer 2026 batch, and the pitch is audacious enough that it's worth walking through what it actually is before asking whether any version of it belongs on the Great Lakes.
 

@@ -4,7 +4,6 @@ description: "Appeals Court Reinstates Trump's 10% Global Tariffs — But the Le
 date: 2026-05-12
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 Appeals Court Reinstates Trump's 10% Global Tariffs — But the Legal Battle Is Far From Over
 A federal appeals court restored President Trump's 10 percent global tariff Tuesday, temporarily pausing a lower court ruling that had struck them down just days earlier — keeping the duties in place while the administration's appeal works its way through the courts.

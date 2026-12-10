@@ -4,7 +4,6 @@ description: "At midnight Saturday, Congress allowed Section 702 of the Foreign 
 date: 2026-06-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **At midnight Saturday, Congress allowed Section 702 of the Foreign Intelligence Surveillance Act to lapse for the first time since 2008. What should have been a routine reauthorization became a political standoff over President Trump's choice for director of national intelligence — and now the government's authority to conduct warrantless foreign surveillance has technically expired, though nobody's quite sure what that means in practice.**
 

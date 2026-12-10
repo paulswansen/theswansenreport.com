@@ -4,7 +4,6 @@ description: "250,000 noncitizens found on voter rolls in four states as Jocelyn
 date: 2026-07-21
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [250,000 noncitizens found on voter rolls in four states as Jocelyn Benson refuses to share data](https://www.themidwesterner.news/2026/07/250000-noncitizens-found-on-voter-rolls-in-four-states-as-jocelyn-benson-refuses-to-share-data/)
 

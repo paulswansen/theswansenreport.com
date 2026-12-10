@@ -4,7 +4,6 @@ description: "Judge Susan Crawford. Why do people in town support a flawed indiv
 date: 2025-02-11
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 Judge Susan Crawford.
 

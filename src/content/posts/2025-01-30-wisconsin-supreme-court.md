@@ -4,7 +4,6 @@ description: "According to the article, the Felon was released on a $500 signatu
 date: 2025-01-30
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Courts"]
-draft: true
 ---
 ***According to the article, the Felon was released on a $500 signature bond.  Please read the court case details below and the nature and details of a signature bond.  It appears that the judge has little concern for the people of Wisconsin when it comes to violent and repeat judicial offenders.***
 

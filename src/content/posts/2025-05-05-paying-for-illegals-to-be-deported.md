@@ -4,7 +4,6 @@ description: "🚨 BREAKING: The Trump administration is today announcing they w
 date: 2025-05-05
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 > 🚨 BREAKING: The Trump administration is today announcing they will pay illegal aliens to self-deport on commercial flights.  
 >   

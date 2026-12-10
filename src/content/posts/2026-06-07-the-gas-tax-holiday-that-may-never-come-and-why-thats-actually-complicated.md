@@ -4,7 +4,6 @@ description: "The Gas Tax Holiday That May Never Come — And Why That's Actuall
 date: 2026-06-07
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **The Gas Tax Holiday That May Never Come — And Why That's Actually Complicated**
 

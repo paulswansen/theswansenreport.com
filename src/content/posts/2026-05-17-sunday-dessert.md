@@ -4,7 +4,6 @@ description: "The lovely and talented lady of the house made an apple and fresh 
 date: 2026-05-17
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The lovely and talented lady of the house made an apple and fresh cherry pie for dessert tonight.
 

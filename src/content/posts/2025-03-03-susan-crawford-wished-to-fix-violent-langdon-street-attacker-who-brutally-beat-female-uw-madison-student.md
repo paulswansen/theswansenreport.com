@@ -4,7 +4,6 @@ description: "Susan Crawford Wished to ‘Fix’ Violent Langdon Street Attacker
 date: 2025-03-03
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 [Susan Crawford Wished to ‘Fix’ Violent Langdon Street Attacker Who Brutally Beat Female UW-Madison Student](https://www.wisconsinrightnow.com/langdon-street-attacker-susan-crawford/#google_vignette)
 

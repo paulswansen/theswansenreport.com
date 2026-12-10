@@ -4,7 +4,6 @@ description: "Trump Switches Director of National Intelligence Nomination to Jay
 date: 2026-06-12
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Trump Switches Director of National Intelligence Nomination to Jay Clayton.](https://thenationalpulse.com/2026/06/12/trump-switches-director-of-national-intelligence-nomination-to-jay-clayton/)
 

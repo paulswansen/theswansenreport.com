@@ -4,7 +4,6 @@ description: "NYC's New Socialist Mayor Wants to Seize Apartments from 'Bad Land
 date: 2026-05-26
 beat: statewide
 tags: []
-draft: true
 ---
 **NYC's New Socialist Mayor Wants to Seize Apartments from 'Bad Landlords' and Hand Them to Nonprofits**
 

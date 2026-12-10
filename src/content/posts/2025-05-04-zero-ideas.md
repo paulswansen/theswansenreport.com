@@ -4,7 +4,6 @@ description: "A perfect example of the current state of the Democrat Party."
 date: 2025-05-04
 beat: statewide
 tags: ["National", "Humor"]
-draft: true
 ---
 A perfect example of the current state of the Democrat Party.
 

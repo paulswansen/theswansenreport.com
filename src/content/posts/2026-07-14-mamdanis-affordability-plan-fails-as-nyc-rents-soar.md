@@ -4,7 +4,6 @@ description: "And why would anyone be surprised about this? Mamdani’s Affordab
 date: 2026-07-14
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 And why would anyone be surprised about this?
 

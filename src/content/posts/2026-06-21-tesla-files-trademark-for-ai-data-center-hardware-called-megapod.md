@@ -4,7 +4,6 @@ description: "Tesla wants the name. Whether it wants the network it's apparently
 date: 2026-06-21
 beat: statewide
 tags: ["National", "Data centers", "Artificial intelligence", "Tesla"]
-draft: true
 ---
 Tesla wants the name. Whether it wants the network it's apparently attached to is a different question entirely.
 

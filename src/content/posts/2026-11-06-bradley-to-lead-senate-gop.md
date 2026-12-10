@@ -4,7 +4,6 @@ description: "Bradley to lead Senate GOP into first minority session in 16 years
 date: 2026-11-06
 beat: south-shore
 tags: []
-draft: true
 ---
 **Bradley to lead Senate GOP into first minority session in 16 years; Bayfield’s outgoing senator becomes his No. 2**
 

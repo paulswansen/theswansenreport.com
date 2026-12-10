@@ -4,7 +4,6 @@ description: "Those Cameras Watching Your Car Everywhere You Drive? Here's What 
 date: 2026-05-14
 beat: south-shore
 tags: ["Immigration"]
-draft: true
 ---
 **Those Cameras Watching Your Car Everywhere You Drive? Here's What Flock Safety Is Actually Doing With the Data**
 

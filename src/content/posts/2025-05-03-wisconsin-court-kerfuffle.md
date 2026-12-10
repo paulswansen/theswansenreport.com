@@ -4,7 +4,6 @@ description: "The letter from the Judge states that ICE is coming into courtroom
 date: 2025-05-03
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 The letter from the Judge states that ICE is coming into courtrooms in Wisconsin and removing people to Concentration Camps.  What does she know that is not public knowledge?
 

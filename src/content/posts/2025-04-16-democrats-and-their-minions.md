@@ -4,7 +4,6 @@ description: "Democrats and their minions are showing their true colors. Of cour
 date: 2025-04-16
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 Democrats and their minions are showing their true colors.  Of course, those who are critical thinkers already knew what was going on.  The Democrats and their minions have shown us their true priorities and they are not the American people or the constitutients that voted them into their positions.  The Democrats are more concerned about illegal criminal aliens than the American people.
 

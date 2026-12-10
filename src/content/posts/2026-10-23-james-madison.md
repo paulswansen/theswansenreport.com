@@ -4,7 +4,6 @@ description: "\"There are more instances of the abridgment of the freedom of the
 date: 2026-10-23
 beat: statewide
 tags: []
-draft: true
 ---
 "There are more instances of the abridgment of the freedom of the people by gradual and silent encroachments of those in power than by violent and sudden usurpations."
 

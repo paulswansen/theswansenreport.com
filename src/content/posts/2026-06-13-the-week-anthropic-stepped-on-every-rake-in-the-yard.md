@@ -4,7 +4,6 @@ description: "The AI company that warned the world about dangerous AI just had i
 date: 2026-06-13
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 **The AI company that warned the world about dangerous AI just had its most dangerous AI shut down by the government. It also got caught secretly sabotaging its own users. It was not a great week.**
 

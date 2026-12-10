@@ -4,7 +4,6 @@ description: "\"$50K Mamdani Tax\" - James Fishback DROPS NYC Refugee Tax BOMBSH
 date: 2026-01-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 "$50K Mamdani Tax" - James Fishback DROPS NYC Refugee Tax BOMBSHELL
 

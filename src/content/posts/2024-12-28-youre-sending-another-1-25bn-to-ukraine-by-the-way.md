@@ -4,7 +4,6 @@ description: "Where is the public outcry of this unaccountable war funding? Youâ
 date: 2024-12-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Where is the public outcry of this unaccountable war funding?
 

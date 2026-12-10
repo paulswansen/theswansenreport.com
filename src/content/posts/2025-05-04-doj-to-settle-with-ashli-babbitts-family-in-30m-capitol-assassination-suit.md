@@ -4,7 +4,6 @@ description: "Finally after 1574 days some closure is achieved. DOJ to Settle Wi
 date: 2025-05-04
 beat: statewide
 tags: ["National", "January 6"]
-draft: true
 ---
 Finally after 1574 days some closure is achieved.
 

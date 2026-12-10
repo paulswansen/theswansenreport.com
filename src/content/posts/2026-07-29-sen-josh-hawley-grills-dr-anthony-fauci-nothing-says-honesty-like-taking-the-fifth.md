@@ -4,7 +4,6 @@ description: "Sen. Josh Hawley to Dr. Anthony Fauci: \"Nothing says honesty like
 date: 2026-07-29
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Sen. Josh Hawley to Dr. Anthony Fauci: "Nothing says honesty like taking the Fifth! You don't have any rights under the Fifth Amendment because you've been pardoned...this isn't the law, this about contempt...you don't want to answer questions...it's because during the pandemic you got rich while people were dying."
 

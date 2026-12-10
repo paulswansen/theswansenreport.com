@@ -4,7 +4,6 @@ description: "Corporate America spent the last 18 months telling shareholders it
 date: 2026-06-18
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Corporate America spent the last 18 months telling shareholders it was going all-in on artificial intelligence. Now the credit card statements are arriving, and the numbers don't match the pitch deck.
 

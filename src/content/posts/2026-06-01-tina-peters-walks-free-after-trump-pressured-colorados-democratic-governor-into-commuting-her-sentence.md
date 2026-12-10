@@ -4,7 +4,6 @@ description: "Tina Peters Walks Free — After Trump Pressured Colorado's Democr
 date: 2026-06-01
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 **Tina Peters Walks Free — After Trump Pressured Colorado's Democratic Governor Into Commuting Her Sentence**
 

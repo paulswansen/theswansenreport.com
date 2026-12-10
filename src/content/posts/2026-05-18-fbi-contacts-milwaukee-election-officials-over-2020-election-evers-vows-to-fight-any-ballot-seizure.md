@@ -4,7 +4,6 @@ description: "FBI Contacts Milwaukee Election Officials Over 2020 Election — E
 date: 2026-05-18
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 **FBI Contacts Milwaukee Election Officials Over 2020 Election — Evers Vows to Fight Any Ballot Seizure**
 

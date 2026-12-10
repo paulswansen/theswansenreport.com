@@ -4,7 +4,6 @@ description: "BREAKING | KRISTI NOEM FIRED, REPLACED AT DHS BY SENATOR MARKWAYNE
 date: 2026-03-05
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [BREAKING | KRISTI NOEM FIRED, REPLACED AT DHS BY SENATOR MARKWAYNE MULLIN.](https://truthsocial.com/@realDonaldTrump/posts/116178030946996760)
 

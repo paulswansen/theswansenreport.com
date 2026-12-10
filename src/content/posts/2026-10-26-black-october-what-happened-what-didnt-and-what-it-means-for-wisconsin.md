@@ -4,7 +4,6 @@ description: "'Black October': What Happened, What Didn't, and What It Means for
 date: 2026-10-26
 beat: bayfield-county
 tags: ["Artificial intelligence"]
-draft: true
 ---
 'Black October': What Happened, What Didn't, and What It Means for Wisconsin
 Oct 26, 2026 · @Paul W. Swansen

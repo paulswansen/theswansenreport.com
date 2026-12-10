@@ -4,7 +4,6 @@ description: "Hennepin County prosecutors charged Jesdel Rabin Rodriguez Nichola
 date: 2026-12-09
 beat: statewide
 tags: ["Immigration", "Minnesota"]
-draft: true
 ---
 Hennepin County prosecutors on Wednesday charged a 24-year-old Burnsville man with second-degree intentional murder in the shooting death of Elko New Market Police Chief Craig Bell. Bell was off duty, outside his own south Minneapolis home, trying to stop a car break-in.
 

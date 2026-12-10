@@ -4,7 +4,6 @@ description: "When was the last time you saw the Secretary of Defense directly a
 date: 2025-01-26
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 ***When was the last time you saw the Secretary of Defense directly address the troops?***
 

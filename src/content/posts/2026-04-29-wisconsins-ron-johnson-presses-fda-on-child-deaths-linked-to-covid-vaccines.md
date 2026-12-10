@@ -4,7 +4,6 @@ description: "Interesting that we have only one of our Wisconsin Senators who co
 date: 2026-04-29
 beat: statewide
 tags: []
-draft: true
 ---
 **Interesting that we have only one of our Wisconsin Senators who continues to press on to find the truth of this historical incident.**
 

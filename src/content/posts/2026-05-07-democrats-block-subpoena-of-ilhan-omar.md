@@ -4,7 +4,6 @@ description: "Democrats Block Subpoena of Ilhan Omar in $250 Million Fraud Probe
 date: 2026-05-07
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 **Democrats Block Subpoena of Ilhan Omar in $250 Million Fraud Probe — And What You Need to Know About Her Role**
 

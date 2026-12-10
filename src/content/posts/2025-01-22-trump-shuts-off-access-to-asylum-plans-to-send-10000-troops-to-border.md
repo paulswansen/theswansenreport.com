@@ -4,7 +4,6 @@ description: "The process begins. Trump shuts off access to asylum, plans to sen
 date: 2025-01-22
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 The process begins.
 

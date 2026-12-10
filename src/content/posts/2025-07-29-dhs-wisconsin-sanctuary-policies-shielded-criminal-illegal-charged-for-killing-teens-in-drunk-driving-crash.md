@@ -4,7 +4,6 @@ description: "Wisconsin needs a major political overhaul to eliminate this type 
 date: 2025-07-29
 beat: statewide
 tags: ["Immigration"]
-draft: true
 ---
 Wisconsin needs a major political overhaul to eliminate this type of continued activity.
 

@@ -4,7 +4,6 @@ description: "This should tell us all we need to know about the current makeup o
 date: 2025-04-13
 beat: statewide
 tags: ["National", "Humor"]
-draft: true
 ---
 This should tell us all we need to know about the current makeup of the Democrat Party.
 

@@ -4,7 +4,6 @@ description: "Gerrymandering by the Wisconsin Democrats and their minions, plain
 date: 2025-05-30
 beat: statewide
 tags: ["Wisconsin Supreme Court"]
-draft: true
 ---
 Gerrymandering by the Wisconsin Democrats and their minions, plain and simple.  The Democrats are incapable of competing in the arena of ideas and have to resort to nothing but lawfare.
 

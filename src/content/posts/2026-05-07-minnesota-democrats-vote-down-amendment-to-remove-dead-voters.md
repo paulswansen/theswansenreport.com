@@ -4,7 +4,6 @@ description: "Minnesota Democrats Vote Down Amendment to Remove Dead Voters — 
 date: 2026-05-07
 beat: statewide
 tags: ["National", "Elections", "Minnesota"]
-draft: true
 ---
 **Minnesota Democrats Vote Down Amendment to Remove Dead Voters — Here's the Argument They're Making**
 

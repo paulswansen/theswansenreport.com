@@ -4,7 +4,6 @@ description: "Befor you go clutching your pearls or looking for the nearest fain
 date: 2025-11-02
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Befor you go clutching your pearls or looking for the nearest fainting couch, due to President Trump deploying the National Guard, please remember, it has happened previously The President federalized National Guard units under Title 10 / the Insurrection Act to deal with civil unrest, not routine governor activations or disaster responses. Those are:
 

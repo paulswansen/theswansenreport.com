@@ -4,7 +4,6 @@ description: "Republicans in Congress..."
 date: 2026-01-07
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

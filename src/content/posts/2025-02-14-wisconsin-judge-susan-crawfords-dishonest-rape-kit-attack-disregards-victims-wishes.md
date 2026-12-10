@@ -4,7 +4,6 @@ description: "More evidence that Judge Susan Crawford isn’t qualified. Wiscons
 date: 2025-02-14
 beat: statewide
 tags: ["Wisconsin Supreme Court", "Elections", "Courts"]
-draft: true
 ---
 More evidence that Judge Susan Crawford isn’t qualified.
 

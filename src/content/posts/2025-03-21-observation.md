@@ -4,7 +4,6 @@ description: "Observation. I think I’ve figured out one or two of the current 
 date: 2025-03-21
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 Observation.
 

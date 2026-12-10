@@ -4,7 +4,6 @@ description: "April Jobs Report: Private Sector Doubles Expectations as Federal 
 date: 2026-05-08
 beat: statewide
 tags: []
-draft: true
 ---
 **April Jobs Report: Private Sector Doubles Expectations as Federal Workforce Keeps Shrinking**
 

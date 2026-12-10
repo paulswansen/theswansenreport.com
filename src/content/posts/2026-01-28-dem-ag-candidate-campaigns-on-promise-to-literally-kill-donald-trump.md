@@ -4,7 +4,6 @@ description: "Why isn’t this individual behind bars, being visited by the Secr
 date: 2026-01-28
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 ```
 Why isn’t this individual behind bars, being visited by the Secret Service and forced to end his campaign?

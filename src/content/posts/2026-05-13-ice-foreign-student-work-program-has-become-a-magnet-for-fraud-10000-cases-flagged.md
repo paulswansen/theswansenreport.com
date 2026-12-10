@@ -4,7 +4,6 @@ description: "ICE: Foreign Student Work Program Has Become a 'Magnet for Fraud' 
 date: 2026-05-13
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 **ICE: Foreign Student Work Program Has Become a 'Magnet for Fraud' — 10,000 Cases Flagged**
 Federal immigration authorities announced Tuesday they have identified more than 10,000 cases of potential fraud tied to a little-known program that allows foreign students to remain and work in the United States after graduation — with investigators finding empty buildings, locked doors, and phantom employers on a scale Acting ICE Director Todd Lyons said may be "only the tip of the iceberg."

@@ -4,7 +4,6 @@ description: "Musk Loses OpenAI Trial in Under Two Hours — Jury Never Ruled on
 date: 2026-05-18
 beat: statewide
 tags: ["Artificial intelligence"]
-draft: true
 ---
 **Musk Loses OpenAI Trial in Under Two Hours — Jury Never Ruled on Whether He Was Right**
 

@@ -4,7 +4,6 @@ description: "Failure of the Milwaukee DA to do their job Tremaine Jones: Milwau
 date: 2025-07-02
 beat: statewide
 tags: []
-draft: true
 ---
 Failure of the Milwaukee DA to do their job
 

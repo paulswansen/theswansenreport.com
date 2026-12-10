@@ -4,7 +4,6 @@ description: "Governor Evers and Wisconsin Voters"
 date: 2025-06-29
 beat: statewide
 tags: ["Elections"]
-draft: true
 ---
 *(This post had no text on the old site.)*
 

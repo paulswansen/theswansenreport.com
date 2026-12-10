@@ -4,7 +4,6 @@ description: "A new week hopefully brings more new and exciting chapters to this
 date: 2025-05-05
 beat: statewide
 tags: ["Elections", "Immigration"]
-draft: true
 ---
 A new week hopefully brings more new and exciting chapters to this ongoing story.
 

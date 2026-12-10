@@ -4,7 +4,6 @@ description: "I'm wondering why there is no Claude AI for the MacMini? See the s
 date: 2026-01-10
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 I'm wondering why there is no Claude AI for the MacMini? See the screenshots below.
 First checking the App Store -

@@ -4,7 +4,6 @@ description: "Whose tradition, which history? Agency adjudication and Sun Valley
 date: 2026-11-09
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 [Whose tradition, which history? Agency adjudication and Sun Valley Orchards](https://www.scotusblog.com/2026/11/whose-tradition-which-history-agency-adjudication-and-sun-valley-orchards/)
 

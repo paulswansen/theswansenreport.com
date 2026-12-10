@@ -4,7 +4,6 @@ description: "House Ethics Committee Releases Public List of Investigative Matte
 date: 2026-04-20
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [House Ethics Committee Releases Public List of Investigative Matters Involving Sexual Misconduct by Members of Congress Amid Swalwell Scandal](https://www.thegatewaypundit.com/2026/04/house-ethics-committee-releases-public-list-investigative-matters/)
 

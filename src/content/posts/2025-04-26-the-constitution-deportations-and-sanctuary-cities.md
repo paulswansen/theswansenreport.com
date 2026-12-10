@@ -4,7 +4,6 @@ description: "Constitution, Deportations and Sanctuary Cities The Constitution â
 date: 2025-04-26
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 Constitution, Deportations and Sanctuary Cities
 

@@ -4,7 +4,6 @@ description: "AI Prompt Injection Attacks: What They Are Prompt injection attack
 date: 2025-08-24
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 AI Prompt Injection Attacks: What They Are
 

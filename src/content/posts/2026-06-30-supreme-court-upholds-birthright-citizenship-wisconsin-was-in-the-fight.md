@@ -4,7 +4,6 @@ description: "The Supreme Court ruled Tuesday that the Constitution guarantees a
 date: 2026-06-30
 beat: statewide
 tags: ["Courts", "Immigration"]
-draft: true
 ---
 The Supreme Court ruled Tuesday that the Constitution guarantees automatic citizenship to children born on U.S. soil. The 6-3 decision, written by Chief Justice John Roberts, rejects President Trump's first-day executive order seeking to deny citizenship to babies born to parents here illegally or on temporary status. It leaves intact a reading of the 14th Amendment that's held since the Supreme Court's 1898 ruling in United States v. Wong Kim Ark.
 

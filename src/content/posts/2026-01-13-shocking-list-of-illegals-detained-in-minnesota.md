@@ -4,7 +4,6 @@ description: "Can anyone with a neuron and a couple of working synapses kindly e
 date: 2026-01-13
 beat: statewide
 tags: ["National", "Immigration", "Minnesota"]
-draft: true
 ---
 Can anyone with a neuron and a couple of working synapses kindly explain why Democrats in Minnesota are so eager to keep these illegal criminal aliens in their state?
 

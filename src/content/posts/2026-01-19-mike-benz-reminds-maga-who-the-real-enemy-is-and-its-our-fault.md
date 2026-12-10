@@ -4,7 +4,6 @@ description: "Mike Benz reminds MAGA who the REAL enemy is. And it’s our fault
 date: 2026-01-19
 beat: statewide
 tags: []
-draft: true
 ---
 ```
 Mike Benz reminds MAGA who the REAL enemy is. And it’s our fault…

@@ -4,7 +4,6 @@ description: "Federal Judge Tosses DOJ Lawsuit Seeking Wisconsin Voter Rolls —
 date: 2026-05-22
 beat: statewide
 tags: ["Elections", "Courts"]
-draft: true
 ---
 **Federal Judge Tosses DOJ Lawsuit Seeking Wisconsin Voter Rolls — Administration's Ninth Loss**
 

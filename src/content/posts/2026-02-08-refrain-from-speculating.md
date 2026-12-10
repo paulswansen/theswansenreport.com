@@ -4,7 +4,6 @@ description: "Yikes. Talk about word salad reporting and public dismenniation of
 date: 2026-02-08
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 Yikes.  Talk about word salad reporting and public dismenniation of pseudo information.
 

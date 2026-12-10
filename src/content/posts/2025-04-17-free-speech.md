@@ -4,7 +4,6 @@ description: "Secretary of State Marco Rubio with Mike Benz"
 date: 2025-04-17
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 [Secretary of State Marco Rubio with Mike Benz](https://www.state.gov/secretary-of-state-marco-rubio-with-mike-benz/)
 

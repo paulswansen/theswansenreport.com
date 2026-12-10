@@ -4,7 +4,6 @@ description: "Immigration Accounts for Entire US Population Growth for First Tim
 date: 2025-03-13
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 [Immigration Accounts for Entire US Population Growth for First Time: Survey](https://www.newsweek.com/us-immigrant-population-growth-birth-rate-2043627)
 

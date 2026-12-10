@@ -4,7 +4,6 @@ description: "The local business community emphises that residents should shop l
 date: 2026-02-27
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 The local business community emphises that residents should shop local. However if the local business community doesn't, or isn't able to provide the goods and services I'm looking for, their point is???
 

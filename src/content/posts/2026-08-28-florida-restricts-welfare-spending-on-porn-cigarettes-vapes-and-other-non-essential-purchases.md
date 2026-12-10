@@ -4,7 +4,6 @@ description: "Florida Restricts Welfare Spending on Porn, Cigarettes, Vapes, and
 date: 2026-08-28
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [Florida Restricts Welfare Spending on Porn, Cigarettes, Vapes, and Other Non-Essential Purchases.](https://thenationalpulse.com/2026/08/28/florida-restricts-welfare-spending-on-porn-cigarettes-vapes-and-other-non-essential-purchases/)
 

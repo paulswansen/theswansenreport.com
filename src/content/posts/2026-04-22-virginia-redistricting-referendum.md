@@ -4,7 +4,6 @@ description: "BREAKING: Judge Blocks Virginia Redistricting Referendum Certifica
 date: 2026-04-22
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 [BREAKING: Judge Blocks Virginia Redistricting Referendum Certification Over Constitutional Violations.](https://thenationalpulse.com/2026/04/22/breaking-judge-blocks-virginia-redistricting-referendum-certification-over-constitutional-violations/)
 

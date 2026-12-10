@@ -4,7 +4,6 @@ description: "New Jersey Democrat Pleads Guilty to Forging Nearly 1,000 Voter Re
 date: 2026-05-01
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 **New Jersey Democrat Pleads Guilty to Forging Nearly 1,000 Voter Registration Applications**
 

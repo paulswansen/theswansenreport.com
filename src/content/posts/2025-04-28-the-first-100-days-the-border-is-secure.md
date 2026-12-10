@@ -4,7 +4,6 @@ description: "EPIC! White House Lines Media Lawn with Signs Featuring 100 Arrest
 date: 2025-04-28
 beat: statewide
 tags: ["National", "Immigration"]
-draft: true
 ---
 [EPIC! White House Lines Media Lawn with Signs Featuring 100 Arrested Illegal Alien Murders, Rapists, and Pedophiles in EPIC Middle Finger to Pro-Illegal Media](https://www.thegatewaypundit.com/2025/04/watch-white-house-lines-media-lawn-signs-featuring/)
 

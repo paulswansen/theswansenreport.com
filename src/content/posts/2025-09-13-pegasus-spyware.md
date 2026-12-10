@@ -4,7 +4,6 @@ description: "Pegasus spyware is one of the most sophisticated and dangerous sur
 date: 2025-09-13
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Pegasus spyware is one of the most sophisticated and dangerous surveillance tools ever discovered. Developed by the Israeli cyber-intelligence company NSO Group, it is sold only to governments and law enforcement agencies under the claim that it is used to fight terrorism and serious crime. In reality, investigations have shown it has also been deployed against journalists, activists, business executives, political figures, and even ordinary citizens. Here’s a detailed breakdown:
 

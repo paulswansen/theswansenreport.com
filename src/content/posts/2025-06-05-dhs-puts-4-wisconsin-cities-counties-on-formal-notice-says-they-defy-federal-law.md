@@ -4,7 +4,6 @@ description: "According to the Democrats and their minions, no one is above the 
 date: 2025-06-05
 beat: statewide
 tags: ["Immigration"]
-draft: true
 ---
 According to the Democrats and their minions, no one is above the law.
 

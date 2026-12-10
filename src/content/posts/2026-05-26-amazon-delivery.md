@@ -4,7 +4,6 @@ description: "I wholeheartedly agree with Rory on this point. Amazon’s current
 date: 2026-05-26
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 I wholeheartedly agree with Rory on this point.  Amazon’s current delivery scheme is failing minerably.   See my photo below from today at our mailbox.
 

@@ -4,7 +4,6 @@ description: "A genuinel --- Mayo Clinic AI Can Spot Pancreatic Cancer Three Yea
 date: 2026-05-04
 beat: statewide
 tags: ["National", "Artificial intelligence"]
-draft: true
 ---
 A genuinel
 

@@ -4,7 +4,6 @@ description: "Two-Day Visit Plan to Bayfield, Wisconsin Overview: Bayfield, Wisc
 date: 2025-05-26
 beat: south-shore
 tags: []
-draft: true
 ---
 Two-Day Visit Plan to Bayfield, Wisconsin
 

@@ -4,7 +4,6 @@ description: "Certainly not the way you’d like to start the summer holiday sea
 date: 2026-05-24
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 Certainly not the way you’d like to start the summer holiday season.
 

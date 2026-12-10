@@ -4,7 +4,6 @@ description: "And yet where is the outcry against what has been happening in Min
 date: 2026-03-17
 beat: statewide
 tags: ["National", "Minnesota"]
-draft: true
 ---
 And yet where is the outcry against what has been happening in Minnesota?   It is interesting to see where peoples perspective is.
 

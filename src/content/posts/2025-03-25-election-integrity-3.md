@@ -4,7 +4,6 @@ description: "Why is this so contentious? This action is a no brainer. Trump sig
 date: 2025-03-25
 beat: statewide
 tags: ["National", "Elections", "Immigration"]
-draft: true
 ---
 Why is this so contentious?  This action is a no brainer.
 

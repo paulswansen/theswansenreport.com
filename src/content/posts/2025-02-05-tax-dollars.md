@@ -4,7 +4,6 @@ description: "A very simple question. Why is is so triggering and controversial 
 date: 2025-02-05
 beat: statewide
 tags: ["National", "Elections"]
-draft: true
 ---
 A very simple question.
 

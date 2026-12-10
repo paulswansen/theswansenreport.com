@@ -4,7 +4,6 @@ description: "Oz Lands in Columbus: 288 Medicaid Companies in 7 Buildings, One C
 date: 2026-05-31
 beat: statewide
 tags: ["National"]
-draft: true
 ---
 **Oz Lands in Columbus: 288 Medicaid Companies in 7 Buildings, One County Eating a Third of Ohio's Home Health Budget**
 

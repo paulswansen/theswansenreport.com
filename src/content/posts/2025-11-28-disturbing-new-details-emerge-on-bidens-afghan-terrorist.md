@@ -4,7 +4,6 @@ description: "If you’re not enraged at this situation, you’re not paying att
 date: 2025-11-28
 beat: statewide
 tags: ["National", "Courts"]
-draft: true
 ---
 # If you’re not enraged at this situation, you’re not paying attention.
 
